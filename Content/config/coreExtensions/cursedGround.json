@@ -1,21 +1,21 @@
 {
-	"core:cursedGround": {
-		"types": {
-			"object": {
-				"templates": {
-					"fdtt0017": {
-						"animation": "FDTT0017.DEF",
-						"mask": [
+	"core:cursedGround" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"fdtt0017" : {
+						"animation" : "FDTT0017.DEF",
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fdtt0018": {
-						"animation": "FDTT0018.DEF",
-						"mask": [
+					"fdtt0018" : {
+						"animation" : "FDTT0018.DEF",
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV",
@@ -23,11 +23,11 @@
 							"VVVVVVVV",
 							"VVVVVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fdtt0019": {
-						"animation": "FDTT0019.DEF",
-						"mask": [
+					"fdtt0019" : {
+						"animation" : "FDTT0019.DEF",
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
@@ -35,20 +35,20 @@
 							"VVVVVV",
 							"VVVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fdtt0020": {
-						"animation": "FDTT0020.DEF",
-						"mask": [
+					"fdtt0020" : {
+						"animation" : "FDTT0020.DEF",
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fdtt0021": {
-						"animation": "FDTT0021.DEF",
-						"mask": [
+					"fdtt0021" : {
+						"animation" : "FDTT0021.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",
@@ -56,49 +56,49 @@
 							"VVV",
 							"VVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fdtt0022": {
-						"animation": "FDTT0022.DEF",
-						"mask": [
+					"fdtt0022" : {
+						"animation" : "FDTT0022.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fdtt0023": {
-						"animation": "FDTT0023.DEF",
-						"mask": [
+					"fdtt0023" : {
+						"animation" : "FDTT0023.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fdtt0024": {
-						"animation": "FDTT0024.DEF",
-						"mask": [
+					"fdtt0024" : {
+						"animation" : "FDTT0024.DEF",
+						"mask" : [
 							"VV",
 							"VV",
 							"VV",
 							"VV",
 							"VV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fsat0079": {
-						"animation": "FSAT0079.DEF",
-						"mask": [
+					"fsat0079" : {
+						"animation" : "FSAT0079.DEF",
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fsat0080": {
-						"animation": "FSAT0080.DEF",
-						"mask": [
+					"fsat0080" : {
+						"animation" : "FSAT0080.DEF",
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV",
@@ -106,11 +106,11 @@
 							"VVVVVVVV",
 							"VVVVVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fsat0081": {
-						"animation": "FSAT0081.DEF",
-						"mask": [
+					"fsat0081" : {
+						"animation" : "FSAT0081.DEF",
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
@@ -118,20 +118,20 @@
 							"VVVVVV",
 							"VVVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fsat0082": {
-						"animation": "FSAT0082.DEF",
-						"mask": [
+					"fsat0082" : {
+						"animation" : "FSAT0082.DEF",
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fsat0083": {
-						"animation": "FSAT0083.DEF",
-						"mask": [
+					"fsat0083" : {
+						"animation" : "FSAT0083.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",
@@ -139,50 +139,50 @@
 							"VVV",
 							"VVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fsat0084": {
-						"animation": "FSAT0084.DEF",
-						"mask": [
+					"fsat0084" : {
+						"animation" : "FSAT0084.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fsat0085": {
-						"animation": "FSAT0085.DEF",
-						"mask": [
+					"fsat0085" : {
+						"animation" : "FSAT0085.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fsat0086": {
-						"animation": "FSAT0086.DEF",
-						"mask": [
+					"fsat0086" : {
+						"animation" : "FSAT0086.DEF",
+						"mask" : [
 							"VV",
 							"VV",
 							"VV",
 							"VV",
 							"VV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"falt0009": {
-						"animation": "FALT0009.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0009" : {
+						"animation" : "FALT0009.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV"
 						]
 					},
-					"falt0010": {
-						"animation": "FALT0010.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0010" : {
+						"animation" : "FALT0010.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV",
@@ -191,10 +191,10 @@
 							"VVVVVVVV"
 						]
 					},
-					"falt0011": {
-						"animation": "FALT0011.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0011" : {
+						"animation" : "FALT0011.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
@@ -203,19 +203,19 @@
 							"VVVVVV"
 						]
 					},
-					"falt0012": {
-						"animation": "FALT0012.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0012" : {
+						"animation" : "FALT0012.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV"
 						]
 					},
-					"falt0013": {
-						"animation": "FALT0013.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0013" : {
+						"animation" : "FALT0013.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",
@@ -224,102 +224,27 @@
 							"VVV"
 						]
 					},
-					"falt0014": {
-						"animation": "FALT0014.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0014" : {
+						"animation" : "FALT0014.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						]
 					},
-					"falt0015": {
-						"animation": "FALT0015.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0015" : {
+						"animation" : "FALT0015.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVV",
 							"VVVVV"
 						]
 					},
-					"falt0016": {
-						"animation": "FALT0016.DEF",
-						"zIndex": 100,
-						"mask": [
-							"VV",
-							"VV",
-							"VV",
-							"VV",
-							"VV"
-						]
-					},
-					"falt0209": {
-						"animation": "FALT0209.DEF",
-						"zIndex": 100,
-						"mask": [
-							"VVVVVV",
-							"VVVVVV",
-							"VVVVVV",
-							"VVVVVV"
-						]
-					},
-					"falt0210": {
-						"animation": "FALT0210.DEF",
-						"zIndex": 100,
-						"mask": [
-							"VVVVVVVV",
-							"VVVVVVVV",
-							"VVVVVVVV",
-							"VVVVVVVV",
-							"VVVVVVVV",
-							"VVVVVVVV"
-						]
-					},
-					"falt0211": {
-						"animation": "FALT0211.DEF",
-						"zIndex": 100,
-						"mask": [
-							"VVVVVV",
-							"VVVVVV",
-							"VVVVVV",
-							"VVVVVV",
-							"VVVVVV",
-							"VVVVVV"
-						]
-					},
-					"falt0212": {
-						"animation": "FALT0212.DEF",
-						"zIndex": 100,
-						"mask": [
-							"VVVVVVVV",
-							"VVVVVVVV",
-							"VVVVVVVV"
-						]
-					},
-					"falt0213": {
-						"animation": "FALT0213.DEF",
-						"zIndex": 100,
-						"mask": [
-							"VVV",
-							"VVV",
-							"VVV",
-							"VVV",
-							"VVV",
-							"VVV"
-						]
-					},
-					"falt0214": {
-						"animation": "FALT0214.DEF",
-						"zIndex": 100,
-						"mask": [
-							"VVV",
-							"VVV",
-							"VVV"
-						]
-					},
-					"falt0215": {
-						"animation": "FALT0215.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0016" : {
+						"animation" : "FALT0016.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VV",
 							"VV",
 							"VV",
@@ -327,28 +252,20 @@
 							"VV"
 						]
 					},
-					"falt0216": {
-						"animation": "FALT0216.DEF",
-						"zIndex": 100,
-						"mask": [
-							"VVVVV",
-							"VVVVV"
-						]
-					},
-					"falt0217": {
-						"animation": "FALT0217.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0209" : {
+						"animation" : "FALT0209.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV"
 						]
 					},
-					"falt0218": {
-						"animation": "FALT0218.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0210" : {
+						"animation" : "FALT0210.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV",
@@ -357,10 +274,10 @@
 							"VVVVVVVV"
 						]
 					},
-					"falt0219": {
-						"animation": "FALT0219.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0211" : {
+						"animation" : "FALT0211.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
@@ -369,19 +286,19 @@
 							"VVVVVV"
 						]
 					},
-					"falt0220": {
-						"animation": "FALT0220.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0212" : {
+						"animation" : "FALT0212.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV"
 						]
 					},
-					"falt0221": {
-						"animation": "FALT0221.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0213" : {
+						"animation" : "FALT0213.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",
@@ -390,27 +307,110 @@
 							"VVV"
 						]
 					},
-					"falt0222": {
-						"animation": "FALT0222.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0214" : {
+						"animation" : "FALT0214.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						]
 					},
-					"falt0223": {
-						"animation": "FALT0223.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0215" : {
+						"animation" : "FALT0215.DEF",
+						"zIndex" : 100,
+						"mask" : [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					},
+					"falt0216" : {
+						"animation" : "FALT0216.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVV",
 							"VVVVV"
 						]
 					},
-					"falt0224": {
-						"animation": "FALT0224.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0217" : {
+						"animation" : "FALT0217.DEF",
+						"zIndex" : 100,
+						"mask" : [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0218" : {
+						"animation" : "FALT0218.DEF",
+						"zIndex" : 100,
+						"mask" : [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0219" : {
+						"animation" : "FALT0219.DEF",
+						"zIndex" : 100,
+						"mask" : [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0220" : {
+						"animation" : "FALT0220.DEF",
+						"zIndex" : 100,
+						"mask" : [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0221" : {
+						"animation" : "FALT0221.DEF",
+						"zIndex" : 100,
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0222" : {
+						"animation" : "FALT0222.DEF",
+						"zIndex" : 100,
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0223" : {
+						"animation" : "FALT0223.DEF",
+						"zIndex" : 100,
+						"mask" : [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0224" : {
+						"animation" : "FALT0224.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VV",
 							"VV",
 							"VV",

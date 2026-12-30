@@ -1,11 +1,11 @@
 {
-	"core:creatureGeneratorCommon": {
-		"types": {
-			"guardhouse": {
-				"templates": {
-					"falf0001": {
-						"animation": "FALF0001.DEF",
-						"mask": [
+	"core:creatureGeneratorCommon" : {
+		"types" : {
+			"guardhouse" : {
+				"templates" : {
+					"falf0001" : {
+						"animation" : "FALF0001.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VBA"
@@ -13,11 +13,11 @@
 					}
 				}
 			},
-			"archersTower": {
-				"templates": {
-					"falf0002": {
-						"animation": "FALF0002.DEF",
-						"mask": [
+			"archersTower" : {
+				"templates" : {
+					"falf0002" : {
+						"animation" : "FALF0002.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VAB"
@@ -25,11 +25,11 @@
 					}
 				}
 			},
-			"griffinTower": {
-				"templates": {
-					"falf0003": {
-						"animation": "FALF0003.DEF",
-						"mask": [
+			"griffinTower" : {
+				"templates" : {
+					"falf0003" : {
+						"animation" : "FALF0003.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -37,11 +37,11 @@
 					}
 				}
 			},
-			"barracks": {
-				"templates": {
-					"falf0004": {
-						"animation": "FALF0004.DEF",
-						"mask": [
+			"barracks" : {
+				"templates" : {
+					"falf0004" : {
+						"animation" : "FALF0004.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -49,11 +49,11 @@
 					}
 				}
 			},
-			"monastery": {
-				"templates": {
-					"falf0005": {
-						"animation": "FALF0005.DEF",
-						"mask": [
+			"monastery" : {
+				"templates" : {
+					"falf0005" : {
+						"animation" : "FALF0005.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -61,11 +61,11 @@
 					}
 				}
 			},
-			"trainingGrounds": {
-				"templates": {
-					"falf0006": {
-						"animation": "FALF0006.DEF",
-						"mask": [
+			"trainingGrounds" : {
+				"templates" : {
+					"falf0006" : {
+						"animation" : "FALF0006.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -73,33 +73,33 @@
 					}
 				}
 			},
-			"portalOfGlory": {
-				"templates": {
-					"falf0007": {
-						"animation": "FALF0007.DEF",
-						"mask": [
+			"portalOfGlory" : {
+				"templates" : {
+					"falf0007" : {
+						"animation" : "FALF0007.DEF",
+						"mask" : [
 							"VVVV",
 							"VBAV"
 						]
 					}
 				}
 			},
-			"centaurStables": {
-				"templates": {
-					"falf0009": {
-						"animation": "FALF0009.DEF",
-						"mask": [
+			"centaurStables" : {
+				"templates" : {
+					"falf0009" : {
+						"animation" : "FALF0009.DEF",
+						"mask" : [
 							"VVV",
 							"VBA"
 						]
 					}
 				}
 			},
-			"dwarfCottage": {
-				"templates": {
-					"falf0010": {
-						"animation": "fred79NoFlag/FALF0010.DEF",
-						"mask": [
+			"dwarfCottage" : {
+				"templates" : {
+					"falf0010" : {
+						"animation" : "fred79NoFlag/FALF0010.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VBA"
@@ -107,11 +107,11 @@
 					}
 				}
 			},
-			"homestead": {
-				"templates": {
-					"falf0011": {
-						"animation": "fred79NoFlag/FALF0011.DEF",
-						"mask": [
+			"homestead" : {
+				"templates" : {
+					"falf0011" : {
+						"animation" : "fred79NoFlag/FALF0011.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VAB"
@@ -119,11 +119,11 @@
 					}
 				}
 			},
-			"enchantedSpring": {
-				"templates": {
-					"falf0012": {
-						"animation": "FALF0012.DEF",
-						"mask": [
+			"enchantedSpring" : {
+				"templates" : {
+					"falf0012" : {
+						"animation" : "FALF0012.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",
@@ -132,11 +132,11 @@
 					}
 				}
 			},
-			"dendroidArches": {
-				"templates": {
-					"falf0013": {
-						"animation": "FALF0013.DEF",
-						"mask": [
+			"dendroidArches" : {
+				"templates" : {
+					"falf0013" : {
+						"animation" : "FALF0013.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -144,36 +144,11 @@
 					}
 				}
 			},
-			"dragonCliffs": {
-				"templates": {
-					"falf0014": {
-						"animation": "FALF0014.DEF",
-						"mask": [
-							"VVV",
-							"VVV",
-							"VVV",
-							"VBA"
-						]
-					}
-				}
-			},
-			"workshop": {
-				"templates": {
-					"falf0016": {
-						"animation": "FALF0016.DEF",
-						"mask": [
-							"VVV",
-							"VVV",
-							"VBA"
-						]
-					}
-				}
-			},
-			"parapet": {
-				"templates": {
-					"falf0017": {
-						"animation": "FALF0017.DEF",
-						"mask": [
+			"dragonCliffs" : {
+				"templates" : {
+					"falf0014" : {
+						"animation" : "FALF0014.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",
@@ -182,12 +157,23 @@
 					}
 				}
 			},
-			"mageTower": {
-				"templates": {
-					"falf0019": {
-						"animation": "FALF0019.DEF",
-						"mask": [
+			"workshop" : {
+				"templates" : {
+					"falf0016" : {
+						"animation" : "FALF0016.DEF",
+						"mask" : [
 							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"parapet" : {
+				"templates" : {
+					"falf0017" : {
+						"animation" : "FALF0017.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",
@@ -196,11 +182,11 @@
 					}
 				}
 			},
-			"altarOfWishes": {
-				"templates": {
-					"falf0020": {
-						"animation": "FALF0020.DEF",
-						"mask": [
+			"mageTower" : {
+				"templates" : {
+					"falf0019" : {
+						"animation" : "FALF0019.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",
@@ -210,11 +196,25 @@
 					}
 				}
 			},
-			"goldenPavilion": {
-				"templates": {
-					"falf0021": {
-						"animation": "FALF0021.DEF",
-						"mask": [
+			"altarOfWishes" : {
+				"templates" : {
+					"falf0020" : {
+						"animation" : "FALF0020.DEF",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"goldenPavilion" : {
+				"templates" : {
+					"falf0021" : {
+						"animation" : "FALF0021.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VVBB",
@@ -223,11 +223,11 @@
 					}
 				}
 			},
-			"cloudTemple": {
-				"templates": {
-					"falf0022": {
-						"animation": "FALF0022.DEF",
-						"mask": [
+			"cloudTemple" : {
+				"templates" : {
+					"falf0022" : {
+						"animation" : "FALF0022.DEF",
+						"mask" : [
 							"VVV",
 							"VBV",
 							"VBA"
@@ -235,11 +235,11 @@
 					}
 				}
 			},
-			"impCrucible": {
-				"templates": {
-					"falf0024": {
-						"animation": "FALF0024.DEF",
-						"mask": [
+			"impCrucible" : {
+				"templates" : {
+					"falf0024" : {
+						"animation" : "FALF0024.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -247,33 +247,33 @@
 					}
 				}
 			},
-			"hallOfSins": {
-				"templates": {
-					"falf0025": {
-						"animation": "FALF0025.DEF",
-						"mask": [
+			"hallOfSins" : {
+				"templates" : {
+					"falf0025" : {
+						"animation" : "FALF0025.DEF",
+						"mask" : [
 							"VVV",
 							"VAB"
 						]
 					}
 				}
 			},
-			"kennels": {
-				"templates": {
-					"falf0026": {
-						"animation": "FALF0026.DEF",
-						"mask": [
+			"kennels" : {
+				"templates" : {
+					"falf0026" : {
+						"animation" : "FALF0026.DEF",
+						"mask" : [
 							"VV",
 							"BA"
 						]
 					}
 				}
 			},
-			"demonGate": {
-				"templates": {
-					"falf0027": {
-						"animation": "FALF0027.DEF",
-						"mask": [
+			"demonGate" : {
+				"templates" : {
+					"falf0027" : {
+						"animation" : "FALF0027.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -281,22 +281,22 @@
 					}
 				}
 			},
-			"hellHole": {
-				"templates": {
-					"falf0028": {
-						"animation": "FALF0028.DEF",
-						"mask": [
+			"hellHole" : {
+				"templates" : {
+					"falf0028" : {
+						"animation" : "FALF0028.DEF",
+						"mask" : [
 							"VVV",
 							"VBA"
 						]
 					}
 				}
 			},
-			"fireLake": {
-				"templates": {
-					"falf0029": {
-						"animation": "FALF0029.DEF",
-						"mask": [
+			"fireLake" : {
+				"templates" : {
+					"falf0029" : {
+						"animation" : "FALF0029.DEF",
+						"mask" : [
 							"VV",
 							"VV",
 							"AB"
@@ -304,11 +304,11 @@
 					}
 				}
 			},
-			"forsakenPalace": {
-				"templates": {
-					"falf0030": {
-						"animation": "FALF0030.DEF",
-						"mask": [
+			"forsakenPalace" : {
+				"templates" : {
+					"falf0030" : {
+						"animation" : "FALF0030.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -316,90 +316,90 @@
 					}
 				}
 			},
-			"cursedTemple": {
-				"templates": {
-					"falf0031": {
-						"animation": "FALF0031.DEF",
-						"mask": [
+			"cursedTemple" : {
+				"templates" : {
+					"falf0031" : {
+						"animation" : "FALF0031.DEF",
+						"mask" : [
 							"VVV",
 							"VBA"
 						]
 					},
-					"fdif0019": {
-						"animation": "FDIF0019.DEF",
-						"mask": [
+					"fdif0019" : {
+						"animation" : "FDIF0019.DEF",
+						"mask" : [
 							"VV",
 							"BA"
 						]
 					},
-					"fdif0020": {
-						"animation": "FDIF0020.DEF",
-						"mask": [
+					"fdif0020" : {
+						"animation" : "FDIF0020.DEF",
+						"mask" : [
 							"VVV",
 							"VBA"
 						]
 					}
 				}
 			},
-			"graveyard": {
-				"templates": {
-					"falf0032": {
-						"animation": "FALF0032.DEF",
-						"mask": [
+			"graveyard" : {
+				"templates" : {
+					"falf0032" : {
+						"animation" : "FALF0032.DEF",
+						"mask" : [
 							"VVV",
 							"VBA"
 						]
 					},
-					"fdif0003": {
-						"animation": "FDIF0003.DEF",
-						"mask": [
+					"fdif0003" : {
+						"animation" : "FDIF0003.DEF",
+						"mask" : [
 							"VBA"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fdif0005": {
-						"animation": "FDIF0005.DEF",
-						"mask": [
+					"fdif0005" : {
+						"animation" : "FDIF0005.DEF",
+						"mask" : [
 							"VVVV",
 							"VVAV",
 							"VVVV"
 						]
 					},
-					"fdif0006": {
-						"animation": "FDIF0006.DEF",
-						"mask": [
+					"fdif0006" : {
+						"animation" : "FDIF0006.DEF",
+						"mask" : [
 							"VVVV",
 							"VVAV",
 							"VVVV"
 						]
 					},
-					"fdif0007": {
-						"animation": "FDIF0007.DEF",
-						"mask": [
+					"fdif0007" : {
+						"animation" : "FDIF0007.DEF",
+						"mask" : [
 							"VVVV",
 							"VVAV",
 							"VVVV"
 						]
 					},
-					"fdif0008": {
-						"animation": "FDIF0008.DEF",
-						"mask": [
+					"fdif0008" : {
+						"animation" : "FDIF0008.DEF",
+						"mask" : [
 							"VVVV",
 							"VVAV",
 							"VVVV"
 						]
 					},
-					"fdif0009": {
-						"animation": "FDIF0009.DEF",
-						"mask": [
+					"fdif0009" : {
+						"animation" : "FDIF0009.DEF",
+						"mask" : [
 							"VVVV",
 							"VVAV",
 							"VVVV"
 						]
 					},
-					"fdif0010": {
-						"animation": "FDIF0010.DEF",
-						"mask": [
+					"fdif0010" : {
+						"animation" : "FDIF0010.DEF",
+						"mask" : [
 							"VVVV",
 							"VVAV",
 							"VVVV"
@@ -407,11 +407,11 @@
 					}
 				}
 			},
-			"tombOfSouls": {
-				"templates": {
-					"falf0033": {
-						"animation": "FALF0033.DEF",
-						"mask": [
+			"tombOfSouls" : {
+				"templates" : {
+					"falf0033" : {
+						"animation" : "FALF0033.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VVVV",
@@ -420,18 +420,18 @@
 					}
 				}
 			},
-			"estate": {
-				"templates": {
-					"falf0034": {
-						"animation": "fred79NoFlag/FALF0034.DEF",
-						"mask": [
+			"estate" : {
+				"templates" : {
+					"falf0034" : {
+						"animation" : "fred79NoFlag/FALF0034.DEF",
+						"mask" : [
 							"VVV",
 							"VAB"
 						]
 					},
-					"falf0084": {
-						"animation": "fred79NoFlag/FALF0084.DEF",
-						"mask": [
+					"falf0084" : {
+						"animation" : "fred79NoFlag/FALF0084.DEF",
+						"mask" : [
 							"VVVV",
 							"VVBV",
 							"VVAB"
@@ -439,11 +439,11 @@
 					}
 				}
 			},
-			"mausoleum": {
-				"templates": {
-					"falf0035": {
-						"animation": "FALF0035.DEF",
-						"mask": [
+			"mausoleum" : {
+				"templates" : {
+					"falf0035" : {
+						"animation" : "FALF0035.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -451,11 +451,11 @@
 					}
 				}
 			},
-			"hallOfDarkness": {
-				"templates": {
-					"falf0036": {
-						"animation": "FALF0036.DEF",
-						"mask": [
+			"hallOfDarkness" : {
+				"templates" : {
+					"falf0036" : {
+						"animation" : "FALF0036.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VVVV",
@@ -464,20 +464,20 @@
 					}
 				}
 			},
-			"dragonVault": {
-				"templates": {
-					"falf0037": {
-						"animation": "FALF0037.DEF",
-						"mask": [
+			"dragonVault" : {
+				"templates" : {
+					"falf0037" : {
+						"animation" : "FALF0037.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",
 							"VAB"
 						]
 					},
-					"falf0083": {
-						"animation": "fred79NoFlag/FALF0083.DEF",
-						"mask": [
+					"falf0083" : {
+						"animation" : "fred79NoFlag/FALF0083.DEF",
+						"mask" : [
 							"VVVV",
 							"VVBB",
 							"VVAV"
@@ -485,11 +485,11 @@
 					}
 				}
 			},
-			"warren": {
-				"templates": {
-					"falf0040": {
-						"animation": "FALF0040.DEF",
-						"mask": [
+			"warren" : {
+				"templates" : {
+					"falf0040" : {
+						"animation" : "FALF0040.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -497,11 +497,11 @@
 					}
 				}
 			},
-			"harpyLoft": {
-				"templates": {
-					"falf0041": {
-						"animation": "FALF0041.DEF",
-						"mask": [
+			"harpyLoft" : {
+				"templates" : {
+					"falf0041" : {
+						"animation" : "FALF0041.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -509,11 +509,11 @@
 					}
 				}
 			},
-			"pillarOfEyes": {
-				"templates": {
-					"falf0042": {
-						"animation": "FALF0042.DEF",
-						"mask": [
+			"pillarOfEyes" : {
+				"templates" : {
+					"falf0042" : {
+						"animation" : "FALF0042.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VAB"
@@ -521,18 +521,18 @@
 					}
 				}
 			},
-			"labyrinth": {
-				"templates": {
-					"falf0043": {
-						"animation": "FALF0043.DEF",
-						"mask": [
+			"labyrinth" : {
+				"templates" : {
+					"falf0043" : {
+						"animation" : "FALF0043.DEF",
+						"mask" : [
 							"VBB",
 							"VAB"
 						]
 					},
-					"fgrf0014": {
-						"animation": "FGRF0014.DEF",
-						"mask": [
+					"fgrf0014" : {
+						"animation" : "FGRF0014.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VAB"
@@ -540,33 +540,33 @@
 					}
 				}
 			},
-			"manticoreLair": {
-				"templates": {
-					"falf0044": {
-						"animation": "fred79NoFlag/FALF0044.DEF",
-						"mask": [
+			"manticoreLair" : {
+				"templates" : {
+					"falf0044" : {
+						"animation" : "fred79NoFlag/FALF0044.DEF",
+						"mask" : [
 							"VVV",
 							"VBA"
 						]
 					}
 				}
 			},
-			"dragonCave": {
-				"templates": {
-					"falf0045": {
-						"animation": "fred79NoFlag/FALF0045.DEF",
-						"mask": [
+			"dragonCave" : {
+				"templates" : {
+					"falf0045" : {
+						"animation" : "fred79NoFlag/FALF0045.DEF",
+						"mask" : [
 							"VVV",
 							"VAB"
 						]
 					}
 				}
 			},
-			"goblinBarracks": {
-				"templates": {
-					"falf0047": {
-						"animation": "FALF0047.DEF",
-						"mask": [
+			"goblinBarracks" : {
+				"templates" : {
+					"falf0047" : {
+						"animation" : "FALF0047.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -574,11 +574,11 @@
 					}
 				}
 			},
-			"wolfPen": {
-				"templates": {
-					"falf0048": {
-						"animation": "FALF0048.DEF",
-						"mask": [
+			"wolfPen" : {
+				"templates" : {
+					"falf0048" : {
+						"animation" : "FALF0048.DEF",
+						"mask" : [
 							"VVV",
 							"VBV",
 							"VBA"
@@ -586,11 +586,11 @@
 					}
 				}
 			},
-			"orcTower": {
-				"templates": {
-					"falf0049": {
-						"animation": "FALF0049.DEF",
-						"mask": [
+			"orcTower" : {
+				"templates" : {
+					"falf0049" : {
+						"animation" : "FALF0049.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",
@@ -599,11 +599,11 @@
 					}
 				}
 			},
-			"ogreFort": {
-				"templates": {
-					"falf0050": {
-						"animation": "FALF0050.DEF",
-						"mask": [
+			"ogreFort" : {
+				"templates" : {
+					"falf0050" : {
+						"animation" : "FALF0050.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBB",
@@ -612,11 +612,11 @@
 					}
 				}
 			},
-			"cliffNest": {
-				"templates": {
-					"falf0051": {
-						"animation": "fred79NoFlag/FALF0051.DEF",
-						"mask": [
+			"cliffNest" : {
+				"templates" : {
+					"falf0051" : {
+						"animation" : "fred79NoFlag/FALF0051.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",
@@ -625,11 +625,11 @@
 					}
 				}
 			},
-			"cyclopsCave": {
-				"templates": {
-					"falf0052": {
-						"animation": "FALF0052.DEF",
-						"mask": [
+			"cyclopsCave" : {
+				"templates" : {
+					"falf0052" : {
+						"animation" : "FALF0052.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VBA"
@@ -637,11 +637,11 @@
 					}
 				}
 			},
-			"behemothCrag": {
-				"templates": {
-					"falf0053": {
-						"animation": "fred79NoFlag/FALF0053.DEF",
-						"mask": [
+			"behemothCrag" : {
+				"templates" : {
+					"falf0053" : {
+						"animation" : "fred79NoFlag/FALF0053.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VBA"
@@ -649,34 +649,22 @@
 					}
 				}
 			},
-			"gnollHut": {
-				"templates": {
-					"falf0054": {
-						"animation": "FALF0054.DEF",
-						"mask": [
+			"gnollHut" : {
+				"templates" : {
+					"falf0054" : {
+						"animation" : "FALF0054.DEF",
+						"mask" : [
 							"VVV",
 							"VBA"
 						]
 					}
 				}
 			},
-			"lizardDen": {
-				"templates": {
-					"falf0055": {
-						"animation": "FALF0055.DEF",
-						"mask": [
-							"VVV",
-							"VVV",
-							"VBA"
-						]
-					}
-				}
-			},
-			"serpentFlyHive": {
-				"templates": {
-					"falf0056": {
-						"animation": "FALF0056.DEF",
-						"mask": [
+			"lizardDen" : {
+				"templates" : {
+					"falf0055" : {
+						"animation" : "FALF0055.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -684,22 +672,34 @@
 					}
 				}
 			},
-			"basiliskPit": {
-				"templates": {
-					"falf0057": {
-						"animation": "FALF0057.DEF",
-						"mask": [
+			"serpentFlyHive" : {
+				"templates" : {
+					"falf0056" : {
+						"animation" : "FALF0056.DEF",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"basiliskPit" : {
+				"templates" : {
+					"falf0057" : {
+						"animation" : "FALF0057.DEF",
+						"mask" : [
 							"VV",
 							"BA"
 						]
 					}
 				}
 			},
-			"gorgonLair": {
-				"templates": {
-					"falf0058": {
-						"animation": "FALF0058.DEF",
-						"mask": [
+			"gorgonLair" : {
+				"templates" : {
+					"falf0058" : {
+						"animation" : "FALF0058.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -707,11 +707,11 @@
 					}
 				}
 			},
-			"wyvernNest": {
-				"templates": {
-					"falf0059": {
-						"animation": "FALF0059.DEF",
-						"mask": [
+			"wyvernNest" : {
+				"templates" : {
+					"falf0059" : {
+						"animation" : "FALF0059.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -719,11 +719,11 @@
 					}
 				}
 			},
-			"magicLantern": {
-				"templates": {
-					"falf0061": {
-						"animation": "FALF0061.DEF",
-						"mask": [
+			"magicLantern" : {
+				"templates" : {
+					"falf0061" : {
+						"animation" : "FALF0061.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -731,11 +731,11 @@
 					}
 				}
 			},
-			"pyre": {
-				"templates": {
-					"falf0062": {
-						"animation": "fred79NoFlag/FALF0062.DEF",
-						"mask": [
+			"pyre" : {
+				"templates" : {
+					"falf0062" : {
+						"animation" : "fred79NoFlag/FALF0062.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -743,11 +743,11 @@
 					}
 				}
 			},
-			"frozenCliffs": {
-				"templates": {
-					"falf0063": {
-						"animation": "fred79NoFlag/FALF0063.DEF",
-						"mask": [
+			"frozenCliffs" : {
+				"templates" : {
+					"falf0063" : {
+						"animation" : "fred79NoFlag/FALF0063.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VAB"
@@ -755,11 +755,11 @@
 					}
 				}
 			},
-			"crystalCavern": {
-				"templates": {
-					"falf0064": {
-						"animation": "fred79NoFlag/FALF0064.DEF",
-						"mask": [
+			"crystalCavern" : {
+				"templates" : {
+					"falf0064" : {
+						"animation" : "fred79NoFlag/FALF0064.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VAB"
@@ -767,11 +767,11 @@
 					}
 				}
 			},
-			"sulfurousLair": {
-				"templates": {
-					"falf0065": {
-						"animation": "FALF0065.DEF",
-						"mask": [
+			"sulfurousLair" : {
+				"templates" : {
+					"falf0065" : {
+						"animation" : "FALF0065.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VAB"
@@ -779,27 +779,27 @@
 					}
 				}
 			},
-			"rogueCavern": {
-				"templates": {
-					"falf0066": {
-						"animation": "FALF0066.DEF",
-						"mask": [
+			"rogueCavern" : {
+				"templates" : {
+					"falf0066" : {
+						"animation" : "FALF0066.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VBA"
 						]
 					},
-					"falf0067": {
-						"animation": "fred79NoFlag/FALF0067.DEF",
-						"mask": [
+					"falf0067" : {
+						"animation" : "fred79NoFlag/FALF0067.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VBA"
 						]
 					},
-					"falf0068": {
-						"animation": "fred79NoFlag/FALF0068.DEF",
-						"mask": [
+					"falf0068" : {
+						"animation" : "fred79NoFlag/FALF0068.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VBA"
@@ -807,41 +807,41 @@
 					}
 				}
 			},
-			"hovel": {
-				"templates": {
-					"falf0069": {
-						"animation": "fred79NoFlag/FALF0069.DEF",
-						"mask": [
+			"hovel" : {
+				"templates" : {
+					"falf0069" : {
+						"animation" : "fred79NoFlag/FALF0069.DEF",
+						"mask" : [
 							"VV",
 							"AB"
 						]
 					}
 				}
 			},
-			"thatchedHut": {
-				"templates": {
-					"falf0070": {
-						"animation": "FALF0070.DEF",
-						"mask": [
+			"thatchedHut" : {
+				"templates" : {
+					"falf0070" : {
+						"animation" : "FALF0070.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VAB"
 						]
 					},
-					"falf0071": {
-						"animation": "FALF0071.DEF",
-						"mask": [
+					"falf0071" : {
+						"animation" : "FALF0071.DEF",
+						"mask" : [
 							"VBB",
 							"VBA"
 						]
 					}
 				}
 			},
-			"trollBridge": {
-				"templates": {
-					"falf0072": {
-						"animation": "FALF0072.DEF",
-						"mask": [
+			"trollBridge" : {
+				"templates" : {
+					"falf0072" : {
+						"animation" : "FALF0072.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VVA"
@@ -849,32 +849,32 @@
 					}
 				}
 			},
-			"tombOfCurses": {
-				"templates": {
-					"falf0073": {
-						"animation": "FALF0073.DEF",
-						"mask": [
+			"tombOfCurses" : {
+				"templates" : {
+					"falf0073" : {
+						"animation" : "FALF0073.DEF",
+						"mask" : [
 							"VVV",
 							"VBA"
 						]
 					}
 				}
 			},
-			"nomadTent": {
-				"templates": {
-					"falf0076": {
-						"animation": "FALF0076.DEF",
-						"mask": [
+			"nomadTent" : {
+				"templates" : {
+					"falf0076" : {
+						"animation" : "FALF0076.DEF",
+						"mask" : [
 							"AB"
 						]
 					}
 				}
 			},
-			"treetopTower": {
-				"templates": {
-					"falf0079": {
-						"animation": "FALF0079.DEF",
-						"mask": [
+			"treetopTower" : {
+				"templates" : {
+					"falf0079" : {
+						"animation" : "FALF0079.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -882,19 +882,19 @@
 					}
 				}
 			},
-			"unicornGladeBig": {
-				"templates": {
-					"falf0236": {
-						"animation": "FALF0236.DEF",
-						"mask": [
+			"unicornGladeBig" : {
+				"templates" : {
+					"falf0236" : {
+						"animation" : "FALF0236.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"falf0237": {
-						"animation": "FALF0237.DEF",
-						"mask": [
+					"falf0237" : {
+						"animation" : "FALF0237.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VBA"
@@ -902,11 +902,11 @@
 					}
 				}
 			},
-			"medusaChapel": {
-				"templates": {
-					"falf0238": {
-						"animation": "FALF0238.DEF",
-						"mask": [
+			"medusaChapel" : {
+				"templates" : {
+					"falf0238" : {
+						"animation" : "FALF0238.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VAB"

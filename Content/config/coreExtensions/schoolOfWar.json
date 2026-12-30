@@ -1,11 +1,11 @@
 {
-	"core:schoolOfWar": {
-		"types": {
-			"schoolOfWar": {
-				"templates": {
-					"falf0109": {
-						"animation": "FALF0109.DEF",
-						"mask": [
+	"core:schoolOfWar" : {
+		"types" : {
+			"schoolOfWar" : {
+				"templates" : {
+					"falf0109" : {
+						"animation" : "FALF0109.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBV",
 							"BBBB",

@@ -1,26 +1,26 @@
 {
-	"core:faerieRing": {
-		"types": {
-			"faerieRing": {
-				"templates": {
-					"falf0200": {
-						"animation": "FALF0200.DEF",
-						"mask": [
+	"core:faerieRing" : {
+		"types" : {
+			"faerieRing" : {
+				"templates" : {
+					"falf0200" : {
+						"animation" : "FALF0200.DEF",
+						"mask" : [
 							"VVVVV",
 							"VBBBB",
 							"VABBV"
 						]
 					},
-					"fgrf0005": {
-						"animation": "FGRF0005.DEF",
-						"mask": [
+					"fgrf0005" : {
+						"animation" : "FGRF0005.DEF",
+						"mask" : [
 							"VVV",
 							"VBA"
 						]
 					},
-					"fgrf0007": {
-						"animation": "FGRF0007.DEF",
-						"mask": [
+					"fgrf0007" : {
+						"animation" : "FGRF0007.DEF",
+						"mask" : [
 							"BA"
 						]
 					}

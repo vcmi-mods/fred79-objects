@@ -1,14 +1,14 @@
 {
-	"name": "Fred79 Objects - Random Map Biomes",
-	"description": "Optional selection of Fred79 decorative objects for existing random map biomes.",
-	"version": "0.1.0",
-	"modType": "Objects",
-	"author": "Fred79 (original graphics)",
-	"keepDisabled": true,
-	"compatibility": {
-		"min": "1.8.0"
+	"name" : "Fred79 Objects - Random Map Biomes",
+	"description" : "Optional selection of Fred79 decorative objects for existing random map biomes.",
+	"version" : "0.1.0",
+	"modType" : "Objects",
+	"author" : "Fred79 (original graphics)",
+	"keepDisabled" : true,
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"biomes": [
+	"biomes" : [
 		"config/fred79Biomes.json"
 	]
 }

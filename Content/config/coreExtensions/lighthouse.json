@@ -1,42 +1,42 @@
 {
-	"core:lighthouse": {
-		"types": {
-			"lighthouse": {
-				"templates": {
-					"falf0190": {
-						"animation": "FALF0190.DEF",
-						"mask": [
+	"core:lighthouse" : {
+		"types" : {
+			"lighthouse" : {
+				"templates" : {
+					"falf0190" : {
+						"animation" : "FALF0190.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",
 							"VVA"
 						]
 					},
-					"falf0229": {
-						"animation": "FALF0229.DEF",
-						"mask": [
+					"falf0229" : {
+						"animation" : "FALF0229.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",
 							"VVA"
 						]
 					},
-					"focf0014": {
-						"animation": "fred79NoFlag/FOCF0014.DEF",
-						"mask": [
+					"focf0014" : {
+						"animation" : "fred79NoFlag/FOCF0014.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVVVV",
 							"VVVVV",
 							"VBBBV",
 							"VBABV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"fsaf0032": {
-						"animation": "fred79NoFlag/FSAF0032.DEF",
-						"mask": [
+					"fsaf0032" : {
+						"animation" : "fred79NoFlag/FSAF0032.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVVVV",
 							"VVVVV",

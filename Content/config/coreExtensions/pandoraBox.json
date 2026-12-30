@@ -1,85 +1,85 @@
 {
-	"core:pandoraBox": {
-		"types": {
-			"object": {
-				"templates": {
-					"farf0068": {
-						"animation": "FARF0068.DEF",
-						"mask": [
+	"core:pandoraBox" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"farf0068" : {
+						"animation" : "FARF0068.DEF",
+						"mask" : [
 							"VA"
 						]
 					},
-					"falme001": {
-						"animation": "FALME001.DEF",
-						"mask": [
+					"falme001" : {
+						"animation" : "FALME001.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"falme002": {
-						"animation": "FALME002.DEF",
-						"mask": [
+					"falme002" : {
+						"animation" : "FALME002.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"falme003": {
-						"animation": "FALME003.DEF",
-						"mask": [
+					"falme003" : {
+						"animation" : "FALME003.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"falme004": {
-						"animation": "FALME004.DEF",
-						"mask": [
+					"falme004" : {
+						"animation" : "FALME004.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"falme005": {
-						"animation": "FALME005.DEF",
-						"mask": [
+					"falme005" : {
+						"animation" : "FALME005.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"falme006": {
-						"animation": "FALME006.DEF",
-						"mask": [
+					"falme006" : {
+						"animation" : "FALME006.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"falme007": {
-						"animation": "FALME007.DEF",
-						"mask": [
+					"falme007" : {
+						"animation" : "FALME007.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"falme008": {
-						"animation": "FALME008.DEF",
-						"mask": [
+					"falme008" : {
+						"animation" : "FALME008.DEF",
+						"mask" : [
 							"VA"
 						]
 					},
-					"falme009": {
-						"animation": "FALME009.DEF",
-						"mask": [
+					"falme009" : {
+						"animation" : "FALME009.DEF",
+						"mask" : [
 							"VA"
 						]
 					},
-					"falme010": {
-						"animation": "FALME010.DEF",
-						"mask": [
+					"falme010" : {
+						"animation" : "FALME010.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"falme011": {
-						"animation": "FALME011.DEF",
-						"mask": [
+					"falme011" : {
+						"animation" : "FALME011.DEF",
+						"mask" : [
 							"VA"
 						]
 					}

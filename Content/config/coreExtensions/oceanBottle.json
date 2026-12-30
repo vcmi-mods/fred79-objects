@@ -1,41 +1,41 @@
 {
-	"core:oceanBottle": {
-		"types": {
-			"object": {
-				"templates": {
-					"focbo001": {
-						"animation": "FOCBO001.DEF",
-						"mask": [
+	"core:oceanBottle" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"focbo001" : {
+						"animation" : "FOCBO001.DEF",
+						"mask" : [
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focbo002": {
-						"animation": "FOCBO002.DEF",
-						"mask": [
+					"focbo002" : {
+						"animation" : "FOCBO002.DEF",
+						"mask" : [
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focbo003": {
-						"animation": "FOCBO003.DEF",
-						"mask": [
+					"focbo003" : {
+						"animation" : "FOCBO003.DEF",
+						"mask" : [
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focbo004": {
-						"animation": "FOCBO004.DEF",
-						"mask": [
+					"focbo004" : {
+						"animation" : "FOCBO004.DEF",
+						"mask" : [
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					}

@@ -1,17 +1,17 @@
 {
-	"core:log": {
-		"types": {
-			"object": {
-				"templates": {
-					"fswp0028": {
-						"animation": "FSWP0028.DEF",
-						"mask": [
+	"core:log" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"fswp0028" : {
+						"animation" : "FSWP0028.DEF",
+						"mask" : [
 							"VB"
 						]
 					},
-					"fswp0029": {
-						"animation": "FSWP0029.DEF",
-						"mask": [
+					"fswp0029" : {
+						"animation" : "FSWP0029.DEF",
+						"mask" : [
 							"VB"
 						]
 					}

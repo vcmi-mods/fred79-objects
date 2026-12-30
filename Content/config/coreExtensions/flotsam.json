@@ -1,34 +1,34 @@
 {
-	"core:flotsam": {
-		"types": {
-			"flotsam": {
-				"templates": {
-					"focfl001": {
-						"animation": "FOCFL001.DEF",
-						"mask": [
+	"core:flotsam" : {
+		"types" : {
+			"flotsam" : {
+				"templates" : {
+					"focfl001" : {
+						"animation" : "FOCFL001.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focfl002": {
-						"animation": "FOCFL002.DEF",
-						"mask": [
+					"focfl002" : {
+						"animation" : "FOCFL002.DEF",
+						"mask" : [
 							"VV",
 							"AA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focfl003": {
-						"animation": "FOCFL003.DEF",
-						"mask": [
+					"focfl003" : {
+						"animation" : "FOCFL003.DEF",
+						"mask" : [
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					}

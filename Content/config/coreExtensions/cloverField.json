@@ -1,22 +1,22 @@
 {
-	"core:cloverField": {
-		"types": {
-			"object": {
-				"templates": {
-					"falt0001": {
-						"animation": "FALT0001.DEF",
-						"zIndex": 100,
-						"mask": [
+	"core:cloverField" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"falt0001" : {
+						"animation" : "FALT0001.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV"
 						]
 					},
-					"falt0002": {
-						"animation": "FALT0002.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0002" : {
+						"animation" : "FALT0002.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV",
@@ -25,10 +25,10 @@
 							"VVVVVVVV"
 						]
 					},
-					"falt0003": {
-						"animation": "FALT0003.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0003" : {
+						"animation" : "FALT0003.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
@@ -37,19 +37,19 @@
 							"VVVVVV"
 						]
 					},
-					"falt0004": {
-						"animation": "FALT0004.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0004" : {
+						"animation" : "FALT0004.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV"
 						]
 					},
-					"falt0005": {
-						"animation": "FALT0005.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0005" : {
+						"animation" : "FALT0005.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",
@@ -58,27 +58,27 @@
 							"VVV"
 						]
 					},
-					"falt0006": {
-						"animation": "FALT0006.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0006" : {
+						"animation" : "FALT0006.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						]
 					},
-					"falt0007": {
-						"animation": "FALT0007.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0007" : {
+						"animation" : "FALT0007.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVV",
 							"VVVVV"
 						]
 					},
-					"falt0008": {
-						"animation": "FALT0008.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0008" : {
+						"animation" : "FALT0008.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VV",
 							"VV",
 							"VV",

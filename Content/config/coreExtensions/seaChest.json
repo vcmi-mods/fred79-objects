@@ -1,94 +1,94 @@
 {
-	"core:seaChest": {
-		"types": {
-			"seaChest": {
-				"templates": {
-					"focba001": {
-						"animation": "FOCBA001.DEF",
-						"mask": [
+	"core:seaChest" : {
+		"types" : {
+			"seaChest" : {
+				"templates" : {
+					"focba001" : {
+						"animation" : "FOCBA001.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focba002": {
-						"animation": "FOCBA002.DEF",
-						"mask": [
+					"focba002" : {
+						"animation" : "FOCBA002.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focba003": {
-						"animation": "FOCBA003.DEF",
-						"mask": [
+					"focba003" : {
+						"animation" : "FOCBA003.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focba004": {
-						"animation": "FOCBA004.DEF",
-						"mask": [
+					"focba004" : {
+						"animation" : "FOCBA004.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focba005": {
-						"animation": "FOCBA005.DEF",
-						"mask": [
+					"focba005" : {
+						"animation" : "FOCBA005.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focsc001": {
-						"animation": "FOCSC001.DEF",
-						"mask": [
+					"focsc001" : {
+						"animation" : "FOCSC001.DEF",
+						"mask" : [
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"fsaba001": {
-						"animation": "FSABA001.DEF",
-						"mask": [
+					"fsaba001" : {
+						"animation" : "FSABA001.DEF",
+						"mask" : [
 							"VA"
 						]
 					},
-					"fsaba002": {
-						"animation": "FSABA002.DEF",
-						"mask": [
+					"fsaba002" : {
+						"animation" : "FSABA002.DEF",
+						"mask" : [
 							"VA"
 						]
 					},
-					"fsaba003": {
-						"animation": "FSABA003.DEF",
-						"mask": [
+					"fsaba003" : {
+						"animation" : "FSABA003.DEF",
+						"mask" : [
 							"VA"
 						]
 					},
-					"fsaba004": {
-						"animation": "FSABA004.DEF",
-						"mask": [
+					"fsaba004" : {
+						"animation" : "FSABA004.DEF",
+						"mask" : [
 							"VA"
 						]
 					},
-					"fsaba005": {
-						"animation": "FSABA005.DEF",
-						"mask": [
+					"fsaba005" : {
+						"animation" : "FSABA005.DEF",
+						"mask" : [
 							"VA"
 						]
 					}

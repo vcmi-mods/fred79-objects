@@ -1,19 +1,19 @@
 {
-	"core:creatureBank": {
-		"types": {
-			"huntingLodge": {
-				"templates": {
-					"falf0117": {
-						"animation": "FALF0117.DEF",
-						"mask": [
+	"core:creatureBank" : {
+		"types" : {
+			"huntingLodge" : {
+				"templates" : {
+					"falf0117" : {
+						"animation" : "FALF0117.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
 						]
 					},
-					"falf0118": {
-						"animation": "FALF0118.DEF",
-						"mask": [
+					"falf0118" : {
+						"animation" : "FALF0118.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -21,11 +21,11 @@
 					}
 				}
 			},
-			"transylvanianTavern": {
-				"templates": {
-					"falf0130": {
-						"animation": "FALF0130.DEF",
-						"mask": [
+			"transylvanianTavern" : {
+				"templates" : {
+					"falf0130" : {
+						"animation" : "FALF0130.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -33,11 +33,11 @@
 					}
 				}
 			},
-			"homeOfTheBat": {
-				"templates": {
-					"falf0131": {
-						"animation": "FALF0131.DEF",
-						"mask": [
+			"homeOfTheBat" : {
+				"templates" : {
+					"falf0131" : {
+						"animation" : "FALF0131.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
@@ -45,35 +45,35 @@
 					}
 				}
 			},
-			"lostBottle": {
-				"templates": {
-					"focf0007": {
-						"animation": "FOCF0007.DEF",
-						"mask": [
+			"lostBottle" : {
+				"templates" : {
+					"focf0007" : {
+						"animation" : "FOCF0007.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focf0008": {
-						"animation": "FOCF0008.DEF",
-						"mask": [
+					"focf0008" : {
+						"animation" : "FOCF0008.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					}
 				}
 			},
-			"snowGrotto": {
-				"templates": {
-					"fsnf0018": {
-						"animation": "FSNF0018.DEF",
-						"mask": [
+			"snowGrotto" : {
+				"templates" : {
+					"fsnf0018" : {
+						"animation" : "FSNF0018.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVVVV",
 							"VVVVV",
@@ -83,20 +83,20 @@
 					}
 				}
 			},
-			"grotto": {
-				"templates": {
-					"frof0009": {
-						"animation": "FROF0009.DEF",
-						"mask": [
+			"grotto" : {
+				"templates" : {
+					"frof0009" : {
+						"animation" : "FROF0009.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VVBB",
 							"VBAB"
 						]
 					},
-					"focf0011": {
-						"animation": "FOCF0011.DEF",
-						"mask": [
+					"focf0011" : {
+						"animation" : "FOCF0011.DEF",
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
@@ -104,38 +104,38 @@
 							"VVBBAB",
 							"VVVVVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"fsaf0009": {
-						"animation": "FSAF0009.DEF",
-						"mask": [
+					"fsaf0009" : {
+						"animation" : "FSAF0009.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VVBB",
 							"VBAV"
 						]
 					},
-					"frof0010": {
-						"animation": "FROF0010.DEF",
-						"mask": [
+					"frof0010" : {
+						"animation" : "FROF0010.DEF",
+						"mask" : [
 							"VVV",
 							"VAV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fdif0027": {
-						"animation": "FDIF0027.DEF",
-						"mask": [
+					"fdif0027" : {
+						"animation" : "FDIF0027.DEF",
+						"mask" : [
 							"VVV",
 							"VAV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fredMapFSWF0015": {
-						"animation": "FSWF0015.DEF",
-						"mask": [
+					"fredMapFSWF0015" : {
+						"animation" : "FSWF0015.DEF",
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",

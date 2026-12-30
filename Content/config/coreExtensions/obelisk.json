@@ -1,60 +1,60 @@
 {
-	"core:obelisk": {
-		"types": {
-			"object": {
-				"templates": {
-					"fdif0033": {
-						"animation": "FDIF0033.DEF",
-						"mask": [
+	"core:obelisk" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"fdif0033" : {
+						"animation" : "FDIF0033.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"fgrf0001": {
-						"animation": "FGRF0001.DEF",
-						"mask": [
+					"fgrf0001" : {
+						"animation" : "FGRF0001.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"fgrf0002": {
-						"animation": "FGRF0002.DEF",
-						"mask": [
+					"fgrf0002" : {
+						"animation" : "FGRF0002.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"fsaf0019": {
-						"animation": "FSAF0019.DEF",
-						"mask": [
+					"fsaf0019" : {
+						"animation" : "FSAF0019.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"fsnf0012": {
-						"animation": "FSNF0012.DEF",
-						"mask": [
+					"fsnf0012" : {
+						"animation" : "FSNF0012.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"fswf0001": {
-						"animation": "FSWF0001.DEF",
-						"mask": [
+					"fswf0001" : {
+						"animation" : "FSWF0001.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"fvof0010": {
-						"animation": "FVOF0010.DEF",
-						"mask": [
+					"fvof0010" : {
+						"animation" : "FVOF0010.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"fvof0011": {
-						"animation": "FVOF0011.DEF",
-						"mask": [
+					"fvof0011" : {
+						"animation" : "FVOF0011.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]

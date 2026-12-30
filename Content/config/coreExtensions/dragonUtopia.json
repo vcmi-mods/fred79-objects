@@ -1,11 +1,11 @@
 {
-	"core:dragonUtopia": {
-		"types": {
-			"dragonUtopia": {
-				"templates": {
-					"falf0108": {
-						"animation": "FALF0108.DEF",
-						"mask": [
+	"core:dragonUtopia" : {
+		"types" : {
+			"dragonUtopia" : {
+				"templates" : {
+					"falf0108" : {
+						"animation" : "FALF0108.DEF",
+						"mask" : [
 							"VVVVVVV",
 							"VVVVVVV",
 							"VVVVBBB",
@@ -13,9 +13,9 @@
 							"VVBBBAV"
 						]
 					},
-					"fgrf0016": {
-						"animation": "FGRF0016.DEF",
-						"mask": [
+					"fgrf0016" : {
+						"animation" : "FGRF0016.DEF",
+						"mask" : [
 							"VVVVVVVV",
 							"VBBBBBBB",
 							"BBBBBBBB",
@@ -24,9 +24,9 @@
 							"VVBBBVVV"
 						]
 					},
-					"fgrf0017": {
-						"animation": "FGRF0017.DEF",
-						"mask": [
+					"fgrf0017" : {
+						"animation" : "FGRF0017.DEF",
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVBBBB",
@@ -34,9 +34,9 @@
 							"VBBBAV"
 						]
 					},
-					"frof0008": {
-						"animation": "FROF0008.DEF",
-						"mask": [
+					"frof0008" : {
+						"animation" : "FROF0008.DEF",
+						"mask" : [
 							"VVVVVVV",
 							"VVVVVVV",
 							"VVVBBBB",
@@ -44,9 +44,9 @@
 							"VVBBBAV"
 						]
 					},
-					"fsaf0001": {
-						"animation": "FSAF0001.DEF",
-						"mask": [
+					"fsaf0001" : {
+						"animation" : "FSAF0001.DEF",
+						"mask" : [
 							"VVVVVVV",
 							"VVVVVVV",
 							"VVVBBBB",
@@ -54,9 +54,9 @@
 							"VVBBBAV"
 						]
 					},
-					"fsaf0024": {
-						"animation": "FSAF0024.DEF",
-						"mask": [
+					"fsaf0024" : {
+						"animation" : "FSAF0024.DEF",
+						"mask" : [
 							"VVVVVVV",
 							"VVVVVVV",
 							"VVVBBBB",
@@ -64,9 +64,9 @@
 							"VVBBBAV"
 						]
 					},
-					"fsnf0003": {
-						"animation": "FSNF0003.DEF",
-						"mask": [
+					"fsnf0003" : {
+						"animation" : "FSNF0003.DEF",
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVBBVV",
@@ -75,9 +75,9 @@
 							"VVBBBBAV"
 						]
 					},
-					"fswf0016": {
-						"animation": "FSWF0016.DEF",
-						"mask": [
+					"fswf0016" : {
+						"animation" : "FSWF0016.DEF",
+						"mask" : [
 							"VVVVVVV",
 							"VVVVVVV",
 							"VVVBBBB",

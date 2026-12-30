@@ -1,26 +1,26 @@
 {
-	"core:gardenOfRevelation": {
-		"types": {
-			"gardenOfRevelation": {
-				"templates": {
-					"fgrf0008": {
-						"animation": "FGRF0008.DEF",
-						"mask": [
+	"core:gardenOfRevelation" : {
+		"types" : {
+			"gardenOfRevelation" : {
+				"templates" : {
+					"fgrf0008" : {
+						"animation" : "FGRF0008.DEF",
+						"mask" : [
 							"VV",
 							"AB"
 						]
 					},
-					"fgrf0009": {
-						"animation": "FGRF0009.DEF",
-						"mask": [
+					"fgrf0009" : {
+						"animation" : "FGRF0009.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VAB"
 						]
 					},
-					"fgrf0011": {
-						"animation": "FGRF0011.DEF",
-						"mask": [
+					"fgrf0011" : {
+						"animation" : "FGRF0011.DEF",
+						"mask" : [
 							"VVVV",
 							"VVBV",
 							"VBAB"

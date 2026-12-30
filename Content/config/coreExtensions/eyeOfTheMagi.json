@@ -1,18 +1,18 @@
 {
-	"core:eyeOfTheMagi": {
-		"types": {
-			"object": {
-				"templates": {
-					"fvof0008": {
-						"animation": "FVOF0008.DEF",
-						"mask": [
+	"core:eyeOfTheMagi" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"fvof0008" : {
+						"animation" : "FVOF0008.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"fvof0009": {
-						"animation": "FVOF0009.DEF",
-						"mask": [
+					"fvof0009" : {
+						"animation" : "FVOF0009.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]

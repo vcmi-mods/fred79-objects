@@ -1,215 +1,215 @@
 {
-	"fredCreatureFigures": {
-		"name": "Creature Figures",
-		"handler": "generic",
-		"types": {
-			"giantScorpion": {
-				"name": "Giant Scorpion",
-				"templates": {
-					"fmons001": {
-						"animation": "FMONS001.DEF",
-						"mask": [
+	"fredCreatureFigures" : {
+		"name" : "Creature Figures",
+		"handler" : "generic",
+		"types" : {
+			"giantScorpion" : {
+				"name" : "Giant Scorpion",
+				"templates" : {
+					"fmons001" : {
+						"animation" : "FMONS001.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					}
 				}
 			},
-			"greatSpider": {
-				"name": "Great Spider",
-				"templates": {
-					"fmons002": {
-						"animation": "FMONS002.DEF",
-						"mask": [
+			"greatSpider" : {
+				"name" : "Great Spider",
+				"templates" : {
+					"fmons002" : {
+						"animation" : "FMONS002.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					}
 				}
 			},
-			"fangalabolo": {
-				"name": "Fangalabolo",
-				"templates": {
-					"fmons003": {
-						"animation": "FMONS003.DEF",
-						"mask": [
+			"fangalabolo" : {
+				"name" : "Fangalabolo",
+				"templates" : {
+					"fmons003" : {
+						"animation" : "FMONS003.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					}
 				}
 			},
-			"apparition": {
-				"name": "Apparition",
-				"templates": {
-					"fmons004": {
-						"animation": "FMONS004.DEF",
-						"mask": [
+			"apparition" : {
+				"name" : "Apparition",
+				"templates" : {
+					"fmons004" : {
+						"animation" : "FMONS004.DEF",
+						"mask" : [
 							"VV",
 							"AV"
 						]
 					}
 				}
 			},
-			"pixie": {
-				"name": "Pixie",
-				"templates": {
-					"fmons005": {
-						"animation": "FMONS005.DEF",
-						"mask": [
+			"pixie" : {
+				"name" : "Pixie",
+				"templates" : {
+					"fmons005" : {
+						"animation" : "FMONS005.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					}
 				}
 			},
-			"vampire": {
-				"name": "Vampire",
-				"templates": {
-					"fmons006": {
-						"animation": "FMONS006.DEF",
-						"mask": [
+			"vampire" : {
+				"name" : "Vampire",
+				"templates" : {
+					"fmons006" : {
+						"animation" : "FMONS006.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					}
 				}
 			},
-			"nosferatu": {
-				"name": "Nosferatu",
-				"templates": {
-					"fmons007": {
-						"animation": "FMONS007.DEF",
-						"mask": [
+			"nosferatu" : {
+				"name" : "Nosferatu",
+				"templates" : {
+					"fmons007" : {
+						"animation" : "FMONS007.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					}
 				}
 			},
-			"acidDragon": {
-				"name": "Acid Dragon",
-				"templates": {
-					"fmons008": {
-						"animation": "FMONS008.DEF",
-						"mask": [
+			"acidDragon" : {
+				"name" : "Acid Dragon",
+				"templates" : {
+					"fmons008" : {
+						"animation" : "FMONS008.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					}
 				}
 			},
-			"diamondDragon": {
-				"name": "Diamond Dragon",
-				"templates": {
-					"fmons009": {
-						"animation": "FMONS009.DEF",
-						"mask": [
+			"diamondDragon" : {
+				"name" : "Diamond Dragon",
+				"templates" : {
+					"fmons009" : {
+						"animation" : "FMONS009.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					}
 				}
 			},
-			"boar": {
-				"name": "Boar",
-				"templates": {
-					"fmons010": {
-						"animation": "FMONS010.DEF",
-						"mask": [
+			"boar" : {
+				"name" : "Boar",
+				"templates" : {
+					"fmons010" : {
+						"animation" : "FMONS010.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					}
 				}
 			},
-			"swimmingPirate": {
-				"name": "Swimming Pirate",
-				"templates": {
-					"fmons011": {
-						"animation": "FMONS011.DEF",
-						"mask": [
+			"swimmingPirate" : {
+				"name" : "Swimming Pirate",
+				"templates" : {
+					"fmons011" : {
+						"animation" : "FMONS011.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"fmons012": {
-						"animation": "FMONS012.DEF",
-						"mask": [
+					"fmons012" : {
+						"animation" : "FMONS012.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					}
 				}
 			},
-			"swimmingSoldier": {
-				"name": "Swimming Sea Dog",
-				"templates": {
-					"fmons013": {
-						"animation": "FMONS013.DEF",
-						"mask": [
+			"swimmingSoldier" : {
+				"name" : "Swimming Sea Dog",
+				"templates" : {
+					"fmons013" : {
+						"animation" : "FMONS013.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"fmons014": {
-						"animation": "FMONS014.DEF",
-						"mask": [
+					"fmons014" : {
+						"animation" : "FMONS014.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					}
 				}
 			},
-			"rogue": {
-				"name": "Rogue",
-				"templates": {
-					"fmons015": {
-						"animation": "FMONS015.DEF",
-						"mask": [
+			"rogue" : {
+				"name" : "Rogue",
+				"templates" : {
+					"fmons015" : {
+						"animation" : "FMONS015.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					}
 				}
 			},
-			"shadowDragon": {
-				"name": "Shadow Dragon",
-				"templates": {
-					"fmons016": {
-						"animation": "FMONS016.DEF",
-						"mask": [
+			"shadowDragon" : {
+				"name" : "Shadow Dragon",
+				"templates" : {
+					"fmons016" : {
+						"animation" : "FMONS016.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					}
 				}
 			},
-			"troll": {
-				"name": "Deep One",
-				"templates": {
-					"fmons017": {
-						"animation": "FMONS017.DEF",
-						"mask": [
+			"troll" : {
+				"name" : "Deep One",
+				"templates" : {
+					"fmons017" : {
+						"animation" : "FMONS017.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"fmons018": {
-						"animation": "FMONS018.DEF",
-						"mask": [
+					"fmons018" : {
+						"animation" : "FMONS018.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]

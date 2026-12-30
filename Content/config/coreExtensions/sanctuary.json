@@ -1,19 +1,19 @@
 {
-	"core:sanctuary": {
-		"types": {
-			"object": {
-				"templates": {
-					"falf0110": {
-						"animation": "FALF0110.DEF",
-						"mask": [
+	"core:sanctuary" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"falf0110" : {
+						"animation" : "FALF0110.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VVBA"
 						]
 					},
-					"falf0111": {
-						"animation": "FALF0111.DEF",
-						"mask": [
+					"falf0111" : {
+						"animation" : "FALF0111.DEF",
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
@@ -21,9 +21,9 @@
 							"VVABVV"
 						]
 					},
-					"falf0112": {
-						"animation": "FALF0112.DEF",
-						"mask": [
+					"falf0112" : {
+						"animation" : "FALF0112.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVVVV",
 							"VVVVV",
@@ -31,9 +31,9 @@
 							"VVBAV"
 						]
 					},
-					"falf0113": {
-						"animation": "FALF0113.DEF",
-						"mask": [
+					"falf0113" : {
+						"animation" : "FALF0113.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVVVV",
 							"VVVVV",
@@ -41,9 +41,9 @@
 							"VVBAV"
 						]
 					},
-					"falf0114": {
-						"animation": "FALF0114.DEF",
-						"mask": [
+					"falf0114" : {
+						"animation" : "FALF0114.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVVVV",
 							"VVVVV",
@@ -51,9 +51,9 @@
 							"VVBAV"
 						]
 					},
-					"falf0115": {
-						"animation": "FALF0115.DEF",
-						"mask": [
+					"falf0115" : {
+						"animation" : "FALF0115.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVVVV",
 							"VVVVV",
@@ -61,25 +61,25 @@
 							"VVBAV"
 						]
 					},
-					"fdif0015": {
-						"animation": "FDIF0015.DEF",
-						"mask": [
+					"fdif0015" : {
+						"animation" : "FDIF0015.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VBBB",
 							"VVBA"
 						]
 					},
-					"fswf0017": {
-						"animation": "FSWF0017.DEF",
-						"mask": [
+					"fswf0017" : {
+						"animation" : "FSWF0017.DEF",
+						"mask" : [
 							"VV",
 							"AB"
 						]
 					},
-					"fswf0018": {
-						"animation": "FSWF0018.DEF",
-						"mask": [
+					"fswf0018" : {
+						"animation" : "FSWF0018.DEF",
+						"mask" : [
 							"VVV",
 							"VAB"
 						]

@@ -1,11 +1,11 @@
 {
-	"core:creatureGeneratorSpecial": {
-		"types": {
-			"golemFactory": {
-				"templates": {
-					"falf0018": {
-						"animation": "FALF0018.DEF",
-						"mask": [
+	"core:creatureGeneratorSpecial" : {
+		"types" : {
+			"golemFactory" : {
+				"templates" : {
+					"falf0018" : {
+						"animation" : "FALF0018.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",

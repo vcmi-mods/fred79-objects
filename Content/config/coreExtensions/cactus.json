@@ -1,163 +1,163 @@
 {
-	"core:cactus": {
-		"types": {
-			"object": {
-				"templates": {
-					"frop0001": {
-						"animation": "FROP0001.DEF",
-						"mask": [
+	"core:cactus" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"frop0001" : {
+						"animation" : "FROP0001.DEF",
+						"mask" : [
 							"VV",
 							"VB"
 						]
 					},
-					"frop0002": {
-						"animation": "FROP0002.DEF",
-						"mask": [
+					"frop0002" : {
+						"animation" : "FROP0002.DEF",
+						"mask" : [
 							"VV",
 							"VB"
 						]
 					},
-					"frop0003": {
-						"animation": "FROP0003.DEF",
-						"mask": [
+					"frop0003" : {
+						"animation" : "FROP0003.DEF",
+						"mask" : [
 							"VV",
 							"VB"
 						]
 					},
-					"frop0004": {
-						"animation": "FROP0004.DEF",
-						"mask": [
+					"frop0004" : {
+						"animation" : "FROP0004.DEF",
+						"mask" : [
 							"VB"
 						]
 					},
-					"frop0005": {
-						"animation": "FROP0005.DEF",
-						"mask": [
+					"frop0005" : {
+						"animation" : "FROP0005.DEF",
+						"mask" : [
 							"VV",
 							"VB"
 						]
 					},
-					"frop0006": {
-						"animation": "FROP0006.DEF",
-						"mask": [
-							"VV",
-							"BB"
-						]
-					},
-					"frop0007": {
-						"animation": "FROP0007.DEF",
-						"mask": [
+					"frop0006" : {
+						"animation" : "FROP0006.DEF",
+						"mask" : [
 							"VV",
 							"BB"
 						]
 					},
-					"frop0008": {
-						"animation": "FROP0008.DEF",
-						"mask": [
-							"VV",
-							"VB"
-						]
-					},
-					"frop0009": {
-						"animation": "FROP0009.DEF",
-						"mask": [
+					"frop0007" : {
+						"animation" : "FROP0007.DEF",
+						"mask" : [
 							"VV",
 							"BB"
 						]
 					},
-					"frop0010": {
-						"animation": "FROP0010.DEF",
-						"mask": [
+					"frop0008" : {
+						"animation" : "FROP0008.DEF",
+						"mask" : [
+							"VV",
+							"VB"
+						]
+					},
+					"frop0009" : {
+						"animation" : "FROP0009.DEF",
+						"mask" : [
 							"VV",
 							"BB"
 						]
 					},
-					"frop0011": {
-						"animation": "FROP0011.DEF",
-						"mask": [
+					"frop0010" : {
+						"animation" : "FROP0010.DEF",
+						"mask" : [
+							"VV",
+							"BB"
+						]
+					},
+					"frop0011" : {
+						"animation" : "FROP0011.DEF",
+						"mask" : [
 							"VV",
 							"VB"
 						]
 					},
-					"frop0012": {
-						"animation": "FROP0012.DEF",
-						"mask": [
+					"frop0012" : {
+						"animation" : "FROP0012.DEF",
+						"mask" : [
 							"VB"
 						]
 					},
-					"frop0013": {
-						"animation": "FROP0013.DEF",
-						"mask": [
+					"frop0013" : {
+						"animation" : "FROP0013.DEF",
+						"mask" : [
 							"VB"
 						]
 					},
-					"frop0014": {
-						"animation": "FROP0014.DEF",
-						"mask": [
+					"frop0014" : {
+						"animation" : "FROP0014.DEF",
+						"mask" : [
 							"VB"
 						]
 					},
-					"frop0015": {
-						"animation": "FROP0015.DEF",
-						"mask": [
+					"frop0015" : {
+						"animation" : "FROP0015.DEF",
+						"mask" : [
 							"VB"
 						]
 					},
-					"frop0016": {
-						"animation": "FROP0016.DEF",
-						"mask": [
+					"frop0016" : {
+						"animation" : "FROP0016.DEF",
+						"mask" : [
 							"VB"
 						]
 					},
-					"frop0017": {
-						"animation": "FROP0017.DEF",
-						"mask": [
+					"frop0017" : {
+						"animation" : "FROP0017.DEF",
+						"mask" : [
 							"VB"
 						]
 					},
-					"frop0018": {
-						"animation": "FROP0018.DEF",
-						"mask": [
+					"frop0018" : {
+						"animation" : "FROP0018.DEF",
+						"mask" : [
 							"VB"
 						]
 					},
-					"frop0019": {
-						"animation": "FROP0019.DEF",
-						"mask": [
+					"frop0019" : {
+						"animation" : "FROP0019.DEF",
+						"mask" : [
 							"VB"
 						]
 					},
-					"frop0020": {
-						"animation": "FROP0020.DEF",
-						"mask": [
+					"frop0020" : {
+						"animation" : "FROP0020.DEF",
+						"mask" : [
 							"VV",
 							"VB"
 						]
 					},
-					"frop0021": {
-						"animation": "FROP0021.DEF",
-						"mask": [
+					"frop0021" : {
+						"animation" : "FROP0021.DEF",
+						"mask" : [
 							"VV",
 							"VB"
 						]
 					},
-					"frop0022": {
-						"animation": "FROP0022.DEF",
-						"mask": [
+					"frop0022" : {
+						"animation" : "FROP0022.DEF",
+						"mask" : [
 							"VV",
 							"VB"
 						]
 					},
-					"frop0023": {
-						"animation": "FROP0023.DEF",
-						"mask": [
+					"frop0023" : {
+						"animation" : "FROP0023.DEF",
+						"mask" : [
 							"VV",
 							"VB"
 						]
 					},
-					"frop0024": {
-						"animation": "FROP0024.DEF",
-						"mask": [
+					"frop0024" : {
+						"animation" : "FROP0024.DEF",
+						"mask" : [
 							"VV",
 							"VB"
 						]

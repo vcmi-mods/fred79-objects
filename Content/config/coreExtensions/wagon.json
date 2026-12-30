@@ -1,11 +1,11 @@
 {
-	"core:wagon": {
-		"types": {
-			"wagon": {
-				"templates": {
-					"falf0215": {
-						"animation": "FALF0215.DEF",
-						"mask": [
+	"core:wagon" : {
+		"types" : {
+			"wagon" : {
+				"templates" : {
+					"falf0215" : {
+						"animation" : "FALF0215.DEF",
+						"mask" : [
 							"VV",
 							"BA"
 						]

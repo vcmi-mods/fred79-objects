@@ -1,88 +1,88 @@
 {
-	"core:keymasterTent": {
-		"types": {
-			"lblue": {
-				"templates": {
-					"falf0144": {
-						"animation": "FALF0144.DEF",
-						"mask": [
+	"core:keymasterTent" : {
+		"types" : {
+			"lblue" : {
+				"templates" : {
+					"falf0144" : {
+						"animation" : "FALF0144.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					}
 				}
 			},
-			"green": {
-				"templates": {
-					"falf0145": {
-						"animation": "FALF0145.DEF",
-						"mask": [
+			"green" : {
+				"templates" : {
+					"falf0145" : {
+						"animation" : "FALF0145.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					}
 				}
 			},
-			"red": {
-				"templates": {
-					"falf0146": {
-						"animation": "FALF0146.DEF",
-						"mask": [
+			"red" : {
+				"templates" : {
+					"falf0146" : {
+						"animation" : "FALF0146.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					}
 				}
 			},
-			"dblue": {
-				"templates": {
-					"falf0147": {
-						"animation": "FALF0147.DEF",
-						"mask": [
+			"dblue" : {
+				"templates" : {
+					"falf0147" : {
+						"animation" : "FALF0147.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					}
 				}
 			},
-			"brown": {
-				"templates": {
-					"falf0148": {
-						"animation": "FALF0148.DEF",
-						"mask": [
+			"brown" : {
+				"templates" : {
+					"falf0148" : {
+						"animation" : "FALF0148.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					}
 				}
 			},
-			"purple": {
-				"templates": {
-					"falf0149": {
-						"animation": "FALF0149.DEF",
-						"mask": [
+			"purple" : {
+				"templates" : {
+					"falf0149" : {
+						"animation" : "FALF0149.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					}
 				}
 			},
-			"white": {
-				"templates": {
-					"falf0150": {
-						"animation": "FALF0150.DEF",
-						"mask": [
+			"white" : {
+				"templates" : {
+					"falf0150" : {
+						"animation" : "FALF0150.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					}
 				}
 			},
-			"black": {
-				"templates": {
-					"falf0151": {
-						"animation": "FALF0151.DEF",
-						"mask": [
+			"black" : {
+				"templates" : {
+					"falf0151" : {
+						"animation" : "FALF0151.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]

@@ -1,138 +1,138 @@
 {
-	"fredAdventureCaves": {
-		"name": "Adventure Caves",
-		"handler": "generic",
-		"types": {
-			"cave": {
-				"name": "Cave",
-				"templates": {
-					"fdif0030": {
-						"animation": "FDIF0030.DEF",
-						"mask": [
+	"fredAdventureCaves" : {
+		"name" : "Adventure Caves",
+		"handler" : "generic",
+		"types" : {
+			"cave" : {
+				"name" : "Cave",
+				"templates" : {
+					"fdif0030" : {
+						"animation" : "FDIF0030.DEF",
+						"mask" : [
 							"VVV",
 							"BBB",
 							"BAB"
 						]
 					},
-					"fdif0031": {
-						"animation": "FDIF0031.DEF",
-						"mask": [
+					"fdif0031" : {
+						"animation" : "FDIF0031.DEF",
+						"mask" : [
 							"VVV",
 							"BAB"
 						]
 					},
-					"fgrf0023": {
-						"animation": "FGRF0023.DEF",
-						"mask": [
+					"fgrf0023" : {
+						"animation" : "FGRF0023.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVVVV",
 							"VBBBB",
 							"VBABV"
 						]
 					},
-					"fgrf0024": {
-						"animation": "FGRF0024.DEF",
-						"mask": [
+					"fgrf0024" : {
+						"animation" : "FGRF0024.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVVVV",
 							"BBBBB",
 							"VBABV"
 						]
 					},
-					"fgrf0025": {
-						"animation": "FGRF0025.DEF",
-						"mask": [
+					"fgrf0025" : {
+						"animation" : "FGRF0025.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VAB"
 						]
 					},
-					"fgrf0026": {
-						"animation": "FGRF0026.DEF",
-						"mask": [
+					"fgrf0026" : {
+						"animation" : "FGRF0026.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"frof0003": {
-						"animation": "FROF0003.DEF",
-						"mask": [
+					"frof0003" : {
+						"animation" : "FROF0003.DEF",
+						"mask" : [
 							"VBBVV",
 							"VBBBV",
 							"VBABV"
 						]
 					},
-					"frof0004": {
-						"animation": "FROF0004.DEF",
-						"mask": [
+					"frof0004" : {
+						"animation" : "FROF0004.DEF",
+						"mask" : [
 							"VBBVV",
 							"VBBBV",
 							"VBABV"
 						]
 					},
-					"fsaf0004": {
-						"animation": "FSAF0004.DEF",
-						"mask": [
+					"fsaf0004" : {
+						"animation" : "FSAF0004.DEF",
+						"mask" : [
 							"VVVV",
 							"VVBV",
 							"BBAB"
 						]
 					},
-					"fsaf0007": {
-						"animation": "FSAF0007.DEF",
-						"mask": [
+					"fsaf0007" : {
+						"animation" : "FSAF0007.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVVVV",
 							"BBBBB",
 							"BBABB"
 						]
 					},
-					"fsaf0028": {
-						"animation": "FSAF0028.DEF",
-						"mask": [
+					"fsaf0028" : {
+						"animation" : "FSAF0028.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVBBV",
 							"VBBAB"
 						]
 					},
-					"fsnf0002": {
-						"animation": "FSNF0002.DEF",
-						"mask": [
+					"fsnf0002" : {
+						"animation" : "FSNF0002.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
 						]
 					},
-					"fsnf0005": {
-						"animation": "FSNF0005.DEF",
-						"mask": [
+					"fsnf0005" : {
+						"animation" : "FSNF0005.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVVVV",
 							"BBBBB",
 							"BBABB"
 						]
 					},
-					"fswf0007": {
-						"animation": "FSWF0007.DEF",
-						"mask": [
+					"fswf0007" : {
+						"animation" : "FSWF0007.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVVVV",
 							"VVBAB",
 							"VVVVV"
 						]
 					},
-					"fswf0014": {
-						"animation": "FSWF0014.DEF",
-						"mask": [
+					"fswf0014" : {
+						"animation" : "FSWF0014.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
 						]
 					},
-					"fswf0015": {
-						"animation": "FSWF0015.DEF",
-						"mask": [
+					"fswf0015" : {
+						"animation" : "FSWF0015.DEF",
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
@@ -141,26 +141,26 @@
 							"VVBBAB"
 						]
 					},
-					"fswf0019": {
-						"animation": "FSWF0019.DEF",
-						"mask": [
+					"fswf0019" : {
+						"animation" : "FSWF0019.DEF",
+						"mask" : [
 							"VVVV",
 							"BBBB",
 							"BBAB"
 						]
 					},
-					"fvof0013": {
-						"animation": "FVOF0013.DEF",
-						"mask": [
+					"fvof0013" : {
+						"animation" : "FVOF0013.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVVVV",
 							"BBBBB",
 							"VBABB"
 						]
 					},
-					"fvof0014": {
-						"animation": "FVOF0014.DEF",
-						"mask": [
+					"fvof0014" : {
+						"animation" : "FVOF0014.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VVBB",

@@ -1,19 +1,19 @@
 {
-	"core:mine": {
-		"types": {
-			"alchemistLab": {
-				"templates": {
-					"falm0001": {
-						"animation": "FALM0001.DEF",
-						"mask": [
+	"core:mine" : {
+		"types" : {
+			"alchemistLab" : {
+				"templates" : {
+					"falm0001" : {
+						"animation" : "FALM0001.DEF",
+						"mask" : [
 							"VVV",
 							"BBB",
 							"BAB"
 						]
 					},
-					"fsnm0009": {
-						"animation": "FSNM0009.DEF",
-						"mask": [
+					"fsnm0009" : {
+						"animation" : "FSNM0009.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"BAB"
@@ -21,222 +21,222 @@
 					}
 				}
 			},
-			"sulfurDune": {
-				"templates": {
-					"falm0002": {
-						"animation": "FALM0002.DEF",
-						"mask": [
+			"sulfurDune" : {
+				"templates" : {
+					"falm0002" : {
+						"animation" : "FALM0002.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
 						]
 					},
-					"falm0003": {
-						"animation": "fred79NoFlag/FALM0003.DEF",
-						"mask": [
+					"falm0003" : {
+						"animation" : "fred79NoFlag/FALM0003.DEF",
+						"mask" : [
 							"VVV",
 							"BAB"
 						]
 					},
-					"fdim0007": {
-						"animation": "FDIM0007.DEF",
-						"mask": [
+					"fdim0007" : {
+						"animation" : "FDIM0007.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fgrm0010": {
-						"animation": "FGRM0010.DEF",
-						"mask": [
+					"fgrm0010" : {
+						"animation" : "FGRM0010.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fgrm0013": {
-						"animation": "FGRM0013.DEF",
-						"mask": [
+					"fgrm0013" : {
+						"animation" : "FGRM0013.DEF",
+						"mask" : [
 							"VVBB",
 							"VBAB"
 						]
 					},
-					"focm0005": {
-						"animation": "fred79NoFlag/FOCM0005.DEF",
-						"mask": [
+					"focm0005" : {
+						"animation" : "fred79NoFlag/FOCM0005.DEF",
+						"mask" : [
 							"VVVVV",
 							"VBBBV",
 							"VBABV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"from0010": {
-						"animation": "FROM0010.DEF",
-						"mask": [
+					"from0010" : {
+						"animation" : "FROM0010.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"from0013": {
-						"animation": "FROM0013.DEF",
-						"mask": [
+					"from0013" : {
+						"animation" : "FROM0013.DEF",
+						"mask" : [
 							"VVVV",
 							"VBAB"
 						]
 					},
-					"fsam0006": {
-						"animation": "FSAM0006.DEF",
-						"mask": [
+					"fsam0006" : {
+						"animation" : "FSAM0006.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fsnm0007": {
-						"animation": "FSNM0007.DEF",
-						"mask": [
+					"fsnm0007" : {
+						"animation" : "FSNM0007.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fsum0007": {
-						"animation": "FSUM0007.DEF",
-						"mask": [
+					"fsum0007" : {
+						"animation" : "FSUM0007.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fswm0009": {
-						"animation": "FSWM0009.DEF",
-						"mask": [
+					"fswm0009" : {
+						"animation" : "FSWM0009.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvom0007": {
-						"animation": "FVOM0007.DEF",
-						"mask": [
+					"fvom0007" : {
+						"animation" : "FVOM0007.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvom0010": {
-						"animation": "FVOM0010.DEF",
-						"mask": [
+					"fvom0010" : {
+						"animation" : "FVOM0010.DEF",
+						"mask" : [
 							"VVVV",
 							"VBAB"
 						]
 					}
 				}
 			},
-			"sawmill": {
-				"templates": {
-					"falm0004": {
-						"animation": "fred79NoFlag/FALM0004.DEF",
-						"mask": [
+			"sawmill" : {
+				"templates" : {
+					"falm0004" : {
+						"animation" : "fred79NoFlag/FALM0004.DEF",
+						"mask" : [
 							"VVV",
 							"VBV",
 							"VBA"
 						]
 					},
-					"fgrm0011": {
-						"animation": "FGRM0011.DEF",
-						"mask": [
+					"fgrm0011" : {
+						"animation" : "FGRM0011.DEF",
+						"mask" : [
 							"VVVVV",
 							"VBBBB",
 							"VBBAB"
 						]
 					},
-					"fgrm0021": {
-						"animation": "FGRM0021.DEF",
-						"mask": [
+					"fgrm0021" : {
+						"animation" : "FGRM0021.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVBBB",
 							"VBBAB"
 						]
 					},
-					"fgrm0022": {
-						"animation": "FGRM0022.DEF",
-						"mask": [
+					"fgrm0022" : {
+						"animation" : "FGRM0022.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVBBB",
 							"VBBAB"
 						]
 					},
-					"from0011": {
-						"animation": "FROM0011.DEF",
-						"mask": [
+					"from0011" : {
+						"animation" : "FROM0011.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVVBB",
 							"VBBAB"
 						]
 					},
-					"fsam0007": {
-						"animation": "FSAM0007.DEF",
-						"mask": [
+					"fsam0007" : {
+						"animation" : "FSAM0007.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVBBB",
 							"VBBAB"
 						]
 					},
-					"fsam0008": {
-						"animation": "FSAM0008.DEF",
-						"mask": [
+					"fsam0008" : {
+						"animation" : "FSAM0008.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVBBB",
 							"VBBAB"
 						]
 					},
-					"fsnm0008": {
-						"animation": "FSNM0008.DEF",
-						"mask": [
+					"fsnm0008" : {
+						"animation" : "FSNM0008.DEF",
+						"mask" : [
 							"VVVVV",
 							"VBBBB",
 							"VBBAB"
 						]
 					},
-					"fsum0008": {
-						"animation": "FSUM0008.DEF",
-						"mask": [
+					"fsum0008" : {
+						"animation" : "FSUM0008.DEF",
+						"mask" : [
 							"VVVVV",
 							"VBBBB",
 							"VBBAB"
 						]
 					},
-					"fswm0010": {
-						"animation": "fred79NoFlag/FSWM0010.DEF",
-						"mask": [
+					"fswm0010" : {
+						"animation" : "fred79NoFlag/FSWM0010.DEF",
+						"mask" : [
 							"VVVVV",
 							"VBBBB",
 							"VBBAB"
 						]
 					},
-					"fswm0011": {
-						"animation": "FSWM0011.DEF",
-						"mask": [
+					"fswm0011" : {
+						"animation" : "FSWM0011.DEF",
+						"mask" : [
 							"VVVVV",
 							"VBBBB",
 							"VBBAB"
 						]
 					},
-					"fswm0012": {
-						"animation": "FSWM0012.DEF",
-						"mask": [
+					"fswm0012" : {
+						"animation" : "FSWM0012.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVBBB",
 							"VBBAB"
 						]
 					},
-					"fvom0008": {
-						"animation": "FVOM0008.DEF",
-						"mask": [
+					"fvom0008" : {
+						"animation" : "FVOM0008.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVBBB",
 							"VBBAB"
@@ -244,419 +244,419 @@
 					}
 				}
 			},
-			"crystalCavern": {
-				"templates": {
-					"fdim0001": {
-						"animation": "fred79NoFlag/FDIM0001.DEF",
-						"mask": [
+			"crystalCavern" : {
+				"templates" : {
+					"fdim0001" : {
+						"animation" : "fred79NoFlag/FDIM0001.DEF",
+						"mask" : [
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"fgrm0001": {
-						"animation": "fred79NoFlag/FGRM0001.DEF",
-						"mask": [
+					"fgrm0001" : {
+						"animation" : "fred79NoFlag/FGRM0001.DEF",
+						"mask" : [
 							"VVV",
 							"BAB"
 						]
 					},
-					"fgrm0002": {
-						"animation": "fred79NoFlag/FGRM0002.DEF",
-						"mask": [
+					"fgrm0002" : {
+						"animation" : "fred79NoFlag/FGRM0002.DEF",
+						"mask" : [
 							"VVV",
 							"BAB"
 						]
 					},
-					"fgrm0014": {
-						"animation": "fred79NoFlag/FGRM0014.DEF",
-						"mask": [
+					"fgrm0014" : {
+						"animation" : "fred79NoFlag/FGRM0014.DEF",
+						"mask" : [
 							"VVBB",
 							"VBAB"
 						]
 					},
-					"fgrm0018": {
-						"animation": "FGRM0018.DEF",
-						"mask": [
+					"fgrm0018" : {
+						"animation" : "FGRM0018.DEF",
+						"mask" : [
 							"VBV",
 							"BAB"
 						]
 					},
-					"focm0001": {
-						"animation": "FOCM0001.DEF",
-						"mask": [
+					"focm0001" : {
+						"animation" : "FOCM0001.DEF",
+						"mask" : [
 							"VVVVV",
 							"VBBBV",
 							"VBABV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"from0001": {
-						"animation": "FROM0001.DEF",
-						"mask": [
+					"from0001" : {
+						"animation" : "FROM0001.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"BAB"
 						]
 					},
-					"from0004": {
-						"animation": "fred79NoFlag/FROM0004.DEF",
-						"mask": [
+					"from0004" : {
+						"animation" : "fred79NoFlag/FROM0004.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"from0014": {
-						"animation": "FROM0014.DEF",
-						"mask": [
+					"from0014" : {
+						"animation" : "FROM0014.DEF",
+						"mask" : [
 							"VVVV",
 							"VBAB"
 						]
 					},
-					"from0020": {
-						"animation": "FROM0020.DEF",
-						"mask": [
+					"from0020" : {
+						"animation" : "FROM0020.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"fsam0001": {
-						"animation": "FSAM0001.DEF",
-						"mask": [
+					"fsam0001" : {
+						"animation" : "FSAM0001.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"fsnm0001": {
-						"animation": "fred79NoFlag/FSNM0001.DEF",
-						"mask": [
+					"fsnm0001" : {
+						"animation" : "fred79NoFlag/FSNM0001.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VBAB"
 						]
 					},
-					"fsum0002": {
-						"animation": "FSUM0002.DEF",
-						"mask": [
+					"fsum0002" : {
+						"animation" : "FSUM0002.DEF",
+						"mask" : [
 							"VVVV",
 							"VBAB"
 						]
 					},
-					"fswm0001": {
-						"animation": "fred79NoFlag/FSWM0001.DEF",
-						"mask": [
+					"fswm0001" : {
+						"animation" : "fred79NoFlag/FSWM0001.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"fswm0004": {
-						"animation": "fred79NoFlag/FSWM0004.DEF",
-						"mask": [
+					"fswm0004" : {
+						"animation" : "fred79NoFlag/FSWM0004.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VBAB"
 						]
 					},
-					"fvom0001": {
-						"animation": "fred79NoFlag/FVOM0001.DEF",
-						"mask": [
+					"fvom0001" : {
+						"animation" : "fred79NoFlag/FVOM0001.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VBAB"
 						]
 					},
-					"fvom0011": {
-						"animation": "FVOM0011.DEF",
-						"mask": [
+					"fvom0011" : {
+						"animation" : "FVOM0011.DEF",
+						"mask" : [
 							"VVVV",
 							"VBAB"
 						]
 					}
 				}
 			},
-			"goldMine": {
-				"templates": {
-					"fdim0002": {
-						"animation": "fred79NoFlag/FDIM0002.DEF",
-						"mask": [
+			"goldMine" : {
+				"templates" : {
+					"fdim0002" : {
+						"animation" : "fred79NoFlag/FDIM0002.DEF",
+						"mask" : [
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"fgrm0003": {
-						"animation": "fred79NoFlag/FGRM0003.DEF",
-						"mask": [
+					"fgrm0003" : {
+						"animation" : "fred79NoFlag/FGRM0003.DEF",
+						"mask" : [
 							"VVV",
 							"BAB"
 						]
 					},
-					"fgrm0004": {
-						"animation": "fred79NoFlag/FGRM0004.DEF",
-						"mask": [
+					"fgrm0004" : {
+						"animation" : "fred79NoFlag/FGRM0004.DEF",
+						"mask" : [
 							"VVV",
 							"BAB"
 						]
 					},
-					"fgrm0016": {
-						"animation": "fred79NoFlag/FGRM0016.DEF",
-						"mask": [
+					"fgrm0016" : {
+						"animation" : "fred79NoFlag/FGRM0016.DEF",
+						"mask" : [
 							"VVBB",
 							"VBAB"
 						]
 					},
-					"fgrm0019": {
-						"animation": "FGRM0019.DEF",
-						"mask": [
+					"fgrm0019" : {
+						"animation" : "FGRM0019.DEF",
+						"mask" : [
 							"VBV",
 							"BAB"
 						]
 					},
-					"focm0002": {
-						"animation": "fred79NoFlag/FOCM0002.DEF",
-						"mask": [
+					"focm0002" : {
+						"animation" : "fred79NoFlag/FOCM0002.DEF",
+						"mask" : [
 							"VVVVV",
 							"VBBBV",
 							"VBABV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"from0002": {
-						"animation": "FROM0002.DEF",
-						"mask": [
+					"from0002" : {
+						"animation" : "FROM0002.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"BAB"
 						]
 					},
-					"from0005": {
-						"animation": "fred79NoFlag/FROM0005.DEF",
-						"mask": [
+					"from0005" : {
+						"animation" : "fred79NoFlag/FROM0005.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"from0016": {
-						"animation": "FROM0016.DEF",
-						"mask": [
+					"from0016" : {
+						"animation" : "FROM0016.DEF",
+						"mask" : [
 							"VVVV",
 							"VBAB"
 						]
 					},
-					"from0018": {
-						"animation": "FROM0018.DEF",
-						"mask": [
+					"from0018" : {
+						"animation" : "FROM0018.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"fsam0002": {
-						"animation": "FSAM0002.DEF",
-						"mask": [
+					"fsam0002" : {
+						"animation" : "FSAM0002.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"fsnm0002": {
-						"animation": "FSNM0002.DEF",
-						"mask": [
+					"fsnm0002" : {
+						"animation" : "FSNM0002.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VBAB"
 						]
 					},
-					"fsum0003": {
-						"animation": "FSUM0003.DEF",
-						"mask": [
+					"fsum0003" : {
+						"animation" : "FSUM0003.DEF",
+						"mask" : [
 							"VVVV",
 							"VBAB"
 						]
 					},
-					"fswm0002": {
-						"animation": "fred79NoFlag/FSWM0002.DEF",
-						"mask": [
+					"fswm0002" : {
+						"animation" : "fred79NoFlag/FSWM0002.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"fswm0005": {
-						"animation": "fred79NoFlag/FSWM0005.DEF",
-						"mask": [
+					"fswm0005" : {
+						"animation" : "fred79NoFlag/FSWM0005.DEF",
+						"mask" : [
 							"VVVV",
 							"VBAB"
 						]
 					},
-					"fvom0002": {
-						"animation": "fred79NoFlag/FVOM0002.DEF",
-						"mask": [
+					"fvom0002" : {
+						"animation" : "fred79NoFlag/FVOM0002.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VBAB"
 						]
 					},
-					"fvom0013": {
-						"animation": "FVOM0013.DEF",
-						"mask": [
+					"fvom0013" : {
+						"animation" : "FVOM0013.DEF",
+						"mask" : [
 							"VVVV",
 							"VBAB"
 						]
 					}
 				}
 			},
-			"abandoned": {
-				"templates": {
-					"fdim0003": {
-						"animation": "FDIM0003.DEF",
-						"mask": [
+			"abandoned" : {
+				"templates" : {
+					"fdim0003" : {
+						"animation" : "FDIM0003.DEF",
+						"mask" : [
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"fdtm0001": {
-						"animation": "FDTM0001.DEF",
-						"mask": [
+					"fdtm0001" : {
+						"animation" : "FDTM0001.DEF",
+						"mask" : [
 							"VVVV",
 							"VVBV",
 							"VBAB"
 						]
 					},
-					"fgrm0005": {
-						"animation": "FGRM0005.DEF",
-						"mask": [
+					"fgrm0005" : {
+						"animation" : "FGRM0005.DEF",
+						"mask" : [
 							"VVV",
 							"BAB"
 						]
 					},
-					"fgrm0006": {
-						"animation": "FGRM0006.DEF",
-						"mask": [
+					"fgrm0006" : {
+						"animation" : "FGRM0006.DEF",
+						"mask" : [
 							"VVV",
 							"BAB"
 						]
 					},
-					"fgrm0017": {
-						"animation": "fred79NoFlag/FGRM0017.DEF",
-						"mask": [
+					"fgrm0017" : {
+						"animation" : "fred79NoFlag/FGRM0017.DEF",
+						"mask" : [
 							"VBB",
 							"BAB"
 						]
 					},
-					"fgrm0020": {
-						"animation": "FGRM0020.DEF",
-						"mask": [
+					"fgrm0020" : {
+						"animation" : "FGRM0020.DEF",
+						"mask" : [
 							"VBV",
 							"BAB"
 						]
 					},
-					"focm0006": {
-						"animation": "fred79NoFlag/FOCM0006.DEF",
-						"mask": [
+					"focm0006" : {
+						"animation" : "fred79NoFlag/FOCM0006.DEF",
+						"mask" : [
 							"VVVVV",
 							"VBBBV",
 							"VBABV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"from0003": {
-						"animation": "FROM0003.DEF",
-						"mask": [
+					"from0003" : {
+						"animation" : "FROM0003.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"BAB"
 						]
 					},
-					"from0006": {
-						"animation": "FROM0006.DEF",
-						"mask": [
+					"from0006" : {
+						"animation" : "FROM0006.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"from0017": {
-						"animation": "fred79NoFlag/FROM0017.DEF",
-						"mask": [
+					"from0017" : {
+						"animation" : "fred79NoFlag/FROM0017.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"from0019": {
-						"animation": "FROM0019.DEF",
-						"mask": [
+					"from0019" : {
+						"animation" : "FROM0019.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"fsam0003": {
-						"animation": "FSAM0003.DEF",
-						"mask": [
+					"fsam0003" : {
+						"animation" : "FSAM0003.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"fsam0009": {
-						"animation": "fred79NoFlag/FSAM0009.DEF",
-						"mask": [
+					"fsam0009" : {
+						"animation" : "fred79NoFlag/FSAM0009.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"fsnm0003": {
-						"animation": "FSNM0003.DEF",
-						"mask": [
+					"fsnm0003" : {
+						"animation" : "FSNM0003.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VBAB"
 						]
 					},
-					"fsum0001": {
-						"animation": "FSUM0001.DEF",
-						"mask": [
+					"fsum0001" : {
+						"animation" : "FSUM0001.DEF",
+						"mask" : [
 							"VVVV",
 							"VBAB"
 						]
 					},
-					"fsum0004": {
-						"animation": "FSUM0004.DEF",
-						"mask": [
+					"fsum0004" : {
+						"animation" : "FSUM0004.DEF",
+						"mask" : [
 							"VVVV",
 							"VBAB"
 						]
 					},
-					"fswm0003": {
-						"animation": "FSWM0003.DEF",
-						"mask": [
+					"fswm0003" : {
+						"animation" : "FSWM0003.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBB",
 							"VBAB"
 						]
 					},
-					"fswm0006": {
-						"animation": "FSWM0006.DEF",
-						"mask": [
+					"fswm0006" : {
+						"animation" : "FSWM0006.DEF",
+						"mask" : [
 							"VVVV",
 							"VBAB"
 						]
 					},
-					"fvom0003": {
-						"animation": "FVOM0003.DEF",
-						"mask": [
+					"fvom0003" : {
+						"animation" : "FVOM0003.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VBAB"
@@ -664,235 +664,235 @@
 					}
 				}
 			},
-			"gemPond": {
-				"templates": {
-					"fdim0004": {
-						"animation": "fred79NoFlag/FDIM0004.DEF",
-						"mask": [
+			"gemPond" : {
+				"templates" : {
+					"fdim0004" : {
+						"animation" : "fred79NoFlag/FDIM0004.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						]
 					},
-					"fdim0006": {
-						"animation": "FDIM0006.DEF",
-						"mask": [
+					"fdim0006" : {
+						"animation" : "FDIM0006.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fgrm0007": {
-						"animation": "fred79NoFlag/FGRM0007.DEF",
-						"mask": [
+					"fgrm0007" : {
+						"animation" : "fred79NoFlag/FGRM0007.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						]
 					},
-					"fgrm0009": {
-						"animation": "FGRM0009.DEF",
-						"mask": [
+					"fgrm0009" : {
+						"animation" : "FGRM0009.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fgrm0015": {
-						"animation": "fred79NoFlag/FGRM0015.DEF",
-						"mask": [
+					"fgrm0015" : {
+						"animation" : "fred79NoFlag/FGRM0015.DEF",
+						"mask" : [
 							"VVBB",
 							"VBAB"
 						]
 					},
-					"focm0003": {
-						"animation": "fred79NoFlag/FOCM0003.DEF",
-						"mask": [
+					"focm0003" : {
+						"animation" : "fred79NoFlag/FOCM0003.DEF",
+						"mask" : [
 							"VVVVV",
 							"VBBBV",
 							"VBABV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"from0007": {
-						"animation": "fred79NoFlag/FROM0007.DEF",
-						"mask": [
+					"from0007" : {
+						"animation" : "fred79NoFlag/FROM0007.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						]
 					},
-					"from0009": {
-						"animation": "FROM0009.DEF",
-						"mask": [
+					"from0009" : {
+						"animation" : "FROM0009.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"from0015": {
-						"animation": "FROM0015.DEF",
-						"mask": [
+					"from0015" : {
+						"animation" : "FROM0015.DEF",
+						"mask" : [
 							"VVVV",
 							"VBAB"
 						]
 					},
-					"fsam0005": {
-						"animation": "FSAM0005.DEF",
-						"mask": [
+					"fsam0005" : {
+						"animation" : "FSAM0005.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fsnm0004": {
-						"animation": "FSNM0004.DEF",
-						"mask": [
+					"fsnm0004" : {
+						"animation" : "FSNM0004.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						]
 					},
-					"fsnm0006": {
-						"animation": "FSNM0006.DEF",
-						"mask": [
+					"fsnm0006" : {
+						"animation" : "FSNM0006.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fsum0006": {
-						"animation": "FSUM0006.DEF",
-						"mask": [
+					"fsum0006" : {
+						"animation" : "FSUM0006.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fswm0008": {
-						"animation": "FSWM0008.DEF",
-						"mask": [
+					"fswm0008" : {
+						"animation" : "FSWM0008.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvom0004": {
-						"animation": "fred79NoFlag/FVOM0004.DEF",
-						"mask": [
+					"fvom0004" : {
+						"animation" : "fred79NoFlag/FVOM0004.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						]
 					},
-					"fvom0006": {
-						"animation": "FVOM0006.DEF",
-						"mask": [
+					"fvom0006" : {
+						"animation" : "FVOM0006.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvom0012": {
-						"animation": "FVOM0012.DEF",
-						"mask": [
+					"fvom0012" : {
+						"animation" : "FVOM0012.DEF",
+						"mask" : [
 							"VVVV",
 							"VBAB"
 						]
 					}
 				}
 			},
-			"orePit": {
-				"templates": {
-					"fdim0005": {
-						"animation": "FDIM0005.DEF",
-						"mask": [
+			"orePit" : {
+				"templates" : {
+					"fdim0005" : {
+						"animation" : "FDIM0005.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fgrm0008": {
-						"animation": "FGRM0008.DEF",
-						"mask": [
+					"fgrm0008" : {
+						"animation" : "FGRM0008.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fgrm0012": {
-						"animation": "FGRM0012.DEF",
-						"mask": [
+					"fgrm0012" : {
+						"animation" : "FGRM0012.DEF",
+						"mask" : [
 							"VVBB",
 							"VBAB"
 						]
 					},
-					"focm0004": {
-						"animation": "fred79NoFlag/FOCM0004.DEF",
-						"mask": [
+					"focm0004" : {
+						"animation" : "fred79NoFlag/FOCM0004.DEF",
+						"mask" : [
 							"VVVVV",
 							"VBBBV",
 							"VBABV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"from0008": {
-						"animation": "FROM0008.DEF",
-						"mask": [
+					"from0008" : {
+						"animation" : "FROM0008.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"from0012": {
-						"animation": "FROM0012.DEF",
-						"mask": [
+					"from0012" : {
+						"animation" : "FROM0012.DEF",
+						"mask" : [
 							"VVVV",
 							"VBAB"
 						]
 					},
-					"fsam0004": {
-						"animation": "FSAM0004.DEF",
-						"mask": [
+					"fsam0004" : {
+						"animation" : "FSAM0004.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fsnm0005": {
-						"animation": "FSNM0005.DEF",
-						"mask": [
+					"fsnm0005" : {
+						"animation" : "FSNM0005.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fsum0005": {
-						"animation": "FSUM0005.DEF",
-						"mask": [
+					"fsum0005" : {
+						"animation" : "FSUM0005.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fswm0007": {
-						"animation": "FSWM0007.DEF",
-						"mask": [
+					"fswm0007" : {
+						"animation" : "FSWM0007.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvom0005": {
-						"animation": "FVOM0005.DEF",
-						"mask": [
+					"fvom0005" : {
+						"animation" : "FVOM0005.DEF",
+						"mask" : [
 							"BBB",
 							"BAB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvom0009": {
-						"animation": "FVOM0009.DEF",
-						"mask": [
+					"fvom0009" : {
+						"animation" : "FVOM0009.DEF",
+						"mask" : [
 							"VVVV",
 							"VBAB"
 						]

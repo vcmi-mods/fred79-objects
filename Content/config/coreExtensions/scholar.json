@@ -1,60 +1,60 @@
 {
-	"core:scholar": {
-		"types": {
-			"scholar": {
-				"templates": {
-					"falf0152": {
-						"animation": "FALF0152.DEF",
-						"mask": [
+	"core:scholar" : {
+		"types" : {
+			"scholar" : {
+				"templates" : {
+					"falf0152" : {
+						"animation" : "FALF0152.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"falf0153": {
-						"animation": "FALF0153.DEF",
-						"mask": [
+					"falf0153" : {
+						"animation" : "FALF0153.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"falf0154": {
-						"animation": "FALF0154.DEF",
-						"mask": [
+					"falf0154" : {
+						"animation" : "FALF0154.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"falf0155": {
-						"animation": "FALF0155.DEF",
-						"mask": [
+					"falf0155" : {
+						"animation" : "FALF0155.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"falf0156": {
-						"animation": "FALF0156.DEF",
-						"mask": [
+					"falf0156" : {
+						"animation" : "FALF0156.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"falf0157": {
-						"animation": "FALF0157.DEF",
-						"mask": [
+					"falf0157" : {
+						"animation" : "FALF0157.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"falf0158": {
-						"animation": "FALF0158.DEF",
-						"mask": [
+					"falf0158" : {
+						"animation" : "FALF0158.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"falf0159": {
-						"animation": "FALF0159.DEF",
-						"mask": [
+					"falf0159" : {
+						"animation" : "FALF0159.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]

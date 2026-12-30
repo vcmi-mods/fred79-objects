@@ -1,24 +1,24 @@
 {
-	"core:leanTo": {
-		"types": {
-			"leanTo": {
-				"templates": {
-					"falf0216": {
-						"animation": "FALF0216.DEF",
-						"mask": [
+	"core:leanTo" : {
+		"types" : {
+			"leanTo" : {
+				"templates" : {
+					"falf0216" : {
+						"animation" : "FALF0216.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"fsaf0012": {
-						"animation": "FSAF0012.DEF",
-						"mask": [
+					"fsaf0012" : {
+						"animation" : "FSAF0012.DEF",
+						"mask" : [
 							"VA"
 						]
 					},
-					"fsnf0019": {
-						"animation": "FSNF0019.DEF",
-						"mask": [
+					"fsnf0019" : {
+						"animation" : "FSNF0019.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"

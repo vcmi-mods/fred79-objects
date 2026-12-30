@@ -1,96 +1,96 @@
 {
-	"core:seerHut": {
-		"types": {
-			"0": {
-				"templates": {
-					"falf0092": {
-						"animation": "FALF0092.DEF",
-						"mask": [
+	"core:seerHut" : {
+		"types" : {
+			"0" : {
+				"templates" : {
+					"falf0092" : {
+						"animation" : "FALF0092.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VBBB",
 							"VVAV"
 						]
 					},
-					"falf0093": {
-						"animation": "FALF0093.DEF",
-						"mask": [
+					"falf0093" : {
+						"animation" : "FALF0093.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VBBB",
 							"VVAV"
 						]
 					},
-					"falf0094": {
-						"animation": "FALF0094.DEF",
-						"mask": [
+					"falf0094" : {
+						"animation" : "FALF0094.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VBBB",
 							"VVAV"
 						]
 					},
-					"falf0095": {
-						"animation": "FALF0095.DEF",
-						"mask": [
+					"falf0095" : {
+						"animation" : "FALF0095.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VBBB",
 							"VVAV"
 						]
 					},
-					"falf0096": {
-						"animation": "FALF0096.DEF",
-						"mask": [
+					"falf0096" : {
+						"animation" : "FALF0096.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VBBB",
 							"VVAV"
 						]
 					},
-					"falf0097": {
-						"animation": "FALF0097.DEF",
-						"mask": [
+					"falf0097" : {
+						"animation" : "FALF0097.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VVVV",
 							"VVAB"
 						]
 					},
-					"falf0098": {
-						"animation": "FALF0098.DEF",
-						"mask": [
+					"falf0098" : {
+						"animation" : "FALF0098.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
 						]
 					},
-					"falf0099": {
-						"animation": "FALF0099.DEF",
-						"mask": [
+					"falf0099" : {
+						"animation" : "FALF0099.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VBBB",
 							"VABB"
 						]
 					},
-					"falf0100": {
-						"animation": "FALF0100.DEF",
-						"mask": [
+					"falf0100" : {
+						"animation" : "FALF0100.DEF",
+						"mask" : [
 							"VVV",
 							"VBA"
 						]
 					},
-					"falf0101": {
-						"animation": "FALF0101.DEF",
-						"mask": [
+					"falf0101" : {
+						"animation" : "FALF0101.DEF",
+						"mask" : [
 							"VVV",
 							"VBA"
 						]
 					},
-					"fgrf0012": {
-						"animation": "FGRF0012.DEF",
-						"mask": [
+					"fgrf0012" : {
+						"animation" : "FGRF0012.DEF",
+						"mask" : [
 							"VVV",
 							"VBA"
 						]

@@ -1,35 +1,35 @@
 {
-	"core:crypt": {
-		"types": {
-			"crypt": {
-				"templates": {
-					"fdif0011": {
-						"animation": "FDIF0011.DEF",
-						"mask": [
+	"core:crypt" : {
+		"types" : {
+			"crypt" : {
+				"templates" : {
+					"fdif0011" : {
+						"animation" : "FDIF0011.DEF",
+						"mask" : [
 							"VVV",
 							"VBV",
 							"VBA"
 						]
 					},
-					"fdif0012": {
-						"animation": "FDIF0012.DEF",
-						"mask": [
+					"fdif0012" : {
+						"animation" : "FDIF0012.DEF",
+						"mask" : [
 							"VVV",
 							"VBV",
 							"VBA"
 						]
 					},
-					"fdif0013": {
-						"animation": "FDIF0013.DEF",
-						"mask": [
+					"fdif0013" : {
+						"animation" : "FDIF0013.DEF",
+						"mask" : [
 							"VVV",
 							"VVB",
 							"VAB"
 						]
 					},
-					"fdif0014": {
-						"animation": "FDIF0014.DEF",
-						"mask": [
+					"fdif0014" : {
+						"animation" : "FDIF0014.DEF",
+						"mask" : [
 							"VVV",
 							"VBV",
 							"VBA"

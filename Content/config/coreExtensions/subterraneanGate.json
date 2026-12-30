@@ -1,28 +1,28 @@
 {
-	"core:subterraneanGate": {
-		"types": {
-			"object": {
-				"templates": {
-					"fdif0029": {
-						"animation": "FDIF0029.DEF",
-						"mask": [
+	"core:subterraneanGate" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"fdif0029" : {
+						"animation" : "FDIF0029.DEF",
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVBBB",
 							"VVVBAB"
 						]
 					},
-					"fsnf0001": {
-						"animation": "FSNF0001.DEF",
-						"mask": [
+					"fsnf0001" : {
+						"animation" : "FSNF0001.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VBAB"
 						]
 					},
-					"fredMapFROF0004": {
-						"animation": "FROF0004.DEF",
-						"mask": [
+					"fredMapFROF0004" : {
+						"animation" : "FROF0004.DEF",
+						"mask" : [
 							"VVVVV",
 							"VBBBV",
 							"VBABV"

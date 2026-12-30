@@ -1,19 +1,19 @@
 {
-	"core:waterWheel": {
-		"types": {
-			"waterWheel": {
-				"templates": {
-					"fgrf0003": {
-						"animation": "FGRF0003.DEF",
-						"mask": [
+	"core:waterWheel" : {
+		"types" : {
+			"waterWheel" : {
+				"templates" : {
+					"fgrf0003" : {
+						"animation" : "FGRF0003.DEF",
+						"mask" : [
 							"VVV",
 							"BBB",
 							"BBA"
 						]
 					},
-					"fsnf0006": {
-						"animation": "FSNF0006.DEF",
-						"mask": [
+					"fsnf0006" : {
+						"animation" : "FSNF0006.DEF",
+						"mask" : [
 							"VVV",
 							"BBB",
 							"BBA"

@@ -1,43 +1,43 @@
 {
-	"wake-of-gods.mapobjects.sphinxes:zsphnx10": {
-		"types": {
-			"zsphnx10": {
-				"templates": {
-					"fdif0032": {
-						"animation": "FDIF0032.DEF",
-						"mask": [
+	"wake-of-gods.mapobjects.sphinxes:zsphnx10" : {
+		"types" : {
+			"zsphnx10" : {
+				"templates" : {
+					"fdif0032" : {
+						"animation" : "FDIF0032.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VVA"
 						]
 					},
-					"fsaf0027": {
-						"animation": "FSAF0027.DEF",
-						"mask": [
+					"fsaf0027" : {
+						"animation" : "FSAF0027.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VVA"
 						]
 					},
-					"fsnf0016": {
-						"animation": "FSNF0016.DEF",
-						"mask": [
+					"fsnf0016" : {
+						"animation" : "FSNF0016.DEF",
+						"mask" : [
 							"VVV",
 							"VBV",
 							"BAB"
 						]
 					},
-					"fswf0020": {
-						"animation": "FSWF0020.DEF",
-						"mask": [
+					"fswf0020" : {
+						"animation" : "FSWF0020.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VVA"
 						]
 					},
-					"fvof0015": {
-						"animation": "FVOF0015.DEF",
-						"mask": [
+					"fvof0015" : {
+						"animation" : "FVOF0015.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VVA"
@@ -47,18 +47,18 @@
 			}
 		}
 	},
-	"wake-of-gods.mapobjects.sphinxes:zsphnx13": {
-		"types": {
-			"zsphnx13": {
-				"templates": {
-					"focf0012": {
-						"animation": "FOCF0012.DEF",
-						"mask": [
+	"wake-of-gods.mapobjects.sphinxes:zsphnx13" : {
+		"types" : {
+			"zsphnx13" : {
+				"templates" : {
+					"focf0012" : {
+						"animation" : "FOCF0012.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VVA"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					}

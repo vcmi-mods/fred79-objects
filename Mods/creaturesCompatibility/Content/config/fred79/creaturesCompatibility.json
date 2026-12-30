@@ -1,11 +1,11 @@
 {
-	"core:creatureGeneratorCommon": {
-		"types": {
-			"dragonGraveyard": {
-				"templates": {
-					"falf0074": {
-						"animation": "fred79NoFlag/FALF0074.DEF",
-						"mask": [
+	"core:creatureGeneratorCommon" : {
+		"types" : {
+			"dragonGraveyard" : {
+				"templates" : {
+					"falf0074" : {
+						"animation" : "fred79NoFlag/FALF0074.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBB",
@@ -14,22 +14,22 @@
 					}
 				}
 			},
-			"howlingHollow": {
-				"templates": {
-					"falf0075": {
-						"animation": "fred79NoFlag/FALF0075.DEF",
-						"mask": [
+			"howlingHollow" : {
+				"templates" : {
+					"falf0075" : {
+						"animation" : "fred79NoFlag/FALF0075.DEF",
+						"mask" : [
 							"VVV",
 							"VAB"
 						]
 					}
 				}
 			},
-			"snowman": {
-				"templates": {
-					"falf0077": {
-						"animation": "FALF0077.DEF",
-						"mask": [
+			"snowman" : {
+				"templates" : {
+					"falf0077" : {
+						"animation" : "FALF0077.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VVBB",
@@ -38,22 +38,22 @@
 					}
 				}
 			},
-			"dreamHorse-shoe": {
-				"templates": {
-					"falf0078": {
-						"animation": "FALF0078.DEF",
-						"mask": [
+			"dreamHorse-shoe" : {
+				"templates" : {
+					"falf0078" : {
+						"animation" : "FALF0078.DEF",
+						"mask" : [
 							"VV",
 							"AB"
 						]
 					}
 				}
 			},
-			"snowCoveredPosition": {
-				"templates": {
-					"falf0080": {
-						"animation": "FALF0080.DEF",
-						"mask": [
+			"snowCoveredPosition" : {
+				"templates" : {
+					"falf0080" : {
+						"animation" : "FALF0080.DEF",
+						"mask" : [
 							"VVV",
 							"VVB",
 							"VAB"
@@ -61,11 +61,11 @@
 					}
 				}
 			},
-			"sylvanHomestead": {
-				"templates": {
-					"falf0081": {
-						"animation": "fred79NoFlag/FALF0081.DEF",
-						"mask": [
+			"sylvanHomestead" : {
+				"templates" : {
+					"falf0081" : {
+						"animation" : "fred79NoFlag/FALF0081.DEF",
+						"mask" : [
 							"VVV",
 							"VBV",
 							"VBA"
@@ -73,11 +73,11 @@
 					}
 				}
 			},
-			"enchantedTower": {
-				"templates": {
-					"falf0082": {
-						"animation": "fred79NoFlag/FALF0082.DEF",
-						"mask": [
+			"enchantedTower" : {
+				"templates" : {
+					"falf0082" : {
+						"animation" : "fred79NoFlag/FALF0082.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",

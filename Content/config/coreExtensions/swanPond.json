@@ -1,23 +1,23 @@
 {
-	"core:swanPond": {
-		"types": {
-			"swanPond": {
-				"templates": {
-					"fdif0001": {
-						"animation": "FDIF0001.DEF",
-						"mask": [
+	"core:swanPond" : {
+		"types" : {
+			"swanPond" : {
+				"templates" : {
+					"fdif0001" : {
+						"animation" : "FDIF0001.DEF",
+						"mask" : [
 							"VBA"
 						]
 					},
-					"fgrf0004": {
-						"animation": "FGRF0004.DEF",
-						"mask": [
+					"fgrf0004" : {
+						"animation" : "FGRF0004.DEF",
+						"mask" : [
 							"VAB"
 						]
 					},
-					"fswf0004": {
-						"animation": "FSWF0004.DEF",
-						"mask": [
+					"fswf0004" : {
+						"animation" : "FSWF0004.DEF",
+						"mask" : [
 							"VAB"
 						]
 					}

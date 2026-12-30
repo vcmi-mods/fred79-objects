@@ -1,70 +1,70 @@
 {
-	"core:lavaFlow": {
-		"types": {
-			"object": {
-				"templates": {
-					"fvod0001": {
-						"animation": "FVOD0001.DEF",
-						"mask": [
+	"core:lavaFlow" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"fvod0001" : {
+						"animation" : "FVOD0001.DEF",
+						"mask" : [
 							"VBB",
 							"BBB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvod0002": {
-						"animation": "FVOD0002.DEF",
-						"mask": [
+					"fvod0002" : {
+						"animation" : "FVOD0002.DEF",
+						"mask" : [
 							"BB",
 							"BB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvod0003": {
-						"animation": "FVOD0003.DEF",
-						"mask": [
+					"fvod0003" : {
+						"animation" : "FVOD0003.DEF",
+						"mask" : [
 							"VB",
 							"BB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvod0008": {
-						"animation": "FVOD0008.DEF",
-						"mask": [
+					"fvod0008" : {
+						"animation" : "FVOD0008.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvod0009": {
-						"animation": "FVOD0009.DEF",
-						"mask": [
+					"fvod0009" : {
+						"animation" : "FVOD0009.DEF",
+						"mask" : [
 							"VV",
 							"VV",
 							"VV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvod0010": {
-						"animation": "FVOD0010.DEF",
-						"mask": [
+					"fvod0010" : {
+						"animation" : "FVOD0010.DEF",
+						"mask" : [
 							"VV",
 							"BB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvot0017": {
-						"animation": "FVOT0017.DEF",
-						"mask": [
+					"fvot0017" : {
+						"animation" : "FVOT0017.DEF",
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvot0018": {
-						"animation": "FVOT0018.DEF",
-						"mask": [
+					"fvot0018" : {
+						"animation" : "FVOT0018.DEF",
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV",
@@ -72,11 +72,11 @@
 							"VVVVVVVV",
 							"VVVVVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvot0019": {
-						"animation": "FVOT0019.DEF",
-						"mask": [
+					"fvot0019" : {
+						"animation" : "FVOT0019.DEF",
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
@@ -84,20 +84,20 @@
 							"VVVVVV",
 							"VVVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvot0020": {
-						"animation": "FVOT0020.DEF",
-						"mask": [
+					"fvot0020" : {
+						"animation" : "FVOT0020.DEF",
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvot0021": {
-						"animation": "FVOT0021.DEF",
-						"mask": [
+					"fvot0021" : {
+						"animation" : "FVOT0021.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",
@@ -105,49 +105,49 @@
 							"VVV",
 							"VVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvot0022": {
-						"animation": "FVOT0022.DEF",
-						"mask": [
+					"fvot0022" : {
+						"animation" : "FVOT0022.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvot0023": {
-						"animation": "FVOT0023.DEF",
-						"mask": [
+					"fvot0023" : {
+						"animation" : "FVOT0023.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvot0024": {
-						"animation": "FVOT0024.DEF",
-						"mask": [
+					"fvot0024" : {
+						"animation" : "FVOT0024.DEF",
+						"mask" : [
 							"VV",
 							"VV",
 							"VV",
 							"VV",
 							"VV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvot0097": {
-						"animation": "FVOT0097.DEF",
-						"mask": [
+					"fvot0097" : {
+						"animation" : "FVOT0097.DEF",
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvot0098": {
-						"animation": "FVOT0098.DEF",
-						"mask": [
+					"fvot0098" : {
+						"animation" : "FVOT0098.DEF",
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV",
@@ -155,11 +155,11 @@
 							"VVVVVVVV",
 							"VVVVVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvot0099": {
-						"animation": "FVOT0099.DEF",
-						"mask": [
+					"fvot0099" : {
+						"animation" : "FVOT0099.DEF",
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
@@ -167,20 +167,20 @@
 							"VVVVVV",
 							"VVVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvot0100": {
-						"animation": "FVOT0100.DEF",
-						"mask": [
+					"fvot0100" : {
+						"animation" : "FVOT0100.DEF",
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvot0101": {
-						"animation": "FVOT0101.DEF",
-						"mask": [
+					"fvot0101" : {
+						"animation" : "FVOT0101.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",
@@ -188,35 +188,35 @@
 							"VVV",
 							"VVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvot0102": {
-						"animation": "FVOT0102.DEF",
-						"mask": [
+					"fvot0102" : {
+						"animation" : "FVOT0102.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvot0103": {
-						"animation": "FVOT0103.DEF",
-						"mask": [
+					"fvot0103" : {
+						"animation" : "FVOT0103.DEF",
+						"mask" : [
 							"VVVVV",
 							"VVVVV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fvot0104": {
-						"animation": "FVOT0104.DEF",
-						"mask": [
+					"fvot0104" : {
+						"animation" : "FVOT0104.DEF",
+						"mask" : [
 							"VV",
 							"VV",
 							"VV",
 							"VV",
 							"VV"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					}
 				}
 			}

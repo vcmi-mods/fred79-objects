@@ -1,137 +1,137 @@
 {
-	"core:treasureChest": {
-		"types": {
-			"treasureChest": {
-				"templates": {
-					"ftrbc001": {
-						"animation": "FTRBC001.DEF",
-						"mask": [
+	"core:treasureChest" : {
+		"types" : {
+			"treasureChest" : {
+				"templates" : {
+					"ftrbc001" : {
+						"animation" : "FTRBC001.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"ftrbc002": {
-						"animation": "FTRBC002.DEF",
-						"mask": [
+					"ftrbc002" : {
+						"animation" : "FTRBC002.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"ftrbc003": {
-						"animation": "FTRBC003.DEF",
-						"mask": [
+					"ftrbc003" : {
+						"animation" : "FTRBC003.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"ftrbc004": {
-						"animation": "FTRBC004.DEF",
-						"mask": [
+					"ftrbc004" : {
+						"animation" : "FTRBC004.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"ftrbc005": {
-						"animation": "FTRBC005.DEF",
-						"mask": [
+					"ftrbc005" : {
+						"animation" : "FTRBC005.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"ftrbc006": {
-						"animation": "FTRBC006.DEF",
-						"mask": [
+					"ftrbc006" : {
+						"animation" : "FTRBC006.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"ftrbc007": {
-						"animation": "FTRBC007.DEF",
-						"mask": [
+					"ftrbc007" : {
+						"animation" : "FTRBC007.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"ftrbc008": {
-						"animation": "FTRBC008.DEF",
-						"mask": [
+					"ftrbc008" : {
+						"animation" : "FTRBC008.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"ftrbc009": {
-						"animation": "FTRBC009.DEF",
-						"mask": [
+					"ftrbc009" : {
+						"animation" : "FTRBC009.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"ftrbc010": {
-						"animation": "FTRBC010.DEF",
-						"mask": [
+					"ftrbc010" : {
+						"animation" : "FTRBC010.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"ftrtc001": {
-						"animation": "FTRTC001.DEF",
-						"mask": [
+					"ftrtc001" : {
+						"animation" : "FTRTC001.DEF",
+						"mask" : [
 							"VA"
 						]
 					},
-					"ftrtc002": {
-						"animation": "FTRTC002.DEF",
-						"mask": [
+					"ftrtc002" : {
+						"animation" : "FTRTC002.DEF",
+						"mask" : [
 							"VA"
 						]
 					},
-					"ftrtc003": {
-						"animation": "FTRTC003.DEF",
-						"mask": [
+					"ftrtc003" : {
+						"animation" : "FTRTC003.DEF",
+						"mask" : [
 							"VA"
 						]
 					},
-					"ftrtc004": {
-						"animation": "FTRTC004.DEF",
-						"mask": [
+					"ftrtc004" : {
+						"animation" : "FTRTC004.DEF",
+						"mask" : [
 							"VA"
 						]
 					},
-					"ftrtc005": {
-						"animation": "FTRTC005.DEF",
-						"mask": [
+					"ftrtc005" : {
+						"animation" : "FTRTC005.DEF",
+						"mask" : [
 							"VA"
 						]
 					},
-					"ftrtc006": {
-						"animation": "FTRTC006.DEF",
-						"mask": [
+					"ftrtc006" : {
+						"animation" : "FTRTC006.DEF",
+						"mask" : [
 							"VA"
 						]
 					},
-					"ftrtc007": {
-						"animation": "FTRTC007.DEF",
-						"mask": [
+					"ftrtc007" : {
+						"animation" : "FTRTC007.DEF",
+						"mask" : [
 							"VA"
 						]
 					},
-					"ftrtc008": {
-						"animation": "FTRTC008.DEF",
-						"mask": [
+					"ftrtc008" : {
+						"animation" : "FTRTC008.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"ftrtc009": {
-						"animation": "FTRTC009.DEF",
-						"mask": [
+					"ftrtc009" : {
+						"animation" : "FTRTC009.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"ftrtc010": {
-						"animation": "FTRTC010.DEF",
-						"mask": [
+					"ftrtc010" : {
+						"animation" : "FTRTC010.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]

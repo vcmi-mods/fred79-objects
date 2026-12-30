@@ -1,11 +1,11 @@
 {
-	"core:windmill": {
-		"types": {
-			"windmill": {
-				"templates": {
-					"falf0212": {
-						"animation": "FALF0212.DEF",
-						"mask": [
+	"core:windmill" : {
+		"types" : {
+			"windmill" : {
+				"templates" : {
+					"falf0212" : {
+						"animation" : "FALF0212.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VBBB",

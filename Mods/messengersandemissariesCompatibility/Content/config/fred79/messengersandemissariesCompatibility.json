@@ -1,11 +1,11 @@
 {
-	"core:creatureBank": {
-		"types": {
-			"martialSpiritPalace": {
-				"templates": {
-					"falf0183": {
-						"animation": "FALF0183.DEF",
-						"mask": [
+	"core:creatureBank" : {
+		"types" : {
+			"martialSpiritPalace" : {
+				"templates" : {
+					"falf0183" : {
+						"animation" : "FALF0183.DEF",
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"BBBBBBBV",
@@ -16,11 +16,11 @@
 					}
 				}
 			},
-			"pacificationCitadel": {
-				"templates": {
-					"falf0184": {
-						"animation": "FALF0184.DEF",
-						"mask": [
+			"pacificationCitadel" : {
+				"templates" : {
+					"falf0184" : {
+						"animation" : "FALF0184.DEF",
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVBBBBVV",
@@ -31,11 +31,11 @@
 					}
 				}
 			},
-			"magiciansMonastery": {
-				"templates": {
-					"falf0185": {
-						"animation": "FALF0185.DEF",
-						"mask": [
+			"magiciansMonastery" : {
+				"templates" : {
+					"falf0185" : {
+						"animation" : "FALF0185.DEF",
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVBBBBB",
@@ -46,11 +46,11 @@
 					}
 				}
 			},
-			"legendsLibrary": {
-				"templates": {
-					"falf0186": {
-						"animation": "FALF0186.DEF",
-						"mask": [
+			"legendsLibrary" : {
+				"templates" : {
+					"falf0186" : {
+						"animation" : "FALF0186.DEF",
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVBBBBVV",

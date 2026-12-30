@@ -1,11 +1,11 @@
 {
-	"core:witchHut": {
-		"types": {
-			"witchHut": {
-				"templates": {
-					"falf0230": {
-						"animation": "FALF0230.DEF",
-						"mask": [
+	"core:witchHut" : {
+		"types" : {
+			"witchHut" : {
+				"templates" : {
+					"falf0230" : {
+						"animation" : "FALF0230.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VAV"

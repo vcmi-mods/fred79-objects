@@ -1,35 +1,35 @@
 {
-	"core:marlettoTower": {
-		"types": {
-			"marlettoTower": {
-				"templates": {
-					"falf0087": {
-						"animation": "FALF0087.DEF",
-						"mask": [
+	"core:marlettoTower" : {
+		"types" : {
+			"marlettoTower" : {
+				"templates" : {
+					"falf0087" : {
+						"animation" : "FALF0087.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
 						]
 					},
-					"frof0012": {
-						"animation": "FROF0012.DEF",
-						"mask": [
+					"frof0012" : {
+						"animation" : "FROF0012.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVA"
 						]
 					},
-					"fredMapFALF0086": {
-						"animation": "FALF0086.DEF",
-						"mask": [
+					"fredMapFALF0086" : {
+						"animation" : "FALF0086.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VBA"
 						]
 					},
-					"fredMapFALF0102": {
-						"animation": "FALF0102.DEF",
-						"mask": [
+					"fredMapFALF0102" : {
+						"animation" : "FALF0102.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VVVV",

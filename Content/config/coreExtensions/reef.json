@@ -1,552 +1,552 @@
 {
-	"core:reef": {
-		"types": {
-			"object": {
-				"templates": {
-					"focx0001": {
-						"animation": "FOCX0001.DEF",
-						"mask": [
+	"core:reef" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"focx0001" : {
+						"animation" : "FOCX0001.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0002": {
-						"animation": "FOCX0002.DEF",
-						"mask": [
+					"focx0002" : {
+						"animation" : "FOCX0002.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0003": {
-						"animation": "FOCX0003.DEF",
-						"mask": [
+					"focx0003" : {
+						"animation" : "FOCX0003.DEF",
+						"mask" : [
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0004": {
-						"animation": "FOCX0004.DEF",
-						"mask": [
+					"focx0004" : {
+						"animation" : "FOCX0004.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0005": {
-						"animation": "FOCX0005.DEF",
-						"mask": [
+					"focx0005" : {
+						"animation" : "FOCX0005.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0006": {
-						"animation": "FOCX0006.DEF",
-						"mask": [
+					"focx0006" : {
+						"animation" : "FOCX0006.DEF",
+						"mask" : [
 							"V",
 							"V"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0007": {
-						"animation": "FOCX0007.DEF",
-						"mask": [
+					"focx0007" : {
+						"animation" : "FOCX0007.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0008": {
-						"animation": "FOCX0008.DEF",
-						"mask": [
+					"focx0008" : {
+						"animation" : "FOCX0008.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0009": {
-						"animation": "FOCX0009.DEF",
-						"mask": [
+					"focx0009" : {
+						"animation" : "FOCX0009.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0010": {
-						"animation": "FOCX0010.DEF",
-						"mask": [
+					"focx0010" : {
+						"animation" : "FOCX0010.DEF",
+						"mask" : [
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0011": {
-						"animation": "FOCX0011.DEF",
-						"mask": [
+					"focx0011" : {
+						"animation" : "FOCX0011.DEF",
+						"mask" : [
 							"V"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0012": {
-						"animation": "FOCX0012.DEF",
-						"mask": [
+					"focx0012" : {
+						"animation" : "FOCX0012.DEF",
+						"mask" : [
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0013": {
-						"animation": "FOCX0013.DEF",
-						"mask": [
+					"focx0013" : {
+						"animation" : "FOCX0013.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0014": {
-						"animation": "FOCX0014.DEF",
-						"mask": [
+					"focx0014" : {
+						"animation" : "FOCX0014.DEF",
+						"mask" : [
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0015": {
-						"animation": "FOCX0015.DEF",
-						"mask": [
+					"focx0015" : {
+						"animation" : "FOCX0015.DEF",
+						"mask" : [
 							"V"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0016": {
-						"animation": "FOCX0016.DEF",
-						"mask": [
+					"focx0016" : {
+						"animation" : "FOCX0016.DEF",
+						"mask" : [
 							"V",
 							"V"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0017": {
-						"animation": "FOCX0017.DEF",
-						"mask": [
+					"focx0017" : {
+						"animation" : "FOCX0017.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0018": {
-						"animation": "FOCX0018.DEF",
-						"mask": [
+					"focx0018" : {
+						"animation" : "FOCX0018.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0019": {
-						"animation": "FOCX0019.DEF",
-						"mask": [
+					"focx0019" : {
+						"animation" : "FOCX0019.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0020": {
-						"animation": "FOCX0020.DEF",
-						"mask": [
+					"focx0020" : {
+						"animation" : "FOCX0020.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0021": {
-						"animation": "FOCX0021.DEF",
-						"mask": [
+					"focx0021" : {
+						"animation" : "FOCX0021.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0022": {
-						"animation": "FOCX0022.DEF",
-						"mask": [
+					"focx0022" : {
+						"animation" : "FOCX0022.DEF",
+						"mask" : [
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0023": {
-						"animation": "FOCX0023.DEF",
-						"mask": [
+					"focx0023" : {
+						"animation" : "FOCX0023.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0024": {
-						"animation": "FOCX0024.DEF",
-						"mask": [
+					"focx0024" : {
+						"animation" : "FOCX0024.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0025": {
-						"animation": "FOCX0025.DEF",
-						"mask": [
+					"focx0025" : {
+						"animation" : "FOCX0025.DEF",
+						"mask" : [
 							"V",
 							"V"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0026": {
-						"animation": "FOCX0026.DEF",
-						"mask": [
+					"focx0026" : {
+						"animation" : "FOCX0026.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0027": {
-						"animation": "FOCX0027.DEF",
-						"mask": [
+					"focx0027" : {
+						"animation" : "FOCX0027.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0028": {
-						"animation": "FOCX0028.DEF",
-						"mask": [
+					"focx0028" : {
+						"animation" : "FOCX0028.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0029": {
-						"animation": "FOCX0029.DEF",
-						"mask": [
+					"focx0029" : {
+						"animation" : "FOCX0029.DEF",
+						"mask" : [
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0030": {
-						"animation": "FOCX0030.DEF",
-						"mask": [
+					"focx0030" : {
+						"animation" : "FOCX0030.DEF",
+						"mask" : [
 							"V"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0031": {
-						"animation": "FOCX0031.DEF",
-						"mask": [
+					"focx0031" : {
+						"animation" : "FOCX0031.DEF",
+						"mask" : [
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0032": {
-						"animation": "FOCX0032.DEF",
-						"mask": [
+					"focx0032" : {
+						"animation" : "FOCX0032.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0033": {
-						"animation": "FOCX0033.DEF",
-						"mask": [
+					"focx0033" : {
+						"animation" : "FOCX0033.DEF",
+						"mask" : [
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0034": {
-						"animation": "FOCX0034.DEF",
-						"mask": [
+					"focx0034" : {
+						"animation" : "FOCX0034.DEF",
+						"mask" : [
 							"V"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0035": {
-						"animation": "FOCX0035.DEF",
-						"mask": [
+					"focx0035" : {
+						"animation" : "FOCX0035.DEF",
+						"mask" : [
 							"V",
 							"V"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0036": {
-						"animation": "FOCX0036.DEF",
-						"mask": [
+					"focx0036" : {
+						"animation" : "FOCX0036.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0037": {
-						"animation": "FOCX0037.DEF",
-						"mask": [
+					"focx0037" : {
+						"animation" : "FOCX0037.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0087": {
-						"animation": "FOCX0087.DEF",
-						"mask": [
+					"focx0087" : {
+						"animation" : "FOCX0087.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0088": {
-						"animation": "FOCX0088.DEF",
-						"mask": [
+					"focx0088" : {
+						"animation" : "FOCX0088.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0089": {
-						"animation": "FOCX0089.DEF",
-						"mask": [
+					"focx0089" : {
+						"animation" : "FOCX0089.DEF",
+						"mask" : [
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0090": {
-						"animation": "FOCX0090.DEF",
-						"mask": [
+					"focx0090" : {
+						"animation" : "FOCX0090.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0091": {
-						"animation": "FOCX0091.DEF",
-						"mask": [
+					"focx0091" : {
+						"animation" : "FOCX0091.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0092": {
-						"animation": "FOCX0092.DEF",
-						"mask": [
+					"focx0092" : {
+						"animation" : "FOCX0092.DEF",
+						"mask" : [
 							"V",
 							"V"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0093": {
-						"animation": "FOCX0093.DEF",
-						"mask": [
+					"focx0093" : {
+						"animation" : "FOCX0093.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0094": {
-						"animation": "FOCX0094.DEF",
-						"mask": [
+					"focx0094" : {
+						"animation" : "FOCX0094.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0095": {
-						"animation": "FOCX0095.DEF",
-						"mask": [
+					"focx0095" : {
+						"animation" : "FOCX0095.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0096": {
-						"animation": "FOCX0096.DEF",
-						"mask": [
+					"focx0096" : {
+						"animation" : "FOCX0096.DEF",
+						"mask" : [
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0097": {
-						"animation": "FOCX0097.DEF",
-						"mask": [
+					"focx0097" : {
+						"animation" : "FOCX0097.DEF",
+						"mask" : [
 							"V"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0098": {
-						"animation": "FOCX0098.DEF",
-						"mask": [
+					"focx0098" : {
+						"animation" : "FOCX0098.DEF",
+						"mask" : [
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0099": {
-						"animation": "FOCX0099.DEF",
-						"mask": [
+					"focx0099" : {
+						"animation" : "FOCX0099.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0100": {
-						"animation": "FOCX0100.DEF",
-						"mask": [
+					"focx0100" : {
+						"animation" : "FOCX0100.DEF",
+						"mask" : [
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0101": {
-						"animation": "FOCX0101.DEF",
-						"mask": [
+					"focx0101" : {
+						"animation" : "FOCX0101.DEF",
+						"mask" : [
 							"V"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0102": {
-						"animation": "FOCX0102.DEF",
-						"mask": [
+					"focx0102" : {
+						"animation" : "FOCX0102.DEF",
+						"mask" : [
 							"V",
 							"V"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0103": {
-						"animation": "FOCX0103.DEF",
-						"mask": [
+					"focx0103" : {
+						"animation" : "FOCX0103.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					},
-					"focx0104": {
-						"animation": "FOCX0104.DEF",
-						"mask": [
+					"focx0104" : {
+						"animation" : "FOCX0104.DEF",
+						"mask" : [
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"water"
 						]
 					}

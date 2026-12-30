@@ -1,18 +1,18 @@
 {
-	"core:favorableWinds": {
-		"types": {
-			"object": {
-				"templates": {
-					"falt0169": {
-						"animation": "FALT0169.DEF",
-						"zIndex": 100,
-						"mask": [
+	"core:favorableWinds" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"falt0169" : {
+						"animation" : "FALT0169.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dirt",
 							"sand",
 							"grass",
@@ -24,10 +24,10 @@
 							"water"
 						]
 					},
-					"falt0170": {
-						"animation": "FALT0170.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0170" : {
+						"animation" : "FALT0170.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV",
@@ -35,7 +35,7 @@
 							"VVVVVVVV",
 							"VVVVVVVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dirt",
 							"sand",
 							"grass",
@@ -47,10 +47,10 @@
 							"water"
 						]
 					},
-					"falt0171": {
-						"animation": "FALT0171.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0171" : {
+						"animation" : "FALT0171.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
@@ -58,7 +58,7 @@
 							"VVVVVV",
 							"VVVVVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dirt",
 							"sand",
 							"grass",
@@ -70,15 +70,15 @@
 							"water"
 						]
 					},
-					"falt0172": {
-						"animation": "FALT0172.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0172" : {
+						"animation" : "FALT0172.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dirt",
 							"sand",
 							"grass",
@@ -90,10 +90,10 @@
 							"water"
 						]
 					},
-					"falt0173": {
-						"animation": "FALT0173.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0173" : {
+						"animation" : "FALT0173.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",
@@ -101,7 +101,7 @@
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dirt",
 							"sand",
 							"grass",
@@ -113,15 +113,15 @@
 							"water"
 						]
 					},
-					"falt0174": {
-						"animation": "FALT0174.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0174" : {
+						"animation" : "FALT0174.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dirt",
 							"sand",
 							"grass",
@@ -133,14 +133,14 @@
 							"water"
 						]
 					},
-					"falt0175": {
-						"animation": "FALT0175.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0175" : {
+						"animation" : "FALT0175.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVV",
 							"VVVVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dirt",
 							"sand",
 							"grass",
@@ -152,17 +152,17 @@
 							"water"
 						]
 					},
-					"falt0176": {
-						"animation": "FALT0176.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0176" : {
+						"animation" : "FALT0176.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VV",
 							"VV",
 							"VV",
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dirt",
 							"sand",
 							"grass",
@@ -174,16 +174,16 @@
 							"water"
 						]
 					},
-					"falt0177": {
-						"animation": "FALT0177.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0177" : {
+						"animation" : "FALT0177.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dirt",
 							"sand",
 							"grass",
@@ -195,10 +195,10 @@
 							"water"
 						]
 					},
-					"falt0178": {
-						"animation": "FALT0178.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0178" : {
+						"animation" : "FALT0178.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV",
@@ -206,7 +206,7 @@
 							"VVVVVVVV",
 							"VVVVVVVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dirt",
 							"sand",
 							"grass",
@@ -218,10 +218,10 @@
 							"water"
 						]
 					},
-					"falt0179": {
-						"animation": "FALT0179.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0179" : {
+						"animation" : "FALT0179.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVV",
 							"VVVVVV",
 							"VVVVVV",
@@ -229,7 +229,7 @@
 							"VVVVVV",
 							"VVVVVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dirt",
 							"sand",
 							"grass",
@@ -241,15 +241,15 @@
 							"water"
 						]
 					},
-					"falt0180": {
-						"animation": "FALT0180.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0180" : {
+						"animation" : "FALT0180.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVVVVV",
 							"VVVVVVVV",
 							"VVVVVVVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dirt",
 							"sand",
 							"grass",
@@ -261,10 +261,10 @@
 							"water"
 						]
 					},
-					"falt0181": {
-						"animation": "FALT0181.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0181" : {
+						"animation" : "FALT0181.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV",
@@ -272,7 +272,7 @@
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dirt",
 							"sand",
 							"grass",
@@ -284,15 +284,15 @@
 							"water"
 						]
 					},
-					"falt0182": {
-						"animation": "FALT0182.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0182" : {
+						"animation" : "FALT0182.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dirt",
 							"sand",
 							"grass",
@@ -304,14 +304,14 @@
 							"water"
 						]
 					},
-					"falt0183": {
-						"animation": "FALT0183.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0183" : {
+						"animation" : "FALT0183.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VVVVV",
 							"VVVVV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dirt",
 							"sand",
 							"grass",
@@ -323,17 +323,17 @@
 							"water"
 						]
 					},
-					"falt0184": {
-						"animation": "FALT0184.DEF",
-						"zIndex": 100,
-						"mask": [
+					"falt0184" : {
+						"animation" : "FALT0184.DEF",
+						"zIndex" : 100,
+						"mask" : [
 							"VV",
 							"VV",
 							"VV",
 							"VV",
 							"VV"
 						],
-						"allowedTerrains": [
+						"allowedTerrains" : [
 							"dirt",
 							"sand",
 							"grass",

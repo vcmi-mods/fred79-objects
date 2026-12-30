@@ -1,19 +1,19 @@
 {
-	"wake-of-gods.mapobjects.potionfountains:venusFountain": {
-		"types": {
-			"venusFountain": {
-				"templates": {
-					"fgrf0010": {
-						"animation": "FGRF0010.DEF",
-						"mask": [
+	"wake-of-gods.mapobjects.potionfountains:venusFountain" : {
+		"types" : {
+			"venusFountain" : {
+				"templates" : {
+					"fgrf0010" : {
+						"animation" : "FGRF0010.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBB",
 							"VVAV"
 						]
 					},
-					"fgrf0019": {
-						"animation": "FGRF0019.DEF",
-						"mask": [
+					"fgrf0019" : {
+						"animation" : "FGRF0019.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VAB"

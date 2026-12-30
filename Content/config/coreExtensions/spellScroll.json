@@ -1,11 +1,11 @@
 {
-	"core:spellScroll": {
-		"types": {
-			"object": {
-				"templates": {
-					"farf0020": {
-						"animation": "FARF0020.DEF",
-						"mask": [
+	"core:spellScroll" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"farf0020" : {
+						"animation" : "FARF0020.DEF",
+						"mask" : [
 							"VA"
 						]
 					}

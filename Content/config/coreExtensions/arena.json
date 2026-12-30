@@ -1,11 +1,11 @@
 {
-	"core:arena": {
-		"types": {
-			"arena": {
-				"templates": {
-					"falf0116": {
-						"animation": "FALF0116.DEF",
-						"mask": [
+	"core:arena" : {
+		"types" : {
+			"arena" : {
+				"templates" : {
+					"falf0116" : {
+						"animation" : "FALF0116.DEF",
+						"mask" : [
 							"VVVV",
 							"VBBB",
 							"VVAV"

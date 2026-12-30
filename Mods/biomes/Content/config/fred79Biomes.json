@@ -1,91 +1,91 @@
 {
-	"core:templateSet13": {
-		"templates": {
-			"appendItems": [
+	"core:templateSet13" : {
+		"templates" : {
+			"appendItems" : [
 				"core:fdid0030"
 			]
 		}
 	},
-	"core:templateSet61": {
-		"templates": {
-			"appendItems": [
+	"core:templateSet61" : {
+		"templates" : {
+			"appendItems" : [
 				"core:fgrd0027"
 			]
 		}
 	},
-	"core:templateSet62": {
-		"templates": {
-			"appendItems": [
+	"core:templateSet62" : {
+		"templates" : {
+			"appendItems" : [
 				"core:fgrp0048"
 			]
 		}
 	},
-	"core:templateSet59": {
-		"templates": {
-			"appendItems": [
+	"core:templateSet59" : {
+		"templates" : {
+			"appendItems" : [
 				"core:fgrg0042"
 			]
 		}
 	},
-	"core:cactus": {
-		"templates": {
-			"appendItems": [
+	"core:cactus" : {
+		"templates" : {
+			"appendItems" : [
 				"core:frop0001"
 			]
 		}
 	},
-	"core:templateSet85": {
-		"templates": {
-			"appendItems": [
+	"core:templateSet85" : {
+		"templates" : {
+			"appendItems" : [
 				"core:fsnd0020"
 			]
 		}
 	},
-	"core:templateSet78": {
-		"templates": {
-			"appendItems": [
+	"core:templateSet78" : {
+		"templates" : {
+			"appendItems" : [
 				"core:fsng0001"
 			]
 		}
 	},
-	"core:swampTrees2": {
-		"templates": {
-			"appendItems": [
+	"core:swampTrees2" : {
+		"templates" : {
+			"appendItems" : [
 				"fred79-objects:fswp0005"
 			]
 		}
 	},
-	"core:templateSet109": {
-		"templates": {
-			"appendItems": [
+	"core:templateSet109" : {
+		"templates" : {
+			"appendItems" : [
 				"core:fswp0001"
 			]
 		}
 	},
-	"core:templateSet133": {
-		"templates": {
-			"appendItems": [
+	"core:templateSet133" : {
+		"templates" : {
+			"appendItems" : [
 				"core:frod0014"
 			]
 		}
 	},
-	"core:templateSet134": {
-		"templates": {
-			"appendItems": [
+	"core:templateSet134" : {
+		"templates" : {
+			"appendItems" : [
 				"fred79-objects:fsap0003"
 			]
 		}
 	},
-	"core:templateSet158": {
-		"templates": {
-			"appendItems": [
+	"core:templateSet158" : {
+		"templates" : {
+			"appendItems" : [
 				"core:fsuv0001"
 			]
 		}
 	},
-	"core:lavaDeadTree": {
-		"templates": {
-			"appendItems": [
+	"core:lavaDeadTree" : {
+		"templates" : {
+			"appendItems" : [
 				"core:falg0001"
 			]
 		}

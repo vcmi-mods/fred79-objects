@@ -1,11 +1,11 @@
 {
-	"core:learningStone": {
-		"types": {
-			"learningStone": {
-				"templates": {
-					"falf0248": {
-						"animation": "FALF0248.DEF",
-						"mask": [
+	"core:learningStone" : {
+		"types" : {
+			"learningStone" : {
+				"templates" : {
+					"falf0248" : {
+						"animation" : "FALF0248.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]

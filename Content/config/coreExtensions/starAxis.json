@@ -1,49 +1,49 @@
 {
-	"core:starAxis": {
-		"types": {
-			"starAxis": {
-				"templates": {
-					"falf0208": {
-						"animation": "FALF0208.DEF",
-						"mask": [
+	"core:starAxis" : {
+		"types" : {
+			"starAxis" : {
+				"templates" : {
+					"falf0208" : {
+						"animation" : "FALF0208.DEF",
+						"mask" : [
 							"VVV",
 							"VBB",
 							"VBA"
 						]
 					},
-					"falf0209": {
-						"animation": "FALF0209.DEF",
-						"mask": [
+					"falf0209" : {
+						"animation" : "FALF0209.DEF",
+						"mask" : [
 							"BBB",
 							"VBA"
 						]
 					},
-					"falf0218": {
-						"animation": "FALF0218.DEF",
-						"mask": [
+					"falf0218" : {
+						"animation" : "FALF0218.DEF",
+						"mask" : [
 							"VVVV",
 							"VVVV",
 							"VBBB",
 							"VVAV"
 						]
 					},
-					"falf0187": {
-						"animation": "FALF0187.DEF",
-						"mask": [
+					"falf0187" : {
+						"animation" : "FALF0187.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"falf0188": {
-						"animation": "FALF0188.DEF",
-						"mask": [
+					"falf0188" : {
+						"animation" : "FALF0188.DEF",
+						"mask" : [
 							"VV",
 							"VA"
 						]
 					},
-					"fsaf0034": {
-						"animation": "FSAF0034.DEF",
-						"mask": [
+					"fsaf0034" : {
+						"animation" : "FSAF0034.DEF",
+						"mask" : [
 							"VVV",
 							"BBB",
 							"BBA"

@@ -1,25 +1,25 @@
 {
-	"core:outcropping": {
-		"types": {
-			"object": {
-				"templates": {
-					"fdid0027": {
-						"animation": "FDID0027.DEF",
-						"mask": [
+	"core:outcropping" : {
+		"types" : {
+			"object" : {
+				"templates" : {
+					"fdid0027" : {
+						"animation" : "FDID0027.DEF",
+						"mask" : [
 							"BB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fdid0028": {
-						"animation": "FDID0028.DEF",
-						"mask": [
+					"fdid0028" : {
+						"animation" : "FDID0028.DEF",
+						"mask" : [
 							"BB"
 						],
-						"zIndex": 100
+						"zIndex" : 100
 					},
-					"fdid0029": {
-						"animation": "FDID0029.DEF",
-						"mask": [
+					"fdid0029" : {
+						"animation" : "FDID0029.DEF",
+						"mask" : [
 							"BB"
 						]
 					}

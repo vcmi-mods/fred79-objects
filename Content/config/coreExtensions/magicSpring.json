@@ -1,11 +1,11 @@
 {
-	"core:magicSpring": {
-		"types": {
-			"magicSpring": {
-				"templates": {
-					"fdif0004": {
-						"animation": "FDIF0004.DEF",
-						"mask": [
+	"core:magicSpring" : {
+		"types" : {
+			"magicSpring" : {
+				"templates" : {
+					"fdif0004" : {
+						"animation" : "FDIF0004.DEF",
+						"mask" : [
 							"VVV",
 							"VVV",
 							"VBA"
