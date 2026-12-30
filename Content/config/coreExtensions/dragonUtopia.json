@@ -1,0 +1,92 @@
+{
+	"core:dragonUtopia": {
+		"types": {
+			"dragonUtopia": {
+				"templates": {
+					"falf0108": {
+						"animation": "FALF0108.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVBBB",
+							"VBBBBBV",
+							"VVBBBAV"
+						]
+					},
+					"fgrf0016": {
+						"animation": "FGRF0016.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VBBBBBBB",
+							"BBBBBBBB",
+							"BBBBBBBB",
+							"BBBBBBAV",
+							"VVBBBVVV"
+						]
+					},
+					"fgrf0017": {
+						"animation": "FGRF0017.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBB",
+							"BBBBBB",
+							"VBBBAV"
+						]
+					},
+					"frof0008": {
+						"animation": "FROF0008.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVBBBB",
+							"VBBBBBB",
+							"VVBBBAV"
+						]
+					},
+					"fsaf0001": {
+						"animation": "FSAF0001.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVBBBB",
+							"VBBBBBB",
+							"VVBBBAV"
+						]
+					},
+					"fsaf0024": {
+						"animation": "FSAF0024.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVBBBB",
+							"VBBBBBB",
+							"VVBBBAV"
+						]
+					},
+					"fsnf0003": {
+						"animation": "FSNF0003.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVBBVV",
+							"VVBBBBBB",
+							"VBBBBBBB",
+							"VVBBBBAV"
+						]
+					},
+					"fswf0016": {
+						"animation": "FSWF0016.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVBBBB",
+							"VBBBBBB",
+							"VVBBBAV"
+						]
+					}
+				}
+			}
+		}
+	}
+}

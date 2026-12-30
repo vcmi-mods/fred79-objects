@@ -1,0 +1,31 @@
+{
+	"core:blackMarket": {
+		"types": {
+			"object": {
+				"templates": {
+					"falf0191": {
+						"animation": "FALF0191.DEF",
+						"mask": [
+							"BBB",
+							"VAV"
+						]
+					},
+					"falf0231": {
+						"animation": "FALF0231.DEF",
+						"mask": [
+							"VVV",
+							"VBA"
+						]
+					},
+					"fsaf0011": {
+						"animation": "FSAF0011.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,94 @@
+{
+	"core:dirtHills": {
+		"types": {
+			"object": {
+				"templates": {
+					"fdid0007": {
+						"animation": "FDID0007.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fdid0008": {
+						"animation": "FDID0008.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fdid0009": {
+						"animation": "FDID0009.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fdid0010": {
+						"animation": "FDID0010.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fdid0011": {
+						"animation": "FDID0011.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fdid0012": {
+						"animation": "FDID0012.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fdid0013": {
+						"animation": "FDID0013.DEF",
+						"mask": [
+							"VVV",
+							"BBB"
+						]
+					},
+					"fdid0014": {
+						"animation": "FDID0014.DEF",
+						"mask": [
+							"VVV",
+							"BBB"
+						]
+					},
+					"fdid0015": {
+						"animation": "FDID0015.DEF",
+						"mask": [
+							"VVV",
+							"BBB"
+						]
+					},
+					"fdid0016": {
+						"animation": "FDID0016.DEF",
+						"mask": [
+							"VVV",
+							"BBB"
+						]
+					},
+					"fdid0017": {
+						"animation": "FDID0017.DEF",
+						"mask": [
+							"VVV",
+							"BBB"
+						]
+					},
+					"fdid0018": {
+						"animation": "FDID0018.DEF",
+						"mask": [
+							"VVV",
+							"BBB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

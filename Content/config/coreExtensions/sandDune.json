@@ -1,0 +1,54 @@
+{
+	"core:sandDune": {
+		"types": {
+			"object": {
+				"templates": {
+					"fvod0121": {
+						"animation": "FVOD0121.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fvod0122": {
+						"animation": "FVOD0122.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fvod0123": {
+						"animation": "FVOD0123.DEF",
+						"mask": [
+							"BBB"
+						]
+					},
+					"fsad0054": {
+						"animation": "FSAD0054.DEF",
+						"mask": [
+							"BB",
+							"BB"
+						]
+					},
+					"fsad0055": {
+						"animation": "FSAD0055.DEF",
+						"mask": [
+							"BB",
+							"BB"
+						]
+					},
+					"fsad0056": {
+						"animation": "FSAD0056.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fsad0057": {
+						"animation": "FSAD0057.DEF",
+						"mask": [
+							"BBB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

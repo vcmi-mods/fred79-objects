@@ -1,0 +1,41 @@
+{
+	"core:pyramid": {
+		"types": {
+			"pyramid": {
+				"templates": {
+					"falf0089": {
+						"animation": "FALF0089.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB",
+							"VVBA"
+						]
+					},
+					"falf0090": {
+						"animation": "FALF0090.DEF",
+						"mask": [
+							"VVV",
+							"BBA"
+						]
+					},
+					"falf0091": {
+						"animation": "FALF0091.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB",
+							"VABV"
+						]
+					},
+					"fsaf0010": {
+						"animation": "FSAF0010.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB",
+							"VABV"
+						]
+					}
+				}
+			}
+		}
+	}
+}

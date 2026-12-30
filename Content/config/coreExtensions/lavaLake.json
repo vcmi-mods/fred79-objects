@@ -1,0 +1,46 @@
+{
+	"core:lavaLake": {
+		"types": {
+			"object": {
+				"templates": {
+					"fvod0004": {
+						"animation": "FVOD0004.DEF",
+						"mask": [
+							"BBBBBV",
+							"VBBBBB"
+						],
+						"zIndex": 100
+					},
+					"fvod0005": {
+						"animation": "FVOD0005.DEF",
+						"mask": [
+							"BBB",
+							"BBB"
+						],
+						"zIndex": 100
+					},
+					"fvod0006": {
+						"animation": "FVOD0006.DEF",
+						"mask": [
+							"VVV",
+							"BBB"
+						],
+						"zIndex": 100
+					},
+					"fvod0007": {
+						"animation": "FVOD0007.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					}
+				}
+			}
+		}
+	}
+}

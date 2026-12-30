@@ -1,0 +1,14 @@
+{
+	"name": "Fred79 – deathchamber templates",
+	"version": "1.0.0",
+	"author": "Fred79 (graphics)",
+	"modType": "Compatibility",
+	"description": "Alternative object appearances for wake-of-gods.mapobjects.deathchamber.",
+	"keepDisabled": true,
+	"depends": [
+		"wake-of-gods.mapobjects.deathchamber"
+	],
+	"objects": [
+		"config/fred79/deathchamberCompatibility.json"
+	]
+}

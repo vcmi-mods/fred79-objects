@@ -1,0 +1,20 @@
+{
+	"core:mermaids": {
+		"types": {
+			"mermaids": {
+				"templates": {
+					"focf0009": {
+						"animation": "FOCF0009.DEF",
+						"mask": [
+							"VVV",
+							"BAB"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					}
+				}
+			}
+		}
+	}
+}

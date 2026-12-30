@@ -1,0 +1,259 @@
+{
+	"core:volcano": {
+		"types": {
+			"object": {
+				"templates": {
+					"fvod0011": {
+						"animation": "FVOD0011.DEF",
+						"mask": [
+							"VVVVVV",
+							"VBBBBV",
+							"VBBBBB",
+							"VVVBBB"
+						]
+					},
+					"fvod0012": {
+						"animation": "FVOD0012.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVBBBB",
+							"VBBBBB",
+							"VBBBVV"
+						]
+					},
+					"fvod0013": {
+						"animation": "FVOD0013.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB",
+							"VVBB"
+						]
+					},
+					"fvod0014": {
+						"animation": "FVOD0014.DEF",
+						"mask": [
+							"VVB",
+							"BBB",
+							"BBV"
+						]
+					},
+					"fvod0015": {
+						"animation": "FVOD0015.DEF",
+						"mask": [
+							"BBV",
+							"VBB"
+						]
+					},
+					"fvod0016": {
+						"animation": "FVOD0016.DEF",
+						"mask": [
+							"VBB",
+							"BBV"
+						]
+					},
+					"fvod0017": {
+						"animation": "FVOD0017.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VBB"
+						]
+					},
+					"fvod0019": {
+						"animation": "FVOD0019.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"BBB"
+						]
+					},
+					"fvod0020": {
+						"animation": "FVOD0020.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"BBB"
+						]
+					},
+					"fvod0099": {
+						"animation": "FVOD0099.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fvod0100": {
+						"animation": "FVOD0100.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fvod0101": {
+						"animation": "FVOD0101.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fvod0102": {
+						"animation": "FVOD0102.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fvod0103": {
+						"animation": "FVOD0103.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fvod0104": {
+						"animation": "FVOD0104.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fvod0105": {
+						"animation": "FVOD0105.DEF",
+						"mask": [
+							"VVV",
+							"BBB"
+						]
+					},
+					"fvod0106": {
+						"animation": "FVOD0106.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fvod0107": {
+						"animation": "FVOD0107.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fvod0108": {
+						"animation": "FVOD0108.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fvod0109": {
+						"animation": "FVOD0109.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fvod0110": {
+						"animation": "FVOD0110.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fvod0111": {
+						"animation": "FVOD0111.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fvod0112": {
+						"animation": "FVOD0112.DEF",
+						"mask": [
+							"VVV",
+							"VBB"
+						]
+					},
+					"fvod0113": {
+						"animation": "FVOD0113.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fvod0114": {
+						"animation": "FVOD0114.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fvod0115": {
+						"animation": "FVOD0115.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fvod0116": {
+						"animation": "FVOD0116.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fvod0117": {
+						"animation": "FVOD0117.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fvod0118": {
+						"animation": "FVOD0118.DEF",
+						"mask": [
+							"VVVV",
+							"VVBV",
+							"VBBB"
+						]
+					},
+					"fvod0124": {
+						"animation": "FVOD0124.DEF",
+						"mask": [
+							"VVVVV",
+							"BBBBV",
+							"BBBBB",
+							"VVBBB"
+						]
+					},
+					"fvod0125": {
+						"animation": "FVOD0125.DEF",
+						"mask": [
+							"VVVVV",
+							"VBBBB",
+							"BBBBB",
+							"BBBVV"
+						]
+					},
+					"fvod0126": {
+						"animation": "FVOD0126.DEF",
+						"mask": [
+							"VVV",
+							"BBB",
+							"VBB"
+						]
+					},
+					"fvod0127": {
+						"animation": "FVOD0127.DEF",
+						"mask": [
+							"VVV",
+							"BBB",
+							"BBV"
+						]
+					},
+					"fvod0128": {
+						"animation": "FVOD0128.DEF",
+						"mask": [
+							"BBV",
+							"VBB"
+						]
+					},
+					"fvod0129": {
+						"animation": "FVOD0129.DEF",
+						"mask": [
+							"VBB",
+							"BBV"
+						]
+					}
+				}
+			}
+		}
+	}
+}

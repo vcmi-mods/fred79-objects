@@ -1,0 +1,31 @@
+{
+	"core:desertHills": {
+		"types": {
+			"object": {
+				"templates": {
+					"fsad0031": {
+						"animation": "FSAD0031.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fsad0032": {
+						"animation": "FSAD0032.DEF",
+						"mask": [
+							"BB",
+							"BB"
+						]
+					},
+					"fsad0033": {
+						"animation": "FSAD0033.DEF",
+						"mask": [
+							"BV",
+							"BB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

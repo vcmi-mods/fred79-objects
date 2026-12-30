@@ -1,0 +1,18 @@
+{
+	"core:oasis": {
+		"types": {
+			"oasis": {
+				"templates": {
+					"fsaf0020": {
+						"animation": "FSAF0020.DEF",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

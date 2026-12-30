@@ -1,0 +1,50 @@
+{
+	"core:kelp": {
+		"types": {
+			"object": {
+				"templates": {
+					"focp0001": {
+						"animation": "FOCP0001.DEF",
+						"mask": [
+							"VVV"
+						],
+						"zIndex": 100,
+						"allowedTerrains": [
+							"water"
+						]
+					},
+					"focp0002": {
+						"animation": "FOCP0002.DEF",
+						"mask": [
+							"VVV"
+						],
+						"zIndex": 100,
+						"allowedTerrains": [
+							"water"
+						]
+					},
+					"focp0003": {
+						"animation": "FOCP0003.DEF",
+						"mask": [
+							"VVV"
+						],
+						"zIndex": 100,
+						"allowedTerrains": [
+							"water"
+						]
+					},
+					"focp0004": {
+						"animation": "FOCP0004.DEF",
+						"mask": [
+							"VV"
+						],
+						"zIndex": 100,
+						"allowedTerrains": [
+							"water"
+						]
+					}
+				}
+			}
+		}
+	}
+}

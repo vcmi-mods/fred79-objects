@@ -1,0 +1,92 @@
+{
+	"core:creatureGeneratorCommon": {
+		"types": {
+			"portalOfSplendor": {
+				"templates": {
+					"falf0008": {
+						"animation": "FALF0008.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"dragonPeaks": {
+				"templates": {
+					"falf0015": {
+						"animation": "fred79NoFlag/FALF0015.DEF",
+						"mask": [
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"stormTemple": {
+				"templates": {
+					"falf0023": {
+						"animation": "FALF0023.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVBV",
+							"VVVVBA"
+						]
+					}
+				}
+			},
+			"spectralVault": {
+				"templates": {
+					"falf0038": {
+						"animation": "FALF0038.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"VVVV",
+							"VVBA"
+						]
+					},
+					"falf0039": {
+						"animation": "fred79NoFlag/FALF0039.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"VVVV",
+							"VVBA"
+						]
+					}
+				}
+			},
+			"caveOfDarkness": {
+				"templates": {
+					"falf0046": {
+						"animation": "FALF0046.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						]
+					}
+				}
+			},
+			"chaosPool": {
+				"templates": {
+					"falf0060": {
+						"animation": "FALF0060.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"VVBB",
+							"VVAB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

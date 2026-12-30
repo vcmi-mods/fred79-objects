@@ -1,0 +1,48 @@
+{
+	"core:idolOfFortune": {
+		"types": {
+			"idolOfFortune": {
+				"templates": {
+					"falf0199": {
+						"animation": "FALF0199.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					},
+					"focf0010": {
+						"animation": "FOCF0010.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					},
+					"fsnf0013": {
+						"animation": "FSNF0013.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					},
+					"fsaf0026": {
+						"animation": "FSAF0026.DEF",
+						"mask": [
+							"VV",
+							"AB"
+						]
+					},
+					"fsaf0017": {
+						"animation": "FSAF0017.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					}
+				}
+			}
+		}
+	}
+}

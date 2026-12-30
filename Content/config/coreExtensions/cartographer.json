@@ -1,0 +1,18 @@
+{
+	"core:cartographer": {
+		"types": {
+			"cartographerWater": {
+				"templates": {
+					"fsuf0001": {
+						"animation": "FSUF0001.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

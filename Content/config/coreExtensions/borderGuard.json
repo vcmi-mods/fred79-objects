@@ -1,0 +1,26 @@
+{
+	"core:borderGuard": {
+		"types": {
+			"black": {
+				"templates": {
+					"falf0137": {
+						"animation": "FALF0137.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					},
+					"falf0138": {
+						"animation": "FALF0138.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"VVVV",
+							"VVVA"
+						]
+					}
+				}
+			}
+		}
+	}
+}

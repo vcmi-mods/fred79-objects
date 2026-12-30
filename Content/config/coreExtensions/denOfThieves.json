@@ -1,0 +1,31 @@
+{
+	"core:denOfThieves": {
+		"types": {
+			"object": {
+				"templates": {
+					"fdif0035": {
+						"animation": "FDIF0035.DEF",
+						"mask": [
+							"VV",
+							"BA"
+						]
+					},
+					"fgrf0031": {
+						"animation": "FGRF0031.DEF",
+						"mask": [
+							"VV",
+							"BA"
+						]
+					},
+					"fswf0023": {
+						"animation": "FSWF0023.DEF",
+						"mask": [
+							"VV",
+							"BA"
+						]
+					}
+				}
+			}
+		}
+	}
+}

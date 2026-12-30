@@ -1,0 +1,59 @@
+{
+	"core:hole": {
+		"types": {
+			"object": {
+				"templates": {
+					"fdid0004": {
+						"animation": "FDID0004.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fgrd0025": {
+						"animation": "FGRD0025.DEF",
+						"mask": [
+							"BB"
+						],
+						"zIndex": 100
+					},
+					"fgrd0026": {
+						"animation": "FGRD0026.DEF",
+						"mask": [
+							"VV",
+							"BV"
+						],
+						"zIndex": 100
+					},
+					"frod0028": {
+						"animation": "FROD0028.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fsnd0027": {
+						"animation": "FSND0027.DEF",
+						"mask": [
+							"BBB"
+						]
+					},
+					"fswd0001": {
+						"animation": "FSWD0001.DEF",
+						"mask": [
+							"BB"
+						],
+						"zIndex": 100
+					},
+					"fswd0002": {
+						"animation": "FSWD0002.DEF",
+						"mask": [
+							"B"
+						],
+						"zIndex": 100
+					}
+				}
+			}
+		}
+	}
+}

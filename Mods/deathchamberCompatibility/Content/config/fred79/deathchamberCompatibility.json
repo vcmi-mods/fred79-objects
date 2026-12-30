@@ -1,0 +1,19 @@
+{
+	"wake-of-gods.mapobjects.deathchamber:deathChamber": {
+		"types": {
+			"deathChamber": {
+				"templates": {
+					"falf0132": {
+						"animation": "FALF0132.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"VBBB",
+							"VABV"
+						]
+					}
+				}
+			}
+		}
+	}
+}

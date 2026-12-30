@@ -1,0 +1,184 @@
+{
+	"core:sign": {
+		"types": {
+			"object": {
+				"templates": {
+					"falf0164": {
+						"animation": "FALF0164.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"falf0165": {
+						"animation": "FALF0165.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"falf0166": {
+						"animation": "FALF0166.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"falf0167": {
+						"animation": "FALF0167.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"falf0168": {
+						"animation": "FALF0168.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"falf0169": {
+						"animation": "FALF0169.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"falf0170": {
+						"animation": "FALF0170.DEF",
+						"mask": [
+							"A"
+						]
+					},
+					"falf0171": {
+						"animation": "FALF0171.DEF",
+						"mask": [
+							"A"
+						]
+					},
+					"falf0172": {
+						"animation": "FALF0172.DEF",
+						"mask": [
+							"A"
+						]
+					},
+					"falf0173": {
+						"animation": "FALF0173.DEF",
+						"mask": [
+							"A"
+						]
+					},
+					"falf0174": {
+						"animation": "FALF0174.DEF",
+						"mask": [
+							"A"
+						]
+					},
+					"falf0175": {
+						"animation": "FALF0175.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"falf0176": {
+						"animation": "FALF0176.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"falf0177": {
+						"animation": "FALF0177.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"falf0178": {
+						"animation": "FALF0178.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"falf0179": {
+						"animation": "FALF0179.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"falf0180": {
+						"animation": "FALF0180.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"falf0181": {
+						"animation": "FALF0181.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"falf0182": {
+						"animation": "FALF0182.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"falf0234": {
+						"animation": "FALF0234.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"focf0001": {
+						"animation": "FOCF0001.DEF",
+						"mask": [
+							"VA"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					},
+					"focf0002": {
+						"animation": "FOCF0002.DEF",
+						"mask": [
+							"VA"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					},
+					"focf0003": {
+						"animation": "FOCF0003.DEF",
+						"mask": [
+							"VA"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					},
+					"focf0004": {
+						"animation": "FOCF0004.DEF",
+						"mask": [
+							"VA"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					},
+					"focf0005": {
+						"animation": "FOCF0005.DEF",
+						"mask": [
+							"VA"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					},
+					"focf0006": {
+						"animation": "FOCF0006.DEF",
+						"mask": [
+							"VA"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					}
+				}
+			}
+		}
+	}
+}

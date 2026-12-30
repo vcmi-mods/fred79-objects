@@ -1,0 +1,17 @@
+{
+	"core:warMachineFactory": {
+		"types": {
+			"object": {
+				"templates": {
+					"falf0225": {
+						"animation": "FALF0225.DEF",
+						"mask": [
+							"VVV",
+							"VAB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

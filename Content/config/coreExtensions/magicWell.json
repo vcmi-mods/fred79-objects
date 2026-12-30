@@ -1,0 +1,36 @@
+{
+	"core:magicWell": {
+		"types": {
+			"magicWell": {
+				"templates": {
+					"falf0198": {
+						"animation": "FALF0198.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					},
+					"frof0005": {
+						"animation": "FROF0005.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"fsnf0009": {
+						"animation": "FSNF0009.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					},
+					"fvof0007": {
+						"animation": "FVOF0007.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			}
+		}
+	}
+}

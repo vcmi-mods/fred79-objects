@@ -1,0 +1,14 @@
+{
+	"name": "Fred79 – messengersandemissaries templates",
+	"version": "1.0.0",
+	"author": "Fred79 (graphics)",
+	"modType": "Compatibility",
+	"description": "Alternative object appearances for wake-of-gods.messengersandemissaries.",
+	"keepDisabled": true,
+	"depends": [
+		"wake-of-gods.messengersandemissaries"
+	],
+	"objects": [
+		"config/fred79/messengersandemissariesCompatibility.json"
+	]
+}

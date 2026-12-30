@@ -1,0 +1,42 @@
+{
+	"core:redwoodObservatory": {
+		"types": {
+			"redwoodObservatory": {
+				"templates": {
+					"fdif0002": {
+						"animation": "FDIF0002.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVA"
+						]
+					},
+					"fgrf0006": {
+						"animation": "FGRF0006.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVA"
+						]
+					},
+					"fsnf0007": {
+						"animation": "FSNF0007.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVA"
+						]
+					},
+					"fsaf0015": {
+						"animation": "FSAF0015.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVA"
+						]
+					}
+				}
+			}
+		}
+	}
+}

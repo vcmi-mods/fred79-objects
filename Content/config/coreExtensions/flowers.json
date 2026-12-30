@@ -1,0 +1,1513 @@
+{
+	"core:flowers": {
+		"types": {
+			"object": {
+				"templates": {
+					"fgrq0001": {
+						"animation": "FGRQ0001.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0002": {
+						"animation": "FGRQ0002.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0003": {
+						"animation": "FGRQ0003.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0004": {
+						"animation": "FGRQ0004.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0005": {
+						"animation": "FGRQ0005.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0006": {
+						"animation": "FGRQ0006.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0007": {
+						"animation": "FGRQ0007.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0008": {
+						"animation": "FGRQ0008.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0009": {
+						"animation": "FGRQ0009.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0010": {
+						"animation": "FGRQ0010.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0011": {
+						"animation": "FGRQ0011.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fgrq0012": {
+						"animation": "FGRQ0012.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0013": {
+						"animation": "FGRQ0013.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0014": {
+						"animation": "FGRQ0014.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0015": {
+						"animation": "FGRQ0015.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fgrq0016": {
+						"animation": "FGRQ0016.DEF",
+						"mask": [
+							"BBV",
+							"BBB"
+						]
+					},
+					"fgrq0017": {
+						"animation": "FGRQ0017.DEF",
+						"mask": [
+							"VVVV",
+							"BBBB"
+						]
+					},
+					"fgrq0018": {
+						"animation": "FGRQ0018.DEF",
+						"mask": [
+							"VVV",
+							"BBB"
+						]
+					},
+					"fgrq0019": {
+						"animation": "FGRQ0019.DEF",
+						"mask": [
+							"VVV",
+							"VBB"
+						]
+					},
+					"fgrq0020": {
+						"animation": "FGRQ0020.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0021": {
+						"animation": "FGRQ0021.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fgrq0022": {
+						"animation": "FGRQ0022.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0023": {
+						"animation": "FGRQ0023.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0024": {
+						"animation": "FGRQ0024.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0025": {
+						"animation": "FGRQ0025.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0026": {
+						"animation": "FGRQ0026.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fgrq0027": {
+						"animation": "FGRQ0027.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fgrq0028": {
+						"animation": "FGRQ0028.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fgrq0029": {
+						"animation": "FGRQ0029.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fgrq0030": {
+						"animation": "FGRQ0030.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fgrq0031": {
+						"animation": "FGRQ0031.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fgrq0032": {
+						"animation": "FGRQ0032.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fgrq0033": {
+						"animation": "FGRQ0033.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fgrq0034": {
+						"animation": "FGRQ0034.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0035": {
+						"animation": "FGRQ0035.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrq0036": {
+						"animation": "FGRQ0036.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fgrq0037": {
+						"animation": "FGRQ0037.DEF",
+						"mask": [
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0038": {
+						"animation": "FGRQ0038.DEF",
+						"mask": [
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0039": {
+						"animation": "FGRQ0039.DEF",
+						"mask": [
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0040": {
+						"animation": "FGRQ0040.DEF",
+						"mask": [
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0041": {
+						"animation": "FGRQ0041.DEF",
+						"mask": [
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0042": {
+						"animation": "FGRQ0042.DEF",
+						"mask": [
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0043": {
+						"animation": "FGRQ0043.DEF",
+						"mask": [
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0044": {
+						"animation": "FGRQ0044.DEF",
+						"mask": [
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0045": {
+						"animation": "FGRQ0045.DEF",
+						"mask": [
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0046": {
+						"animation": "FGRQ0046.DEF",
+						"mask": [
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0047": {
+						"animation": "FGRQ0047.DEF",
+						"mask": [
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0048": {
+						"animation": "FGRQ0048.DEF",
+						"mask": [
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0049": {
+						"animation": "FGRQ0049.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0050": {
+						"animation": "FGRQ0050.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0051": {
+						"animation": "FGRQ0051.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0052": {
+						"animation": "FGRQ0052.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0053": {
+						"animation": "FGRQ0053.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0054": {
+						"animation": "FGRQ0054.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0055": {
+						"animation": "FGRQ0055.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0056": {
+						"animation": "FGRQ0056.DEF",
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0057": {
+						"animation": "FGRQ0057.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0058": {
+						"animation": "FGRQ0058.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0059": {
+						"animation": "FGRQ0059.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0060": {
+						"animation": "FGRQ0060.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0061": {
+						"animation": "FGRQ0061.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0062": {
+						"animation": "FGRQ0062.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0063": {
+						"animation": "FGRQ0063.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0064": {
+						"animation": "FGRQ0064.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0065": {
+						"animation": "FGRQ0065.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0066": {
+						"animation": "FGRQ0066.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0067": {
+						"animation": "FGRQ0067.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0068": {
+						"animation": "FGRQ0068.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0069": {
+						"animation": "FGRQ0069.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0070": {
+						"animation": "FGRQ0070.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0071": {
+						"animation": "FGRQ0071.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0072": {
+						"animation": "FGRQ0072.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0073": {
+						"animation": "FGRQ0073.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0074": {
+						"animation": "FGRQ0074.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0075": {
+						"animation": "FGRQ0075.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0076": {
+						"animation": "FGRQ0076.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0077": {
+						"animation": "FGRQ0077.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0078": {
+						"animation": "FGRQ0078.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0079": {
+						"animation": "FGRQ0079.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0080": {
+						"animation": "FGRQ0080.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0081": {
+						"animation": "FGRQ0081.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0082": {
+						"animation": "FGRQ0082.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0083": {
+						"animation": "FGRQ0083.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0084": {
+						"animation": "FGRQ0084.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0085": {
+						"animation": "FGRQ0085.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0086": {
+						"animation": "FGRQ0086.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0087": {
+						"animation": "FGRQ0087.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0088": {
+						"animation": "FGRQ0088.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0089": {
+						"animation": "FGRQ0089.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0090": {
+						"animation": "FGRQ0090.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0091": {
+						"animation": "FGRQ0091.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0092": {
+						"animation": "FGRQ0092.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0093": {
+						"animation": "FGRQ0093.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0094": {
+						"animation": "FGRQ0094.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0095": {
+						"animation": "FGRQ0095.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0096": {
+						"animation": "FGRQ0096.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0097": {
+						"animation": "FGRQ0097.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0098": {
+						"animation": "FGRQ0098.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VVVVV",
+							"VVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0099": {
+						"animation": "FGRQ0099.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VVVVV",
+							"VVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0100": {
+						"animation": "FGRQ0100.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0101": {
+						"animation": "FGRQ0101.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0102": {
+						"animation": "FGRQ0102.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0103": {
+						"animation": "FGRQ0103.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VVVVV",
+							"VVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0104": {
+						"animation": "FGRQ0104.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0105": {
+						"animation": "FGRQ0105.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0106": {
+						"animation": "FGRQ0106.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0107": {
+						"animation": "FGRQ0107.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0108": {
+						"animation": "FGRQ0108.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0109": {
+						"animation": "FGRQ0109.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0110": {
+						"animation": "FGRQ0110.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0111": {
+						"animation": "FGRQ0111.DEF",
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0112": {
+						"animation": "FGRQ0112.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0113": {
+						"animation": "FGRQ0113.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0114": {
+						"animation": "FGRQ0114.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0115": {
+						"animation": "FGRQ0115.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0116": {
+						"animation": "FGRQ0116.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0117": {
+						"animation": "FGRQ0117.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0118": {
+						"animation": "FGRQ0118.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0119": {
+						"animation": "FGRQ0119.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0120": {
+						"animation": "FGRQ0120.DEF",
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0121": {
+						"animation": "FGRQ0121.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0122": {
+						"animation": "FGRQ0122.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0123": {
+						"animation": "FGRQ0123.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0124": {
+						"animation": "FGRQ0124.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0125": {
+						"animation": "FGRQ0125.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0126": {
+						"animation": "FGRQ0126.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0127": {
+						"animation": "FGRQ0127.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0128": {
+						"animation": "FGRQ0128.DEF",
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0129": {
+						"animation": "FGRQ0129.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0130": {
+						"animation": "FGRQ0130.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0131": {
+						"animation": "FGRQ0131.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0132": {
+						"animation": "FGRQ0132.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0133": {
+						"animation": "FGRQ0133.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0134": {
+						"animation": "FGRQ0134.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0135": {
+						"animation": "FGRQ0135.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0136": {
+						"animation": "FGRQ0136.DEF",
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0137": {
+						"animation": "FGRQ0137.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0138": {
+						"animation": "FGRQ0138.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0139": {
+						"animation": "FGRQ0139.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0140": {
+						"animation": "FGRQ0140.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0141": {
+						"animation": "FGRQ0141.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0142": {
+						"animation": "FGRQ0142.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0143": {
+						"animation": "FGRQ0143.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrq0144": {
+						"animation": "FGRQ0144.DEF",
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fgrt0068": {
+						"animation": "FGRT0068.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrt0069": {
+						"animation": "FGRT0069.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrt0070": {
+						"animation": "FGRT0070.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrt0071": {
+						"animation": "FGRT0071.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrt0072": {
+						"animation": "FGRT0072.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrt0073": {
+						"animation": "FGRT0073.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fgrt0074": {
+						"animation": "FGRT0074.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						],
+						"zIndex": 100
+					},
+					"fgrt0075": {
+						"animation": "FGRT0075.DEF",
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						],
+						"zIndex": 100
+					},
+					"fswq0001": {
+						"animation": "FSWQ0001.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fswq0002": {
+						"animation": "FSWQ0002.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fswq0003": {
+						"animation": "FSWQ0003.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fswq0004": {
+						"animation": "FSWQ0004.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fswq0005": {
+						"animation": "FSWQ0005.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB"
+						]
+					},
+					"fswq0006": {
+						"animation": "FSWQ0006.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fswq0007": {
+						"animation": "FSWQ0007.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fswq0008": {
+						"animation": "FSWQ0008.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fswq0009": {
+						"animation": "FSWQ0009.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fswq0010": {
+						"animation": "FSWQ0010.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fswq0011": {
+						"animation": "FSWQ0011.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fswq0012": {
+						"animation": "FSWQ0012.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fswq0013": {
+						"animation": "FSWQ0013.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fswq0014": {
+						"animation": "FSWQ0014.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fswq0015": {
+						"animation": "FSWQ0015.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fswq0016": {
+						"animation": "FSWQ0016.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fswq0017": {
+						"animation": "FSWQ0017.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fswq0018": {
+						"animation": "FSWQ0018.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fswq0019": {
+						"animation": "FSWQ0019.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fswq0020": {
+						"animation": "FSWQ0020.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fswq0021": {
+						"animation": "FSWQ0021.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fswq0022": {
+						"animation": "FSWQ0022.DEF",
+						"mask": [
+							"VVV",
+							"VBV"
+						]
+					}
+				}
+			}
+		}
+	}
+}

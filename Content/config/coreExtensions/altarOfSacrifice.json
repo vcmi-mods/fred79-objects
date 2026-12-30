@@ -1,0 +1,44 @@
+{
+	"core:altarOfSacrifice": {
+		"types": {
+			"object": {
+				"templates": {
+					"falf0160": {
+						"animation": "FALF0160.DEF",
+						"mask": [
+							"VB",
+							"VA"
+						]
+					},
+					"falf0161": {
+						"animation": "FALF0161.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					},
+					"falf0162": {
+						"animation": "FALF0162.DEF",
+						"mask": [
+							"VVVVV",
+							"VBBBV",
+							"VABAV",
+							"VVVVV"
+						],
+						"zIndex": 100
+					},
+					"falf0163": {
+						"animation": "FALF0163.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VVVVV",
+							"VBBBB",
+							"VVVBA"
+						]
+					}
+				}
+			}
+		}
+	}
+}

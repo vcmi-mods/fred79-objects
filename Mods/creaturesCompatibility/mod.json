@@ -1,0 +1,14 @@
+{
+	"name": "Fred79 – creatures templates",
+	"version": "1.0.0",
+	"author": "Fred79 (graphics)",
+	"modType": "Compatibility",
+	"description": "Alternative object appearances for wake-of-gods.creatures.",
+	"keepDisabled": true,
+	"depends": [
+		"wake-of-gods.creatures"
+	],
+	"objects": [
+		"config/fred79/creaturesCompatibility.json"
+	]
+}

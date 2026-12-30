@@ -1,0 +1,39 @@
+{
+	"core:flotsam": {
+		"types": {
+			"flotsam": {
+				"templates": {
+					"focfl001": {
+						"animation": "FOCFL001.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					},
+					"focfl002": {
+						"animation": "FOCFL002.DEF",
+						"mask": [
+							"VV",
+							"AA"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					},
+					"focfl003": {
+						"animation": "FOCFL003.DEF",
+						"mask": [
+							"VA"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					}
+				}
+			}
+		}
+	}
+}

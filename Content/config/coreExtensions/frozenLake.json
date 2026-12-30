@@ -1,0 +1,32 @@
+{
+	"core:frozenLake": {
+		"types": {
+			"object": {
+				"templates": {
+					"fsnd0010": {
+						"animation": "FSND0010.DEF",
+						"mask": [
+							"BBBBB",
+							"BBBBB"
+						],
+						"zIndex": 100
+					},
+					"fsnd0011": {
+						"animation": "FSND0011.DEF",
+						"mask": [
+							"BBB"
+						],
+						"zIndex": 100
+					},
+					"fsnd0012": {
+						"animation": "FSND0012.DEF",
+						"mask": [
+							"BB"
+						],
+						"zIndex": 100
+					}
+				}
+			}
+		}
+	}
+}

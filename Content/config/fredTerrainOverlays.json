@@ -1,0 +1,1432 @@
+{
+	"fredTerrainOverlays": {
+		"name": "Terrain Overlays",
+		"handler": "terrain",
+		"types": {
+			"goldHoard": {
+				"name": "Gold Hoard",
+				"templates": {
+					"falt0049": {
+						"animation": "FALT0049.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0050": {
+						"animation": "FALT0050.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0051": {
+						"animation": "FALT0051.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0052": {
+						"animation": "FALT0052.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0053": {
+						"animation": "FALT0053.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0054": {
+						"animation": "FALT0054.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0055": {
+						"animation": "FALT0055.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0056": {
+						"animation": "FALT0056.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				},
+				"battleground": "subterranean"
+			},
+			"silverHoard": {
+				"name": "Silver Hoard",
+				"templates": {
+					"falt0057": {
+						"animation": "FALT0057.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0058": {
+						"animation": "FALT0058.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0059": {
+						"animation": "FALT0059.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0060": {
+						"animation": "FALT0060.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0061": {
+						"animation": "FALT0061.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0062": {
+						"animation": "FALT0062.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0063": {
+						"animation": "FALT0063.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0064": {
+						"animation": "FALT0064.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				},
+				"battleground": "subterranean"
+			},
+			"cobblestones": {
+				"name": "Cobblestones",
+				"templates": {
+					"falt0065": {
+						"animation": "FALT0065.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0066": {
+						"animation": "FALT0066.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0067": {
+						"animation": "FALT0067.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0068": {
+						"animation": "FALT0068.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0069": {
+						"animation": "FALT0069.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0070": {
+						"animation": "FALT0070.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0071": {
+						"animation": "FALT0071.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0072": {
+						"animation": "FALT0072.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				},
+				"battleground": "rough"
+			},
+			"paleStones": {
+				"name": "Pale Stones",
+				"templates": {
+					"falt0073": {
+						"animation": "FALT0073.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0074": {
+						"animation": "FALT0074.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0075": {
+						"animation": "FALT0075.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0076": {
+						"animation": "FALT0076.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0077": {
+						"animation": "FALT0077.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0078": {
+						"animation": "FALT0078.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0079": {
+						"animation": "FALT0079.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0080": {
+						"animation": "FALT0080.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				},
+				"battleground": "sand_mesas"
+			},
+			"scatteredPebbles": {
+				"name": "Scattered Pebbles",
+				"templates": {
+					"falt0081": {
+						"animation": "FALT0081.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0082": {
+						"animation": "FALT0082.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0083": {
+						"animation": "FALT0083.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0084": {
+						"animation": "FALT0084.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0085": {
+						"animation": "FALT0085.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0086": {
+						"animation": "FALT0086.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0087": {
+						"animation": "FALT0087.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0088": {
+						"animation": "FALT0088.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				},
+				"battleground": "rough"
+			},
+			"bloodPool": {
+				"name": "Blood Pool",
+				"templates": {
+					"falt0089": {
+						"animation": "FALT0089.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0090": {
+						"animation": "FALT0090.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0091": {
+						"animation": "FALT0091.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0092": {
+						"animation": "FALT0092.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0093": {
+						"animation": "FALT0093.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0094": {
+						"animation": "FALT0094.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0095": {
+						"animation": "FALT0095.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0096": {
+						"animation": "FALT0096.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				},
+				"battleground": "dirt_hills"
+			},
+			"bloodAndEntrails": {
+				"name": "Blood and Entrails",
+				"templates": {
+					"falt0097": {
+						"animation": "FALT0097.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0098": {
+						"animation": "FALT0098.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0099": {
+						"animation": "FALT0099.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0100": {
+						"animation": "FALT0100.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0101": {
+						"animation": "FALT0101.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0102": {
+						"animation": "FALT0102.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0103": {
+						"animation": "FALT0103.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0104": {
+						"animation": "FALT0104.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				},
+				"battleground": "dirt_hills"
+			},
+			"bloodstainedBattlefield": {
+				"name": "Bloodstained Battlefield",
+				"templates": {
+					"falt0105": {
+						"animation": "FALT0105.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0106": {
+						"animation": "FALT0106.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0107": {
+						"animation": "FALT0107.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0108": {
+						"animation": "FALT0108.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0109": {
+						"animation": "FALT0109.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0110": {
+						"animation": "FALT0110.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0111": {
+						"animation": "FALT0111.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0112": {
+						"animation": "FALT0112.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				},
+				"battleground": "rough"
+			},
+			"bloodstainedGrass": {
+				"name": "Bloodstained Grass",
+				"templates": {
+					"falt0113": {
+						"animation": "FALT0113.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0114": {
+						"animation": "FALT0114.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0115": {
+						"animation": "FALT0115.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0116": {
+						"animation": "FALT0116.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0117": {
+						"animation": "FALT0117.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0118": {
+						"animation": "FALT0118.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0119": {
+						"animation": "FALT0119.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0120": {
+						"animation": "FALT0120.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				},
+				"battleground": "grass_hills"
+			},
+			"crimsonClouds": {
+				"name": "Crimson Clouds",
+				"templates": {
+					"falt0121": {
+						"animation": "FALT0121.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0122": {
+						"animation": "FALT0122.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0123": {
+						"animation": "FALT0123.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0124": {
+						"animation": "FALT0124.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0125": {
+						"animation": "FALT0125.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0126": {
+						"animation": "FALT0126.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0127": {
+						"animation": "FALT0127.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0128": {
+						"animation": "FALT0128.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				},
+				"battleground": "lava"
+			},
+			"whiteClouds": {
+				"name": "White Clouds",
+				"templates": {
+					"falt0129": {
+						"animation": "FALT0129.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0130": {
+						"animation": "FALT0130.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0131": {
+						"animation": "FALT0131.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0132": {
+						"animation": "FALT0132.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0133": {
+						"animation": "FALT0133.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0134": {
+						"animation": "FALT0134.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0135": {
+						"animation": "FALT0135.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0136": {
+						"animation": "FALT0136.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				},
+				"battleground": "snow_mountains"
+			},
+			"mist": {
+				"name": "Mist",
+				"templates": {
+					"falt0137": {
+						"animation": "FALT0137.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0138": {
+						"animation": "FALT0138.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0139": {
+						"animation": "FALT0139.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0140": {
+						"animation": "FALT0140.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0141": {
+						"animation": "FALT0141.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0142": {
+						"animation": "FALT0142.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0143": {
+						"animation": "FALT0143.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0144": {
+						"animation": "FALT0144.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				},
+				"battleground": "grass_pines"
+			},
+			"dustCloud": {
+				"name": "Dust Cloud",
+				"templates": {
+					"falt0161": {
+						"animation": "FALT0161.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0162": {
+						"animation": "FALT0162.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0163": {
+						"animation": "FALT0163.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0164": {
+						"animation": "FALT0164.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0165": {
+						"animation": "FALT0165.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0166": {
+						"animation": "FALT0166.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0167": {
+						"animation": "FALT0167.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0168": {
+						"animation": "FALT0168.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				},
+				"battleground": "rough"
+			},
+			"goldNuggets": {
+				"name": "Gold Nuggets",
+				"templates": {
+					"falt0185": {
+						"animation": "FALT0185.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0186": {
+						"animation": "FALT0186.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0187": {
+						"animation": "FALT0187.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0188": {
+						"animation": "FALT0188.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0189": {
+						"animation": "FALT0189.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0190": {
+						"animation": "FALT0190.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0191": {
+						"animation": "FALT0191.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0192": {
+						"animation": "FALT0192.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				},
+				"battleground": "subterranean"
+			},
+			"silverNuggets": {
+				"name": "Silver Nuggets",
+				"templates": {
+					"falt0193": {
+						"animation": "FALT0193.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0194": {
+						"animation": "FALT0194.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0195": {
+						"animation": "FALT0195.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0196": {
+						"animation": "FALT0196.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0197": {
+						"animation": "FALT0197.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0198": {
+						"animation": "FALT0198.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0199": {
+						"animation": "FALT0199.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0200": {
+						"animation": "FALT0200.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				},
+				"battleground": "subterranean"
+			},
+			"stonePavement": {
+				"name": "Stone Pavement",
+				"templates": {
+					"falt0201": {
+						"animation": "FALT0201.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0202": {
+						"animation": "FALT0202.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0203": {
+						"animation": "FALT0203.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0204": {
+						"animation": "FALT0204.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0205": {
+						"animation": "FALT0205.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0206": {
+						"animation": "FALT0206.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0207": {
+						"animation": "FALT0207.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0208": {
+						"animation": "FALT0208.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				},
+				"battleground": "rough"
+			}
+		}
+	}
+}

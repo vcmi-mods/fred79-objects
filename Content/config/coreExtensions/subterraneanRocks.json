@@ -1,0 +1,199 @@
+{
+	"core:subterraneanRocks": {
+		"types": {
+			"object": {
+				"templates": {
+					"fsud0001": {
+						"animation": "FSUD0001.DEF",
+						"mask": [
+							"VVVVVV",
+							"VBBBBV",
+							"VBBBBB",
+							"VVVBBB"
+						]
+					},
+					"fsud0002": {
+						"animation": "FSUD0002.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVBBBB",
+							"VBBBBB",
+							"VBBBVV"
+						]
+					},
+					"fsud0003": {
+						"animation": "FSUD0003.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB",
+							"VBBV"
+						]
+					},
+					"fsud0004": {
+						"animation": "FSUD0004.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB",
+							"VVBB"
+						]
+					},
+					"fsud0005": {
+						"animation": "FSUD0005.DEF",
+						"mask": [
+							"VVVV",
+							"VVBB",
+							"VBBV"
+						]
+					},
+					"fsud0006": {
+						"animation": "FSUD0006.DEF",
+						"mask": [
+							"VVVV",
+							"VBBV",
+							"VVBB"
+						]
+					},
+					"fsud0007": {
+						"animation": "FSUD0007.DEF",
+						"mask": [
+							"VVV",
+							"VBB"
+						]
+					},
+					"fsud0008": {
+						"animation": "FSUD0008.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fsud0009": {
+						"animation": "FSUD0009.DEF",
+						"mask": [
+							"VBB"
+						]
+					},
+					"fsud0010": {
+						"animation": "FSUD0010.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fsud0011": {
+						"animation": "FSUD0011.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fsud0012": {
+						"animation": "FSUD0012.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fsud0013": {
+						"animation": "FSUD0013.DEF",
+						"mask": [
+							"V",
+							"B"
+						]
+					},
+					"fsud0014": {
+						"animation": "FSUD0014.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fsud0015": {
+						"animation": "FSUD0015.DEF",
+						"mask": [
+							"B"
+						]
+					},
+					"fsud0016": {
+						"animation": "FSUD0016.DEF",
+						"mask": [
+							"VBB"
+						]
+					},
+					"fsud0017": {
+						"animation": "FSUD0017.DEF",
+						"mask": [
+							"V",
+							"B"
+						]
+					},
+					"fsud0018": {
+						"animation": "FSUD0018.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fsud0019": {
+						"animation": "FSUD0019.DEF",
+						"mask": [
+							"B"
+						]
+					},
+					"fsud0020": {
+						"animation": "FSUD0020.DEF",
+						"mask": [
+							"B"
+						]
+					},
+					"fsud0021": {
+						"animation": "FSUD0021.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fsud0022": {
+						"animation": "FSUD0022.DEF",
+						"mask": [
+							"B"
+						]
+					},
+					"fsud0023": {
+						"animation": "FSUD0023.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fsud0024": {
+						"animation": "FSUD0024.DEF",
+						"mask": [
+							"B"
+						]
+					},
+					"fsud0025": {
+						"animation": "FSUD0025.DEF",
+						"mask": [
+							"B"
+						]
+					},
+					"fsud0026": {
+						"animation": "FSUD0026.DEF",
+						"mask": [
+							"B"
+						]
+					},
+					"fsud0027": {
+						"animation": "FSUD0027.DEF",
+						"mask": [
+							"B"
+						]
+					},
+					"fsud0028": {
+						"animation": "FSUD0028.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

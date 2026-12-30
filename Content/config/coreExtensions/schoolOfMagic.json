@@ -1,0 +1,35 @@
+{
+	"core:schoolOfMagic": {
+		"types": {
+			"schoolOfMagic": {
+				"templates": {
+					"falf0246": {
+						"animation": "FALF0246.DEF",
+						"mask": [
+							"VV",
+							"VV",
+							"VA"
+						]
+					},
+					"falf0247": {
+						"animation": "FALF0247.DEF",
+						"mask": [
+							"VV",
+							"VV",
+							"VA"
+						]
+					},
+					"fredMapFALF0102": {
+						"animation": "FALF0102.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"VVVV",
+							"VVBA"
+						]
+					}
+				}
+			}
+		}
+	}
+}

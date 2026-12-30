@@ -1,0 +1,30 @@
+{
+	"core:roughHills": {
+		"types": {
+			"object": {
+				"templates": {
+					"frod0078": {
+						"animation": "FROD0078.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"frod0079": {
+						"animation": "FROD0079.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"frod0080": {
+						"animation": "FROD0080.DEF",
+						"mask": [
+							"BBB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

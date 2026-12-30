@@ -1,0 +1,46 @@
+{
+	"core:riverDelta": {
+		"types": {
+			"object": {
+				"templates": {
+					"fsnd0013": {
+						"animation": "FSND0013.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fsnd0014": {
+						"animation": "FSND0014.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fsnd0015": {
+						"animation": "FSND0015.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fsnd0016": {
+						"animation": "FSND0016.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,51 @@
+{
+	"core:warriorTomb": {
+		"types": {
+			"warriorTomb": {
+				"templates": {
+					"fdif0017": {
+						"animation": "FDIF0017.DEF",
+						"mask": [
+							"VV",
+							"BA"
+						]
+					},
+					"fdif0021": {
+						"animation": "FDIF0021.DEF",
+						"mask": [
+							"VV",
+							"BA"
+						]
+					},
+					"fdif0023": {
+						"animation": "FDIF0023.DEF",
+						"mask": [
+							"VV",
+							"BA"
+						]
+					},
+					"fdif0025": {
+						"animation": "FDIF0025.DEF",
+						"mask": [
+							"VV",
+							"BA"
+						]
+					},
+					"fsaf0016": {
+						"animation": "FSAF0016.DEF",
+						"mask": [
+							"VBA"
+						]
+					},
+					"fsnf0011": {
+						"animation": "FSNF0011.DEF",
+						"mask": [
+							"VV",
+							"AB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

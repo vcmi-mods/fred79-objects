@@ -1,0 +1,70 @@
+{
+	"core:campfire": {
+		"types": {
+			"campfire": {
+				"templates": {
+					"ftrcf001": {
+						"animation": "FTRCF001.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"ftrcf002": {
+						"animation": "FTRCF002.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"ftrcf003": {
+						"animation": "FTRCF003.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"ftrcf004": {
+						"animation": "FTRCF004.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"ftrcf005": {
+						"animation": "FTRCF005.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"ftrcf006": {
+						"animation": "FTRCF006.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"ftrcf007": {
+						"animation": "FTRCF007.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"ftrcf008": {
+						"animation": "FTRCF008.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"ftrcf009": {
+						"animation": "FTRCF009.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"ftrcf010": {
+						"animation": "FTRCF010.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			}
+		}
+	}
+}

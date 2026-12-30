@@ -1,0 +1,18 @@
+{
+	"core:university": {
+		"types": {
+			"object": {
+				"templates": {
+					"fredMapFSAF0030": {
+						"animation": "FSAF0030.DEF",
+						"mask": [
+							"VVBV",
+							"VBBB",
+							"VBAV"
+						]
+					}
+				}
+			}
+		}
+	}
+}

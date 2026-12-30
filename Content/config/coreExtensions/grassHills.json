@@ -1,0 +1,110 @@
+{
+	"core:grassHills": {
+		"types": {
+			"object": {
+				"templates": {
+					"fgrd0056": {
+						"animation": "FGRD0056.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fgrd0057": {
+						"animation": "FGRD0057.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fgrd0058": {
+						"animation": "FGRD0058.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fgrd0059": {
+						"animation": "FGRD0059.DEF",
+						"mask": [
+							"BB",
+							"BB"
+						]
+					},
+					"fgrd0060": {
+						"animation": "FGRD0060.DEF",
+						"mask": [
+							"BBB"
+						]
+					},
+					"fgrd0061": {
+						"animation": "FGRD0061.DEF",
+						"mask": [
+							"BBB"
+						]
+					},
+					"fgrd0062": {
+						"animation": "FGRD0062.DEF",
+						"mask": [
+							"BBB"
+						]
+					},
+					"fgrd0069": {
+						"animation": "FGRD0069.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fgrd0070": {
+						"animation": "FGRD0070.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fgrd0071": {
+						"animation": "FGRD0071.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fgrd0072": {
+						"animation": "FGRD0072.DEF",
+						"mask": [
+							"VVV",
+							"BBB"
+						]
+					},
+					"fgrd0073": {
+						"animation": "FGRD0073.DEF",
+						"mask": [
+							"VVV",
+							"BBB"
+						]
+					},
+					"fgrd0074": {
+						"animation": "FGRD0074.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB"
+						]
+					},
+					"fgrd0007": {
+						"animation": "FGRD0007.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fgrd0008": {
+						"animation": "FGRD0008.DEF",
+						"mask": [
+							"BB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

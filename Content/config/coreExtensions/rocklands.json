@@ -1,0 +1,93 @@
+{
+	"core:rocklands": {
+		"types": {
+			"object": {
+				"templates": {
+					"falt0041": {
+						"animation": "FALT0041.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0042": {
+						"animation": "FALT0042.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0043": {
+						"animation": "FALT0043.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0044": {
+						"animation": "FALT0044.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0045": {
+						"animation": "FALT0045.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0046": {
+						"animation": "FALT0046.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0047": {
+						"animation": "FALT0047.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0048": {
+						"animation": "FALT0048.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				}
+			}
+		}
+	}
+}

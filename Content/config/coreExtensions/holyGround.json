@@ -1,0 +1,176 @@
+{
+	"core:holyGround": {
+		"types": {
+			"object": {
+				"templates": {
+					"falt0025": {
+						"animation": "FALT0025.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0026": {
+						"animation": "FALT0026.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0027": {
+						"animation": "FALT0027.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0028": {
+						"animation": "FALT0028.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0029": {
+						"animation": "FALT0029.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0030": {
+						"animation": "FALT0030.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0031": {
+						"animation": "FALT0031.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0032": {
+						"animation": "FALT0032.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					},
+					"falt0033": {
+						"animation": "FALT0033.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0034": {
+						"animation": "FALT0034.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0035": {
+						"animation": "FALT0035.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0036": {
+						"animation": "FALT0036.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0037": {
+						"animation": "FALT0037.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0038": {
+						"animation": "FALT0038.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0039": {
+						"animation": "FALT0039.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0040": {
+						"animation": "FALT0040.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				}
+			}
+		}
+	}
+}

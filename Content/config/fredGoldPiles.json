@@ -1,0 +1,38 @@
+{
+	"fredGoldPiles": {
+		"name": "Gold Piles",
+		"handler": "static",
+		"types": {
+			"goldPile": {
+				"name": "Gold Pile",
+				"templates": {
+					"ftrgp001": {
+						"animation": "FTRGP001.DEF",
+						"mask": [
+							"VVVV",
+							"BBBB"
+						]
+					},
+					"ftrgp002": {
+						"animation": "FTRGP002.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVVVBB",
+							"BBBBBBV"
+						]
+					},
+					"ftrgp003": {
+						"animation": "FTRGP003.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"BBBBBBBB",
+							"BBBBBBBV"
+						]
+					}
+				}
+			}
+		}
+	}
+}

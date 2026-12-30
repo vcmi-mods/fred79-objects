@@ -1,0 +1,116 @@
+{
+	"core:creatureBank": {
+		"types": {
+			"dwarvenTreasury": {
+				"templates": {
+					"fdif0028": {
+						"animation": "FDIF0028.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VBBBB",
+							"VVAVV"
+						]
+					},
+					"fgrf0020": {
+						"animation": "FGRF0020.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VVVVV",
+							"BBBBV",
+							"BBAVV"
+						]
+					},
+					"fgrf0021": {
+						"animation": "FGRF0021.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"VBBB",
+							"VBAB"
+						]
+					},
+					"fgrf0022": {
+						"animation": "FGRF0022.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"VBBB",
+							"VBAB"
+						]
+					},
+					"frof0001": {
+						"animation": "FROF0001.DEF",
+						"mask": [
+							"VVVVV",
+							"VBBBV",
+							"VBABV"
+						]
+					},
+					"frof0002": {
+						"animation": "FROF0002.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB",
+							"VBAB"
+						]
+					},
+					"fsaf0005": {
+						"animation": "FSAF0005.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"BBBV",
+							"BABV"
+						]
+					},
+					"fsaf0006": {
+						"animation": "FSAF0006.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VBBBV",
+							"VBABV"
+						]
+					},
+					"fsnf0004": {
+						"animation": "FSNF0004.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VBBBB",
+							"VBBAB"
+						]
+					},
+					"fswf0005": {
+						"animation": "FSWF0005.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VVBBB",
+							"VBBAB"
+						]
+					},
+					"fswf0006": {
+						"animation": "FSWF0006.DEF",
+						"mask": [
+							"VVVVV",
+							"BBBBB",
+							"BBABB"
+						]
+					},
+					"fvof0012": {
+						"animation": "FVOF0012.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VBBBBVV",
+							"VBBBBBV",
+							"VBBABBV"
+						]
+					}
+				}
+			}
+		}
+	}
+}

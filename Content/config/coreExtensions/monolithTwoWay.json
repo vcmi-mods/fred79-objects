@@ -1,0 +1,119 @@
+{
+	"core:monolithTwoWay": {
+		"types": {
+			"monolith3": {
+				"templates": {
+					"falf0210": {
+						"animation": "FALF0210.DEF",
+						"mask": [
+							"VAV",
+							"BBB"
+						]
+					},
+					"falf0211": {
+						"animation": "FALF0211.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"BAB"
+						]
+					},
+					"falf0224": {
+						"animation": "FALF0224.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					},
+					"fgrf0013": {
+						"animation": "FGRF0013.DEF",
+						"mask": [
+							"VVV",
+							"VAV"
+						]
+					},
+					"falf0220": {
+						"animation": "FALF0220.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					}
+				}
+			},
+			"monolith2": {
+				"templates": {
+					"falf0219": {
+						"animation": "FALF0219.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					}
+				}
+			},
+			"monolith7": {
+				"templates": {
+					"falf0221": {
+						"animation": "FALF0221.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					},
+					"fredMapFGRF0025": {
+						"animation": "FGRF0025.DEF",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						]
+					}
+				}
+			},
+			"monolith4": {
+				"templates": {
+					"falf0222": {
+						"animation": "FALF0222.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					}
+				}
+			},
+			"monolith1": {
+				"templates": {
+					"falf0223": {
+						"animation": "FALF0223.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					}
+				}
+			},
+			"monolith8": {
+				"templates": {
+					"fredMapFGRF0023": {
+						"animation": "FGRF0023.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VBBBB",
+							"VBABV"
+						]
+					},
+					"fredMapFSWF0019": {
+						"animation": "FSWF0019.DEF",
+						"mask": [
+							"VVVV",
+							"BBBB",
+							"BBAV"
+						]
+					}
+				}
+			}
+		}
+	}
+}

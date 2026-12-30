@@ -1,0 +1,923 @@
+{
+	"fredCurios": {
+		"name": "Curios",
+		"handler": "generic",
+		"types": {
+			"topHat": {
+				"name": "Top Hat",
+				"templates": {
+					"farf0001": {
+						"animation": "FARF0001.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"goldenHorseshoe": {
+				"name": "Golden Horseshoe",
+				"templates": {
+					"farf0002": {
+						"animation": "FARF0002.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"goldenClover": {
+				"name": "Golden Clover",
+				"templates": {
+					"farf0003": {
+						"animation": "FARF0003.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"playingCards": {
+				"name": "Playing Cards",
+				"templates": {
+					"farf0004": {
+						"animation": "FARF0004.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"pipe": {
+				"name": "Pipe",
+				"templates": {
+					"farf0006": {
+						"animation": "FARF0006.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"farf0036": {
+						"animation": "FARF0036.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"gift": {
+				"name": "Gift",
+				"templates": {
+					"farf0007": {
+						"animation": "FARF0007.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"teddyBear": {
+				"name": "Teddy Bear",
+				"templates": {
+					"farf0008": {
+						"animation": "FARF0008.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"clownShoes": {
+				"name": "Clown Shoes",
+				"templates": {
+					"farf0009": {
+						"animation": "FARF0009.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"clownHat": {
+				"name": "Clown Hat",
+				"templates": {
+					"farf0010": {
+						"animation": "FARF0010.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"rubberDuck": {
+				"name": "Rubber Duck",
+				"templates": {
+					"farf0011": {
+						"animation": "FARF0011.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"lollipop": {
+				"name": "Lollipop",
+				"templates": {
+					"farf0012": {
+						"animation": "FARF0012.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"hammer": {
+				"name": "Hammer",
+				"templates": {
+					"farf0013": {
+						"animation": "FARF0013.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"blackBook": {
+				"name": "Black Book",
+				"templates": {
+					"farf0014": {
+						"animation": "FARF0014.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"goldenChalice": {
+				"name": "Golden Chalice",
+				"templates": {
+					"farf0015": {
+						"animation": "FARF0015.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"farf0025": {
+						"animation": "FARF0025.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"harp": {
+				"name": "Harp",
+				"templates": {
+					"farf0016": {
+						"animation": "FARF0016.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"silverFlask": {
+				"name": "Silver Flask",
+				"templates": {
+					"farf0017": {
+						"animation": "FARF0017.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"ornateFlask": {
+				"name": "Ornate Flask",
+				"templates": {
+					"farf0018": {
+						"animation": "FARF0018.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"skullMedallion": {
+				"name": "Skull Medallion",
+				"templates": {
+					"farf0019": {
+						"animation": "FARF0019.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"scroll": {
+				"name": "Scroll",
+				"templates": {
+					"farf0021": {
+						"animation": "FARF0021.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"boundBook": {
+				"name": "Bound Book",
+				"templates": {
+					"farf0022": {
+						"animation": "FARF0022.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"goldenSkull": {
+				"name": "Golden Skull",
+				"templates": {
+					"farf0023": {
+						"animation": "FARF0023.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					}
+				}
+			},
+			"spellBook": {
+				"name": "Spell Book",
+				"templates": {
+					"farf0026": {
+						"animation": "FARF0026.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"closedBook": {
+				"name": "Closed Book",
+				"templates": {
+					"farf0027": {
+						"animation": "FARF0027.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"mask": {
+				"name": "Mask",
+				"templates": {
+					"farf0028": {
+						"animation": "FARF0028.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"farf0029": {
+						"animation": "FARF0029.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"farf0030": {
+						"animation": "FARF0030.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"deathMask": {
+				"name": "Death Mask",
+				"templates": {
+					"farf0031": {
+						"animation": "FARF0031.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"tankard": {
+				"name": "Tankard",
+				"templates": {
+					"farf0032": {
+						"animation": "FARF0032.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"jug": {
+				"name": "Jug",
+				"templates": {
+					"farf0033": {
+						"animation": "FARF0033.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"drinkingHorn": {
+				"name": "Drinking Horn",
+				"templates": {
+					"farf0034": {
+						"animation": "FARF0034.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"goblet": {
+				"name": "Goblet",
+				"templates": {
+					"farf0035": {
+						"animation": "FARF0035.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"mushrooms": {
+				"name": "Mushrooms",
+				"templates": {
+					"farf0037": {
+						"animation": "FARF0037.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"sugarCube": {
+				"name": "Sugar Cube",
+				"templates": {
+					"farf0038": {
+						"animation": "FARF0038.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"peyote": {
+				"name": "Peyote",
+				"templates": {
+					"farf0039": {
+						"animation": "FARF0039.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"anubisMask": {
+				"name": "Anubis Mask",
+				"templates": {
+					"farf0040": {
+						"animation": "FARF0040.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					}
+				}
+			},
+			"goldenSickle": {
+				"name": "Golden Sickle",
+				"templates": {
+					"farf0043": {
+						"animation": "FARF0043.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"goldenBust": {
+				"name": "Golden Bust",
+				"templates": {
+					"farf0044": {
+						"animation": "FARF0044.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					}
+				}
+			},
+			"eyeOfHorus": {
+				"name": "Eye of Horus",
+				"templates": {
+					"farf0045": {
+						"animation": "FARF0045.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"ancientBook": {
+				"name": "Ancient Book",
+				"templates": {
+					"farf0046": {
+						"animation": "FARF0046.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"devilMask": {
+				"name": "Devil Mask",
+				"templates": {
+					"farf0047": {
+						"animation": "FARF0047.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					}
+				}
+			},
+			"dragonWing": {
+				"name": "Dragon Wing",
+				"templates": {
+					"farf0048": {
+						"animation": "FARF0048.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"darkOrb": {
+				"name": "Dark Orb",
+				"templates": {
+					"farf0049": {
+						"animation": "FARF0049.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"pendant": {
+				"name": "Pendant",
+				"templates": {
+					"farf0052": {
+						"animation": "FARF0052.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"shield": {
+				"name": "Silver Ring",
+				"templates": {
+					"farf0053": {
+						"animation": "FARF0053.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"sapphirePendant": {
+				"name": "Sapphire Pendant",
+				"templates": {
+					"farf0054": {
+						"animation": "FARF0054.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"jeweledCuff": {
+				"name": "Jeweled Cuff",
+				"templates": {
+					"farf0055": {
+						"animation": "FARF0055.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"goldCoin": {
+				"name": "Gold Coin",
+				"templates": {
+					"farf0056": {
+						"animation": "FARF0056.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"spiderVenomSac": {
+				"name": "Spider Venom Sac",
+				"templates": {
+					"farf0057": {
+						"animation": "FARF0057.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"scorpionVenomSac": {
+				"name": "Scorpion Venom Sac",
+				"templates": {
+					"farf0058": {
+						"animation": "FARF0058.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"basiliskEye": {
+				"name": "Basilisk Eye",
+				"templates": {
+					"farf0059": {
+						"animation": "FARF0059.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"devilEye": {
+				"name": "Devil Eye",
+				"templates": {
+					"farf0060": {
+						"animation": "FARF0060.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"azureDragonEye": {
+				"name": "Azure Dragon Eye",
+				"templates": {
+					"farf0061": {
+						"animation": "FARF0061.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"krakenEye": {
+				"name": "Kraken Eye",
+				"templates": {
+					"farf0062": {
+						"animation": "FARF0062.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"sharkTooth": {
+				"name": "Shark Tooth",
+				"templates": {
+					"farf0063": {
+						"animation": "FARF0063.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"tigerSharkTooth": {
+				"name": "Tiger Shark Tooth",
+				"templates": {
+					"farf0064": {
+						"animation": "FARF0064.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"megalodonTooth": {
+				"name": "Megalodon Tooth",
+				"templates": {
+					"farf0065": {
+						"animation": "FARF0065.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"silverSharkTooth": {
+				"name": "Silver Shark Tooth",
+				"templates": {
+					"farf0066": {
+						"animation": "FARF0066.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"bloodiedSail": {
+				"name": "Bloodied Sail",
+				"templates": {
+					"farf0069": {
+						"animation": "FARF0069.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"jollyRoger": {
+				"name": "Jolly Roger",
+				"templates": {
+					"farf0070": {
+						"animation": "FARF0070.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"treasureChest": {
+				"name": "Treasure Chest",
+				"templates": {
+					"farf0072": {
+						"animation": "FARF0072.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"ruby": {
+				"name": "Ruby",
+				"templates": {
+					"farf0081": {
+						"animation": "FARF0081.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"amber": {
+				"name": "Amber",
+				"templates": {
+					"farf0082": {
+						"animation": "FARF0082.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"waxSeal": {
+				"name": "Wax Seal",
+				"templates": {
+					"farf0083": {
+						"animation": "FARF0083.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"farf0084": {
+						"animation": "FARF0084.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"farf0085": {
+						"animation": "FARF0085.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"farf0086": {
+						"animation": "FARF0086.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"farf0087": {
+						"animation": "FARF0087.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"farf0088": {
+						"animation": "FARF0088.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"farf0089": {
+						"animation": "FARF0089.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"farf0090": {
+						"animation": "FARF0090.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"moonShell": {
+				"name": "Moon Shell",
+				"templates": {
+					"farf0091": {
+						"animation": "FARF0091.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"bluePowder": {
+				"name": "Blue Powder",
+				"templates": {
+					"farf0092": {
+						"animation": "FARF0092.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"goldenDie": {
+				"name": "Golden Die",
+				"templates": {
+					"farf0097": {
+						"animation": "FARF0097.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"blackDie": {
+				"name": "Black Puzzle Box",
+				"templates": {
+					"farf0098": {
+						"animation": "FARF0098.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"battleHorn": {
+				"name": "Battle Horn",
+				"templates": {
+					"farf0099": {
+						"animation": "FARF0099.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"cupidSWings": {
+				"name": "Cupid's Wings",
+				"templates": {
+					"farf0100": {
+						"animation": "FARF0100.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"potion": {
+				"name": "Potion",
+				"templates": {
+					"farf0102": {
+						"animation": "FARF0102.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					}
+				}
+			},
+			"mutagen": {
+				"name": "Mutagen",
+				"templates": {
+					"farf0103": {
+						"animation": "FARF0103.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"farf0104": {
+						"animation": "FARF0104.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"farf0105": {
+						"animation": "FARF0105.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"farf0106": {
+						"animation": "FARF0106.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"farf0107": {
+						"animation": "FARF0107.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"farf0108": {
+						"animation": "FARF0108.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"nymphTear": {
+				"name": "Nymph Tear",
+				"templates": {
+					"farf0109": {
+						"animation": "FARF0109.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"musicBox": {
+				"name": "Music Box",
+				"templates": {
+					"farf0110": {
+						"animation": "FARF0110.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"witchHat": {
+				"name": "Witch Hat",
+				"templates": {
+					"farf0111": {
+						"animation": "FARF0111.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"goldenKey": {
+				"name": "Golden Key",
+				"templates": {
+					"farf0112": {
+						"animation": "FARF0112.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			},
+			"clover": {
+				"name": "Clover",
+				"templates": {
+					"farf0113": {
+						"animation": "FARF0113.DEF",
+						"mask": [
+							"VA"
+						]
+					}
+				}
+			}
+		}
+	}
+}

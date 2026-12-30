@@ -1,0 +1,796 @@
+{
+	"fredAdventureSites": {
+		"name": "Adventure Sites",
+		"handler": "generic",
+		"types": {
+			"stonePavilion": {
+				"name": "Stone Pavilion",
+				"templates": {
+					"falf0085": {
+						"animation": "FALF0085.DEF",
+						"mask": [
+							"VVVV",
+							"BBBB",
+							"VBAV"
+						]
+					}
+				}
+			},
+			"ruinedTower": {
+				"name": "Ruined Tower",
+				"templates": {
+					"falf0086": {
+						"animation": "FALF0086.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"obelisk": {
+				"name": "Obelisk",
+				"templates": {
+					"falf0088": {
+						"animation": "FALF0088.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"VVVV",
+							"VBBB",
+							"VVAV"
+						]
+					}
+				}
+			},
+			"tower": {
+				"name": "Tower",
+				"templates": {
+					"falf0102": {
+						"animation": "FALF0102.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"VVVV",
+							"VVBA"
+						]
+					}
+				}
+			},
+			"stoneTower": {
+				"name": "Stone Tower",
+				"templates": {
+					"falf0103": {
+						"animation": "FALF0103.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"VVVV",
+							"VVVA"
+						]
+					},
+					"falf0104": {
+						"animation": "FALF0104.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"VVVV",
+							"VVVA"
+						]
+					},
+					"frof0011": {
+						"animation": "FROF0011.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVA"
+						]
+					}
+				}
+			},
+			"timberHouse": {
+				"name": "Timber House",
+				"templates": {
+					"falf0119": {
+						"animation": "FALF0119.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					},
+					"falf0120": {
+						"animation": "FALF0120.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"VVBA"
+						]
+					},
+					"falf0121": {
+						"animation": "FALF0121.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						]
+					}
+				}
+			},
+			"villa": {
+				"name": "Villa",
+				"templates": {
+					"falf0122": {
+						"animation": "FALF0122.DEF",
+						"mask": [
+							"VVVVV",
+							"VBBBB",
+							"VVBAV"
+						]
+					},
+					"falf0123": {
+						"animation": "FALF0123.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VBBBB",
+							"VVBAV"
+						]
+					},
+					"falf0124": {
+						"animation": "FALF0124.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VBBBB",
+							"VVBAV"
+						]
+					},
+					"falf0125": {
+						"animation": "FALF0125.DEF",
+						"mask": [
+							"VVVVV",
+							"VBBBB",
+							"VVABV"
+						]
+					},
+					"falf0126": {
+						"animation": "FALF0126.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VBBBB",
+							"VVBAV"
+						]
+					}
+				}
+			},
+			"fortifiedGate": {
+				"name": "Fortified Gate",
+				"templates": {
+					"falf0127": {
+						"animation": "FALF0127.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB",
+							"VVBA"
+						]
+					},
+					"falf0128": {
+						"animation": "FALF0128.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB",
+							"VABV"
+						]
+					}
+				}
+			},
+			"castle": {
+				"name": "Castle",
+				"templates": {
+					"falf0133": {
+						"animation": "FALF0133.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VVVVV",
+							"VBBBB",
+							"VVBAV"
+						]
+					},
+					"falf0134": {
+						"animation": "FALF0134.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VBBBBV",
+							"VVVBAV"
+						]
+					}
+				}
+			},
+			"mushroomHouse": {
+				"name": "Mushroom House",
+				"templates": {
+					"falf0135": {
+						"animation": "FALF0135.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVBV",
+							"VVVBBB",
+							"VVVVVA"
+						]
+					}
+				}
+			},
+			"darkTower": {
+				"name": "Dark Tower",
+				"templates": {
+					"falf0136": {
+						"animation": "FALF0136.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VVVVV",
+							"VVVVV",
+							"VBBBB",
+							"VVBAB"
+						]
+					}
+				}
+			},
+			"ruinedPortal": {
+				"name": "Ruined Portal",
+				"templates": {
+					"falf0192": {
+						"animation": "FALF0192.DEF",
+						"mask": [
+							"VV",
+							"BA"
+						]
+					}
+				}
+			},
+			"darkStatue": {
+				"name": "Dark Statue",
+				"templates": {
+					"falf0193": {
+						"animation": "FALF0193.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"VVVV",
+							"VVAV"
+						]
+					}
+				}
+			},
+			"fountain": {
+				"name": "Fountain",
+				"templates": {
+					"falf0194": {
+						"animation": "FALF0194.DEF",
+						"mask": [
+							"VVV",
+							"BBB",
+							"VBA"
+						]
+					}
+				}
+			},
+			"pavilion": {
+				"name": "Pavilion",
+				"templates": {
+					"falf0195": {
+						"animation": "FALF0195.DEF",
+						"mask": [
+							"VV",
+							"BA"
+						]
+					},
+					"falf0196": {
+						"animation": "FALF0196.DEF",
+						"mask": [
+							"VV",
+							"BA"
+						]
+					},
+					"falf0197": {
+						"animation": "FALF0197.DEF",
+						"mask": [
+							"VV",
+							"BA"
+						]
+					}
+				}
+			},
+			"ruins": {
+				"name": "Ruins",
+				"templates": {
+					"falf0204": {
+						"animation": "FALF0204.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB",
+							"VBBA"
+						]
+					},
+					"falf0205": {
+						"animation": "FALF0205.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB",
+							"VBBA"
+						]
+					},
+					"fsaf0031": {
+						"animation": "FSAF0031.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VVBABV"
+						]
+					}
+				}
+			},
+			"camp": {
+				"name": "Camp",
+				"templates": {
+					"falf0213": {
+						"animation": "FALF0213.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					}
+				}
+			},
+			"teaParty": {
+				"name": "Tea Party",
+				"templates": {
+					"falf0214": {
+						"animation": "FALF0214.DEF",
+						"mask": [
+							"BA"
+						]
+					}
+				}
+			},
+			"throne": {
+				"name": "Throne",
+				"templates": {
+					"falf0217": {
+						"animation": "FALF0217.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						]
+					}
+				}
+			},
+			"cave": {
+				"name": "Cave",
+				"templates": {
+					"falf0226": {
+						"animation": "FALF0226.DEF",
+						"mask": [
+							"VVVV",
+							"VBAB"
+						]
+					},
+					"falf0227": {
+						"animation": "FALF0227.DEF",
+						"mask": [
+							"VVVV",
+							"VBAB"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					},
+					"fsaf0030": {
+						"animation": "FSAF0030.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB",
+							"VBAB"
+						]
+					},
+					"fswf0024": {
+						"animation": "FSWF0024.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB",
+							"VBAB"
+						]
+					}
+				}
+			},
+			"marketStall": {
+				"name": "Market Stall",
+				"templates": {
+					"falf0228": {
+						"animation": "FALF0228.DEF",
+						"mask": [
+							"VV",
+							"BA"
+						]
+					}
+				}
+			},
+			"temple": {
+				"name": "Temple",
+				"templates": {
+					"falf0235": {
+						"animation": "FALF0235.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VBBBB",
+							"VVVBA"
+						]
+					}
+				}
+			},
+			"forestShrine": {
+				"name": "Forest Shrine",
+				"templates": {
+					"falf0239": {
+						"animation": "FALF0239.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"burialPit": {
+				"name": "Vile Tunnel",
+				"templates": {
+					"falf0240": {
+						"animation": "FALF0240.DEF",
+						"mask": [
+							"AB"
+						],
+						"zIndex": 100
+					}
+				}
+			},
+			"cottage": {
+				"name": "Cottage",
+				"templates": {
+					"falf0241": {
+						"animation": "FALF0241.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			},
+			"lodge": {
+				"name": "Lodge",
+				"templates": {
+					"falf0242": {
+						"animation": "FALF0242.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"VBBB",
+							"VVAV"
+						]
+					}
+				}
+			},
+			"mossyPillar": {
+				"name": "Mossy Pillar",
+				"templates": {
+					"falf0243": {
+						"animation": "FALF0243.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVA"
+						]
+					},
+					"falf0244": {
+						"animation": "FALF0244.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVA"
+						]
+					},
+					"focf0018": {
+						"animation": "FOCF0018.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAV"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					},
+					"focf0019": {
+						"animation": "FOCF0019.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAV"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					}
+				}
+			},
+			"vineArch": {
+				"name": "Vine Arch",
+				"templates": {
+					"falf0245": {
+						"animation": "FALF0245.DEF",
+						"mask": [
+							"VV",
+							"BA"
+						]
+					},
+					"focf0020": {
+						"animation": "FOCF0020.DEF",
+						"mask": [
+							"VV",
+							"BA"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					}
+				}
+			},
+			"burialMound": {
+				"name": "Burial Mound",
+				"templates": {
+					"fsaf0025": {
+						"animation": "FSAF0025.DEF",
+						"mask": [
+							"VVV",
+							"VAV"
+						],
+						"zIndex": 100
+					}
+				}
+			},
+			"ruinedHouse": {
+				"name": "Bone Utopia",
+				"templates": {
+					"fdif0036": {
+						"animation": "FDIF0036.DEF",
+						"mask": [
+							"VVVVVVV",
+							"VVVVVVV",
+							"VVVBBBB",
+							"VBBBBBB",
+							"VVBBBAV"
+						]
+					}
+				}
+			},
+			"goldCache": {
+				"name": "Beehives",
+				"templates": {
+					"fgrf0015": {
+						"animation": "FGRF0015.DEF",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VBA"
+						]
+					}
+				}
+			},
+			"coastalLodge": {
+				"name": "Coastal Lodge",
+				"templates": {
+					"fgrf0028": {
+						"animation": "FGRF0028.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB",
+							"VVAA"
+						]
+					},
+					"fsaf0002": {
+						"animation": "FSAF0002.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB",
+							"VBAA"
+						]
+					},
+					"fsaf0029": {
+						"animation": "FSAF0029.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB",
+							"VBAA"
+						]
+					}
+				}
+			},
+			"ruinedCottage": {
+				"name": "Ruined Cottage",
+				"templates": {
+					"fgrf0029": {
+						"animation": "FGRF0029.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VVVAVV"
+						]
+					},
+					"fsaf0003": {
+						"animation": "FSAF0003.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VVBABV"
+						]
+					},
+					"fswf0021": {
+						"animation": "FSWF0021.DEF",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VVBABV"
+						]
+					}
+				}
+			},
+			"seaCave": {
+				"name": "Sea Cave",
+				"templates": {
+					"focf0013": {
+						"animation": "FOCF0013.DEF",
+						"mask": [
+							"VVVV",
+							"VBBV",
+							"VBAB"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					},
+					"focf0017": {
+						"animation": "FOCF0017.DEF",
+						"mask": [
+							"VVVV",
+							"VBBB",
+							"VBAB"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					}
+				}
+			},
+			"skyChapel": {
+				"name": "Sky Chapel",
+				"templates": {
+					"fplf0021": {
+						"animation": "FPLF0021.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVAVV"
+						],
+						"zIndex": 100
+					}
+				}
+			},
+			"stoneRuins": {
+				"name": "Stone Ruins",
+				"templates": {
+					"frof0006": {
+						"animation": "FROF0006.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VVBBB",
+							"VBBAV"
+						]
+					},
+					"frof0007": {
+						"animation": "FROF0007.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VVBBB",
+							"VBBAV"
+						]
+					}
+				}
+			},
+			"beachHut": {
+				"name": "Beach Hut",
+				"templates": {
+					"fsaf0013": {
+						"animation": "FSAF0013.DEF",
+						"mask": [
+							"VVV",
+							"VAV"
+						]
+					}
+				}
+			},
+			"shipwreck": {
+				"name": "Shipwreck",
+				"templates": {
+					"fsaf0023": {
+						"animation": "FSAF0023.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						]
+					}
+				}
+			},
+			"ruinedChurch": {
+				"name": "Ruined Church",
+				"templates": {
+					"fsnf0008": {
+						"animation": "FSNF0008.DEF",
+						"mask": [
+							"VV",
+							"BA"
+						]
+					}
+				}
+			},
+			"hornedStatue": {
+				"name": "Horned Statue",
+				"templates": {
+					"fvof0005": {
+						"animation": "FVOF0005.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVA"
+						]
+					},
+					"fvof0006": {
+						"animation": "FVOF0006.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVA"
+						]
+					}
+				}
+			}
+		}
+	}
+}

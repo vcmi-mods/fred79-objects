@@ -1,0 +1,93 @@
+{
+	"core:fieryFields": {
+		"types": {
+			"object": {
+				"templates": {
+					"falt0017": {
+						"animation": "FALT0017.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0018": {
+						"animation": "FALT0018.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0019": {
+						"animation": "FALT0019.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0020": {
+						"animation": "FALT0020.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0021": {
+						"animation": "FALT0021.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0022": {
+						"animation": "FALT0022.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0023": {
+						"animation": "FALT0023.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0024": {
+						"animation": "FALT0024.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				}
+			}
+		}
+	}
+}

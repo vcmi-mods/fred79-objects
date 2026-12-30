@@ -1,0 +1,46 @@
+{
+	"core:oceanBottle": {
+		"types": {
+			"object": {
+				"templates": {
+					"focbo001": {
+						"animation": "FOCBO001.DEF",
+						"mask": [
+							"VA"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					},
+					"focbo002": {
+						"animation": "FOCBO002.DEF",
+						"mask": [
+							"VA"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					},
+					"focbo003": {
+						"animation": "FOCBO003.DEF",
+						"mask": [
+							"VA"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					},
+					"focbo004": {
+						"animation": "FOCBO004.DEF",
+						"mask": [
+							"VA"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					}
+				}
+			}
+		}
+	}
+}

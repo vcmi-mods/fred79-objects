@@ -1,0 +1,96 @@
+{
+	"core:lake": {
+		"types": {
+			"object": {
+				"templates": {
+					"fdid0001": {
+						"animation": "FDID0001.DEF",
+						"mask": [
+							"BBBBBBB",
+							"BBBBBBB",
+							"BBBBBBB"
+						]
+					},
+					"fdid0002": {
+						"animation": "FDID0002.DEF",
+						"mask": [
+							"BBBB",
+							"BBBB"
+						]
+					},
+					"fdid0003": {
+						"animation": "FDID0003.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fswd0007": {
+						"animation": "FSWD0007.DEF",
+						"mask": [
+							"VBBBBVV",
+							"VBBBBBV",
+							"VVBBBBV"
+						],
+						"zIndex": 100
+					},
+					"fswd0008": {
+						"animation": "FSWD0008.DEF",
+						"mask": [
+							"VBBB",
+							"VBBB"
+						],
+						"zIndex": 100
+					},
+					"fswd0009": {
+						"animation": "FSWD0009.DEF",
+						"mask": [
+							"VBB",
+							"VBB",
+							"VBB"
+						],
+						"zIndex": 100
+					},
+					"fswd0010": {
+						"animation": "FSWD0010.DEF",
+						"mask": [
+							"BB"
+						],
+						"zIndex": 100
+					},
+					"fsud0029": {
+						"animation": "FSUD0029.DEF",
+						"mask": [
+							"VVBBBBBB",
+							"VBBBBBBB",
+							"VBBBBBBV"
+						]
+					},
+					"fsud0030": {
+						"animation": "FSUD0030.DEF",
+						"mask": [
+							"VVVV",
+							"BBBB",
+							"BBBB"
+						]
+					},
+					"fsud0031": {
+						"animation": "FSUD0031.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fswd0042": {
+						"animation": "FSWD0042.DEF",
+						"mask": [
+							"VVBBB",
+							"VBBBB",
+							"VBBBB"
+						],
+						"zIndex": 100
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,66 @@
+{
+	"core:creatureBank": {
+		"types": {
+			"martialSpiritPalace": {
+				"templates": {
+					"falf0183": {
+						"animation": "FALF0183.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"BBBBBBBV",
+							"BBBBABBB",
+							"BBBBVBBB",
+							"VBBBVVVV"
+						]
+					}
+				}
+			},
+			"pacificationCitadel": {
+				"templates": {
+					"falf0184": {
+						"animation": "FALF0184.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVBBBBVV",
+							"BBBBABBV",
+							"BBBBVBBB",
+							"VBBBVBBV"
+						]
+					}
+				}
+			},
+			"magiciansMonastery": {
+				"templates": {
+					"falf0185": {
+						"animation": "FALF0185.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVBBBBB",
+							"BBBBABBB",
+							"BBBBVBBB",
+							"VBBBVBBV"
+						]
+					}
+				}
+			},
+			"legendsLibrary": {
+				"templates": {
+					"falf0186": {
+						"animation": "FALF0186.DEF",
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVBBBBVV",
+							"BBBBABBB",
+							"BBBBVBBB",
+							"VBBBVVVV"
+						]
+					}
+				}
+			}
+		}
+	}
+}

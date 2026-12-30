@@ -1,0 +1,93 @@
+{
+	"core:magicClouds": {
+		"types": {
+			"object": {
+				"templates": {
+					"falt0145": {
+						"animation": "FALT0145.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0146": {
+						"animation": "FALT0146.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0147": {
+						"animation": "FALT0147.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV"
+						]
+					},
+					"falt0148": {
+						"animation": "FALT0148.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVVVVV",
+							"VVVVVVVV",
+							"VVVVVVVV"
+						]
+					},
+					"falt0149": {
+						"animation": "FALT0149.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0150": {
+						"animation": "FALT0150.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						]
+					},
+					"falt0151": {
+						"animation": "FALT0151.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VVVVV",
+							"VVVVV"
+						]
+					},
+					"falt0152": {
+						"animation": "FALT0152.DEF",
+						"zIndex": 100,
+						"mask": [
+							"VV",
+							"VV",
+							"VV",
+							"VV",
+							"VV"
+						]
+					}
+				}
+			}
+		}
+	}
+}

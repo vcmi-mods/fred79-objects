@@ -1,0 +1,22 @@
+{
+	"core:sandPit": {
+		"types": {
+			"object": {
+				"templates": {
+					"fvod0119": {
+						"animation": "FVOD0119.DEF",
+						"mask": [
+							"B"
+						]
+					},
+					"fvod0120": {
+						"animation": "FVOD0120.DEF",
+						"mask": [
+							"BBB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

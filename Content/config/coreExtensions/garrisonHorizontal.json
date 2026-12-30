@@ -1,0 +1,75 @@
+{
+	"core:garrisonHorizontal": {
+		"types": {
+			"normal": {
+				"templates": {
+					"fald0042": {
+						"animation": "fred79NoFlag/FALD0042.DEF",
+						"mask": [
+							"VVVV",
+							"VBAB"
+						]
+					},
+					"fald0049": {
+						"animation": "FALD0049.DEF",
+						"mask": [
+							"VVVVV",
+							"VVBAB"
+						]
+					},
+					"falf0139": {
+						"animation": "FALF0139.DEF",
+						"mask": [
+							"VVVV",
+							"VBAB"
+						]
+					},
+					"falf0143": {
+						"animation": "FALF0143.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"VBAB"
+						]
+					},
+					"falf0232": {
+						"animation": "FALF0232.DEF",
+						"mask": [
+							"VVVV",
+							"VBAB"
+						]
+					},
+					"focf0015": {
+						"animation": "fred79NoFlag/FOCF0015.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VVBAB"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					},
+					"fsnf0014": {
+						"animation": "FSNF0014.DEF",
+						"mask": [
+							"VVVV",
+							"VBAB"
+						]
+					}
+				}
+			},
+			"antiMagic": {
+				"templates": {
+					"falf0140": {
+						"animation": "FALF0140.DEF",
+						"mask": [
+							"VVVV",
+							"VBAB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

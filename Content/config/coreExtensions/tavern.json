@@ -1,0 +1,34 @@
+{
+	"core:tavern": {
+		"types": {
+			"object": {
+				"templates": {
+					"falf0105": {
+						"animation": "FALF0105.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						]
+					},
+					"falf0106": {
+						"animation": "FALF0106.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						]
+					},
+					"falf0107": {
+						"animation": "FALF0107.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				}
+			}
+		}
+	}
+}

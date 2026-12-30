@@ -1,0 +1,14 @@
+{
+	"name": "Fred79 – mithril templates",
+	"version": "1.0.0",
+	"author": "Fred79 (graphics)",
+	"modType": "Compatibility",
+	"description": "Alternative object appearances for wake-of-gods.mithril.",
+	"keepDisabled": true,
+	"depends": [
+		"wake-of-gods.mithril"
+	],
+	"objects": [
+		"config/fred79/mithrilCompatibility.json"
+	]
+}

@@ -1,0 +1,89 @@
+{
+	"core:refugeeCamp": {
+		"types": {
+			"object": {
+				"templates": {
+					"falf0206": {
+						"animation": "FALF0206.DEF",
+						"mask": [
+							"VVBB",
+							"VVAB"
+						]
+					},
+					"falf0207": {
+						"animation": "FALF0207.DEF",
+						"mask": [
+							"VVBB",
+							"VVAB"
+						]
+					},
+					"fswf0008": {
+						"animation": "FSWF0008.DEF",
+						"mask": [
+							"VVV",
+							"VAB"
+						]
+					},
+					"fswf0009": {
+						"animation": "FSWF0009.DEF",
+						"mask": [
+							"VVV",
+							"VBA"
+						]
+					},
+					"fswf0010": {
+						"animation": "FSWF0010.DEF",
+						"mask": [
+							"VVV",
+							"VBA"
+						]
+					},
+					"fswf0011": {
+						"animation": "FSWF0011.DEF",
+						"mask": [
+							"VVV",
+							"VAB"
+						]
+					},
+					"fswf0012": {
+						"animation": "FSWF0012.DEF",
+						"mask": [
+							"VVV",
+							"VBA"
+						]
+					},
+					"fswf0013": {
+						"animation": "FSWF0013.DEF",
+						"mask": [
+							"VVV",
+							"VBA"
+						]
+					},
+					"fsaf0008": {
+						"animation": "FSAF0008.DEF",
+						"mask": [
+							"VVVV",
+							"VVBB",
+							"VVAB"
+						]
+					},
+					"fsnf0010": {
+						"animation": "FSNF0010.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					},
+					"fgrf0027": {
+						"animation": "FGRF0027.DEF",
+						"mask": [
+							"VVVV",
+							"VBBV",
+							"VBAV"
+						]
+					}
+				}
+			}
+		}
+	}
+}

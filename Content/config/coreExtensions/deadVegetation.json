@@ -1,0 +1,202 @@
+{
+	"core:deadVegetation": {
+		"types": {
+			"object": {
+				"templates": {
+					"fdid0035": {
+						"animation": "FDID0035.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fdid0036": {
+						"animation": "FDID0036.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fdid0037": {
+						"animation": "FDID0037.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fdid0038": {
+						"animation": "FDID0038.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fdid0039": {
+						"animation": "FDID0039.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fdid0040": {
+						"animation": "FDID0040.DEF",
+						"mask": [
+							"BBB"
+						]
+					},
+					"fdid0041": {
+						"animation": "FDID0041.DEF",
+						"mask": [
+							"BBB"
+						]
+					},
+					"fdid0042": {
+						"animation": "FDID0042.DEF",
+						"mask": [
+							"BBB"
+						]
+					},
+					"fdid0043": {
+						"animation": "FDID0043.DEF",
+						"mask": [
+							"BBBB"
+						]
+					},
+					"fdid0044": {
+						"animation": "FDID0044.DEF",
+						"mask": [
+							"BBB"
+						]
+					},
+					"fgrd0021": {
+						"animation": "FGRD0021.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrd0022": {
+						"animation": "FGRD0022.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fgrd0023": {
+						"animation": "FGRD0023.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fswd0005": {
+						"animation": "FSWD0005.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fswd0006": {
+						"animation": "FSWD0006.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fswd0011": {
+						"animation": "FSWD0011.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV"
+						],
+						"zIndex": 100
+					},
+					"fsnd0017": {
+						"animation": "FSND0017.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fsnd0021": {
+						"animation": "FSND0021.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fswp0017": {
+						"animation": "FSWP0017.DEF",
+						"mask": [
+							"VV",
+							"VV",
+							"BB"
+						]
+					},
+					"fswp0018": {
+						"animation": "FSWP0018.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fswp0019": {
+						"animation": "FSWP0019.DEF",
+						"mask": [
+							"BB",
+							"BB"
+						]
+					},
+					"fswp0020": {
+						"animation": "FSWP0020.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fswp0021": {
+						"animation": "FSWP0021.DEF",
+						"mask": [
+							"VV",
+							"BB"
+						]
+					},
+					"fswp0022": {
+						"animation": "FSWP0022.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fswp0023": {
+						"animation": "FSWP0023.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fswp0024": {
+						"animation": "FSWP0024.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fswp0025": {
+						"animation": "FSWP0025.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fswp0026": {
+						"animation": "FSWP0026.DEF",
+						"mask": [
+							"VV",
+							"VB"
+						]
+					},
+					"fswp0027": {
+						"animation": "FSWP0027.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"VVBB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

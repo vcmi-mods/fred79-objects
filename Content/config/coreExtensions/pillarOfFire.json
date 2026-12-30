@@ -1,0 +1,19 @@
+{
+	"core:pillarOfFire": {
+		"types": {
+			"pillarOfFire": {
+				"templates": {
+					"falf0203": {
+						"animation": "FALF0203.DEF",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVA"
+						]
+					}
+				}
+			}
+		}
+	}
+}

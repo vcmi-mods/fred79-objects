@@ -1,0 +1,159 @@
+{
+	"core:corpse": {
+		"types": {
+			"corpse": {
+				"templates": {
+					"falc0012": {
+						"animation": "FALC0012.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"falc0013": {
+						"animation": "FALC0013.DEF",
+						"mask": [
+							"AB"
+						]
+					},
+					"falc0014": {
+						"animation": "FALC0014.DEF",
+						"mask": [
+							"BA"
+						]
+					},
+					"falc0015": {
+						"animation": "FALC0015.DEF",
+						"mask": [
+							"BA"
+						]
+					},
+					"falc0016": {
+						"animation": "FALC0016.DEF",
+						"mask": [
+							"AB"
+						]
+					},
+					"falc0017": {
+						"animation": "FALC0017.DEF",
+						"mask": [
+							"BA"
+						]
+					},
+					"falc0018": {
+						"animation": "FALC0018.DEF",
+						"mask": [
+							"AB"
+						]
+					},
+					"falc0019": {
+						"animation": "FALC0019.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"falc0020": {
+						"animation": "FALC0020.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"falc0021": {
+						"animation": "FALC0021.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"falc0022": {
+						"animation": "FALC0022.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"fsac0011": {
+						"animation": "FSAC0011.DEF",
+						"mask": [
+							"VA"
+						]
+					},
+					"fsac0012": {
+						"animation": "FSAC0012.DEF",
+						"mask": [
+							"VA"
+						],
+						"zIndex": 100
+					},
+					"fvoc0008": {
+						"animation": "FVOC0008.DEF",
+						"mask": [
+							"VA"
+						],
+						"zIndex": 100
+					},
+					"fvoc0009": {
+						"animation": "FVOC0009.DEF",
+						"mask": [
+							"VA"
+						],
+						"zIndex": 100
+					},
+					"fvoc0010": {
+						"animation": "FVOC0010.DEF",
+						"mask": [
+							"VA"
+						],
+						"zIndex": 100
+					},
+					"fvoc0011": {
+						"animation": "FVOC0011.DEF",
+						"mask": [
+							"VA"
+						],
+						"zIndex": 100
+					},
+					"fvoc0012": {
+						"animation": "FVOC0012.DEF",
+						"mask": [
+							"VA"
+						],
+						"zIndex": 100
+					},
+					"fvoc0013": {
+						"animation": "FVOC0013.DEF",
+						"mask": [
+							"VA"
+						],
+						"zIndex": 100
+					},
+					"fvoc0014": {
+						"animation": "FVOC0014.DEF",
+						"mask": [
+							"VA"
+						],
+						"zIndex": 100
+					},
+					"fvoc0015": {
+						"animation": "FVOC0015.DEF",
+						"mask": [
+							"VA"
+						],
+						"zIndex": 100
+					},
+					"fvoc0016": {
+						"animation": "FVOC0016.DEF",
+						"mask": [
+							"VA"
+						],
+						"zIndex": 100
+					},
+					"fvoc0017": {
+						"animation": "FVOC0017.DEF",
+						"mask": [
+							"VA"
+						],
+						"zIndex": 100
+					}
+				}
+			}
+		}
+	}
+}

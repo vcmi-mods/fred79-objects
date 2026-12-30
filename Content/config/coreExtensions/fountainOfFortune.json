@@ -1,0 +1,24 @@
+{
+	"core:fountainOfFortune": {
+		"types": {
+			"fountainOfFortune": {
+				"templates": {
+					"fswf0002": {
+						"animation": "FSWF0002.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					},
+					"fswf0003": {
+						"animation": "FSWF0003.DEF",
+						"mask": [
+							"VV",
+							"VA"
+						]
+					}
+				}
+			}
+		}
+	}
+}

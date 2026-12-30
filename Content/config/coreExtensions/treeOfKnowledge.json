@@ -1,0 +1,28 @@
+{
+	"core:treeOfKnowledge": {
+		"types": {
+			"treeOfKnowledge": {
+				"templates": {
+					"fgrf0018": {
+						"animation": "FGRF0018.DEF",
+						"mask": [
+							"VVVV",
+							"VVVV",
+							"VVAV"
+						]
+					},
+					"fsaf0021": {
+						"animation": "FSAF0021.DEF",
+						"mask": [
+							"VVVVV",
+							"VVVVV",
+							"VVVVV",
+							"VVVVV",
+							"VVVAV"
+						]
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,34 @@
+{
+	"core:mound": {
+		"types": {
+			"object": {
+				"templates": {
+					"fdtd0029": {
+						"animation": "FDTD0029.DEF",
+						"mask": [
+							"VB"
+						]
+					},
+					"fsnd0024": {
+						"animation": "FSND0024.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fsnd0025": {
+						"animation": "FSND0025.DEF",
+						"mask": [
+							"BB"
+						]
+					},
+					"fsnd0026": {
+						"animation": "FSND0026.DEF",
+						"mask": [
+							"BBB"
+						]
+					}
+				}
+			}
+		}
+	}
+}

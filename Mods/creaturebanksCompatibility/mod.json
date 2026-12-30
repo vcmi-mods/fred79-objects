@@ -1,0 +1,14 @@
+{
+	"name": "Fred79 – creaturebanks templates",
+	"version": "1.0.0",
+	"author": "Fred79 (graphics)",
+	"modType": "Compatibility",
+	"description": "Alternative object appearances for wake-of-gods.creaturebanks.",
+	"keepDisabled": true,
+	"depends": [
+		"wake-of-gods.creaturebanks"
+	],
+	"objects": [
+		"config/fred79/creaturebanksCompatibility.json"
+	]
+}
